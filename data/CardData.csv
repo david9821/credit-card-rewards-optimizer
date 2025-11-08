@@ -1,0 +1,481 @@
+card_name,issuer,annual_fee,category,multiplier,point_value,activation_required,cap_amount,cap_period
+Active Cash,Wells Fargo,0,AllOther,2,0.01,No,0
+Attune,Wells Fargo,0,AllOther,1,0.01,No,0
+Cash Wise Visa,Wells Fargo,0,AllOther,1.5,0.01,No,0
+Autograph,Wells Fargo,0,AllOther,1,0.01,No,0
+Autograph Journey,Wells Fargo,95,AllOther,1,0.01,No,0
+Quicksilver,Capital One,0,AllOther,1.5,0.01,No,0
+QuicksilverOne,Capital One,39,AllOther,1.5,0.01,No,0
+Quicksilver Student,Capital One,0,AllOther,1.5,0.01,No,0
+Quicksilver Secured,Capital One,0,AllOther,1.5,0.01,No,0
+Savor,Capital One,95,AllOther,1,0.01,No,0
+SavorOne,Capital One,0,AllOther,1,0.01,No,0
+SavorOne (Fair Credit),Capital One,39,AllOther,1,0.01,No,0
+Savor Student,Capital One,0,AllOther,1,0.01,No,0
+Journey Student,Capital One,0,AllOther,1,0.01,No,0
+Venture X,Capital One,395,AllOther,2,0.01,No,0
+Venture,Capital One,95,AllOther,2,0.01,No,0
+VentureOne,Capital One,0,AllOther,1.2,0.01,No,0
+Active Cash,Wells Fargo,0,Dining,2,0.01,No,0
+Attune,Wells Fargo,0,Dining,1,0.01,No,0
+Cash Wise Visa,Wells Fargo,0,Dining,1.5,0.01,No,0
+Autograph,Wells Fargo,0,Dining,3,0.01,No,0
+Autograph Journey,Wells Fargo,95,Dining,4,0.01,No,0
+Quicksilver,Capital One,0,Dining,1.5,0.01,No,0
+QuicksilverOne,Capital One,39,Dining,1.5,0.01,No,0
+Quicksilver Student,Capital One,0,Dining,1.5,0.01,No,0
+Quicksilver Secured,Capital One,0,Dining,1.5,0.01,No,0
+Savor,Capital One,95,Dining,4,0.01,No,0
+SavorOne,Capital One,0,Dining,3,0.01,No,0
+SavorOne (Fair Credit),Capital One,39,Dining,3,0.01,No,0
+Savor Student,Capital One,0,Dining,3,0.01,No,0
+Journey Student,Capital One,0,Dining,1,0.01,No,0
+Venture X,Capital One,395,Dining,2,0.01,No,0
+Venture,Capital One,95,Dining,2,0.01,No,0
+VentureOne,Capital One,0,Dining,1.2,0.01,No,0
+Active Cash,Wells Fargo,0,Groceries,2,0.01,No,0
+Attune,Wells Fargo,0,Groceries,1,0.01,No,0
+Cash Wise Visa,Wells Fargo,0,Groceries,1.5,0.01,No,0
+Autograph,Wells Fargo,0,Groceries,1,0.01,No,0
+Autograph Journey,Wells Fargo,95,Groceries,1,0.01,No,0
+Quicksilver,Capital One,0,Groceries,1.5,0.01,No,0
+QuicksilverOne,Capital One,39,Groceries,1.5,0.01,No,0
+Quicksilver Student,Capital One,0,Groceries,1.5,0.01,No,0
+Quicksilver Secured,Capital One,0,Groceries,1.5,0.01,No,0
+Savor,Capital One,95,Groceries,3,0.01,No,0
+SavorOne,Capital One,0,Groceries,3,0.01,No,0
+SavorOne (Fair Credit),Capital One,39,Groceries,3,0.01,No,0
+Savor Student,Capital One,0,Groceries,3,0.01,No,0
+Journey Student,Capital One,0,Groceries,1,0.01,No,0
+Venture X,Capital One,395,Groceries,2,0.01,No,0
+Venture,Capital One,95,Groceries,2,0.01,No,0
+VentureOne,Capital One,0,Groceries,1.2,0.01,No,0
+Active Cash,Wells Fargo,0,Gas,2,0.01,No,0
+Attune,Wells Fargo,0,Gas,1,0.01,No,0
+Cash Wise Visa,Wells Fargo,0,Gas,1.5,0.01,No,0
+Autograph,Wells Fargo,0,Gas,3,0.01,No,0
+Autograph Journey,Wells Fargo,95,Gas,3,0.01,No,0
+Quicksilver,Capital One,0,Gas,1.5,0.01,No,0
+QuicksilverOne,Capital One,39,Gas,1.5,0.01,No,0
+Quicksilver Student,Capital One,0,Gas,1.5,0.01,No,0
+Quicksilver Secured,Capital One,0,Gas,1.5,0.01,No,0
+Savor,Capital One,95,Gas,1,0.01,No,0
+SavorOne,Capital One,0,Gas,1,0.01,No,0
+SavorOne (Fair Credit),Capital One,39,Gas,1,0.01,No,0
+Savor Student,Capital One,0,Gas,1,0.01,No,0
+Journey Student,Capital One,0,Gas,1,0.01,No,0
+Venture X,Capital One,395,Gas,2,0.01,No,0
+Venture,Capital One,95,Gas,2,0.01,No,0
+VentureOne,Capital One,0,Gas,1.2,0.01,No,0
+Active Cash,Wells Fargo,0,Transit,2,0.01,No,0
+Attune,Wells Fargo,0,Transit,4,0.01,No,0
+Cash Wise Visa,Wells Fargo,0,Transit,1.5,0.01,No,0
+Autograph,Wells Fargo,0,Transit,3,0.01,No,0
+Autograph Journey,Wells Fargo,95,Transit,5,0.01,No,0
+Quicksilver,Capital One,0,Transit,1.5,0.01,No,0
+QuicksilverOne,Capital One,39,Transit,1.5,0.01,No,0
+Quicksilver Student,Capital One,0,Transit,1.5,0.01,No,0
+Quicksilver Secured,Capital One,0,Transit,1.5,0.01,No,0
+Savor,Capital One,95,Transit,1,0.01,No,0
+SavorOne,Capital One,0,Transit,1,0.01,No,0
+SavorOne (Fair Credit),Capital One,39,Transit,1,0.01,No,0
+Savor Student,Capital One,0,Transit,1,0.01,No,0
+Journey Student,Capital One,0,Transit,1,0.01,No,0
+Venture X,Capital One,395,Transit,2,0.01,No,0
+Venture,Capital One,95,Transit,2,0.01,No,0
+VentureOne,Capital One,0,Transit,1.2,0.01,No,0
+Active Cash,Wells Fargo,0,Travel,2,0.01,No,0
+Attune,Wells Fargo,0,Travel,1,0.01,No,0
+Cash Wise Visa,Wells Fargo,0,Travel,1.5,0.01,No,0
+Autograph,Wells Fargo,0,Travel,3,0.01,No,0
+Autograph Journey,Wells Fargo,95,Travel,4,0.01,No,0
+Quicksilver,Capital One,0,Travel,1.5,0.01,No,0
+QuicksilverOne,Capital One,39,Travel,1.5,0.01,No,0
+Quicksilver Student,Capital One,0,Travel,1.5,0.01,No,0
+Quicksilver Secured,Capital One,0,Travel,1.5,0.01,No,0
+Savor,Capital One,95,Travel,1,0.01,No,0
+SavorOne,Capital One,0,Travel,1,0.01,No,0
+SavorOne (Fair Credit),Capital One,39,Travel,1,0.01,No,0
+Savor Student,Capital One,0,Travel,1,0.01,No,0
+Journey Student,Capital One,0,Travel,1,0.01,No,0
+Venture X,Capital One,395,Travel,2,0.01,No,0
+Venture,Capital One,95,Travel,2,0.01,No,0
+VentureOne,Capital One,0,Travel,1.2,0.01,No,0
+Active Cash,Wells Fargo,0,Entertainment,2,0.01,No,0
+Attune,Wells Fargo,0,Entertainment,4,0.01,No,0
+Cash Wise Visa,Wells Fargo,0,Entertainment,1.5,0.01,No,0
+Autograph,Wells Fargo,0,Entertainment,3,0.01,No,0
+Autograph Journey,Wells Fargo,95,Entertainment,3,0.01,No,0
+Quicksilver,Capital One,0,Entertainment,1.5,0.01,No,0
+QuicksilverOne,Capital One,39,Entertainment,1.5,0.01,No,0
+Quicksilver Student,Capital One,0,Entertainment,1.5,0.01,No,0
+Quicksilver Secured,Capital One,0,Entertainment,1.5,0.01,No,0
+Savor,Capital One,95,Entertainment,4,0.01,No,0
+SavorOne,Capital One,0,Entertainment,3,0.01,No,0
+SavorOne (Fair Credit),Capital One,39,Entertainment,3,0.01,No,0
+Savor Student,Capital One,0,Entertainment,3,0.01,No,0
+Journey Student,Capital One,0,Entertainment,1,0.01,No,0
+Venture X,Capital One,395,Entertainment,2,0.01,No,0
+Venture,Capital One,95,Entertainment,2,0.01,No,0
+VentureOne,Capital One,0,Entertainment,1.2,0.01,No,0
+Active Cash,Wells Fargo,0,Streaming,2,0.01,No,0
+Attune,Wells Fargo,0,Streaming,1,0.01,No,0
+Cash Wise Visa,Wells Fargo,0,Streaming,1.5,0.01,No,0
+Autograph,Wells Fargo,0,Streaming,3,0.01,No,0
+Autograph Journey,Wells Fargo,95,Streaming,3,0.01,No,0
+Quicksilver,Capital One,0,Streaming,1.5,0.01,No,0
+QuicksilverOne,Capital One,39,Streaming,1.5,0.01,No,0
+Quicksilver Student,Capital One,0,Streaming,1.5,0.01,No,0
+Quicksilver Secured,Capital One,0,Streaming,1.5,0.01,No,0
+Savor,Capital One,95,Streaming,4,0.01,No,0
+SavorOne,Capital One,0,Streaming,3,0.01,No,0
+SavorOne (Fair Credit),Capital One,39,Streaming,3,0.01,No,0
+Savor Student,Capital One,0,Streaming,3,0.01,No,0
+Journey Student,Capital One,0,Streaming,1,0.01,No,0
+Venture X,Capital One,395,Streaming,2,0.01,No,0
+Venture,Capital One,95,Streaming,2,0.01,No,0
+VentureOne,Capital One,0,Streaming,1.2,0.01,No,0
+Active Cash,Wells Fargo,0,PhonePlans,2,0.01,No,0
+Attune,Wells Fargo,0,PhonePlans,4,0.01,No,0
+Cash Wise Visa,Wells Fargo,0,PhonePlans,1.5,0.01,No,0
+Autograph,Wells Fargo,0,PhonePlans,3,0.01,No,0
+Autograph Journey,Wells Fargo,95,PhonePlans,3,0.01,No,0
+Quicksilver,Capital One,0,PhonePlans,1.5,0.01,No,0
+QuicksilverOne,Capital One,39,PhonePlans,1.5,0.01,No,0
+Quicksilver Student,Capital One,0,PhonePlans,1.5,0.01,No,0
+Quicksilver Secured,Capital One,0,PhonePlans,1.5,0.01,No,0
+Savor,Capital One,95,PhonePlans,1,0.01,No,0
+SavorOne,Capital One,0,PhonePlans,1,0.01,No,0
+SavorOne (Fair Credit),Capital One,39,PhonePlans,1,0.01,No,0
+Savor Student,Capital One,0,PhonePlans,1,0.01,No,0
+Journey Student,Capital One,0,PhonePlans,1,0.01,No,0
+Venture X,Capital One,395,PhonePlans,2,0.01,No,0
+Venture,Capital One,95,PhonePlans,2,0.01,No,0
+VentureOne,Capital One,0,PhonePlans,1.2,0.01,No,0
+Active Cash,Wells Fargo,0,Gym,2,0.01,No,0
+Attune,Wells Fargo,0,Gym,4,0.01,No,0
+Cash Wise Visa,Wells Fargo,0,Gym,1.5,0.01,No,0
+Autograph,Wells Fargo,0,Gym,1,0.01,No,0
+Autograph Journey,Wells Fargo,95,Gym,1,0.01,No,0
+Quicksilver,Capital One,0,Gym,1.5,0.01,No,0
+QuicksilverOne,Capital One,39,Gym,1.5,0.01,No,0
+Quicksilver Student,Capital One,0,Gym,1.5,0.01,No,0
+Quicksilver Secured,Capital One,0,Gym,1.5,0.01,No,0
+Savor,Capital One,95,Gym,1,0.01,No,0
+SavorOne,Capital One,0,Gym,1,0.01,No,0
+SavorOne (Fair Credit),Capital One,39,Gym,1,0.01,No,0
+Savor Student,Capital One,0,Gym,1,0.01,No,0
+Journey Student,Capital One,0,Gym,1,0.01,No,0
+Venture X,Capital One,395,Gym,2,0.01,No,0
+Venture,Capital One,95,Gym,2,0.01,No,0
+VentureOne,Capital One,0,Gym,1.2,0.01,No,0
+Active Cash,Wells Fargo,0,Salon,2,0.01,No,0
+Attune,Wells Fargo,0,Salon,4,0.01,No,0
+Cash Wise Visa,Wells Fargo,0,Salon,1.5,0.01,No,0
+Autograph,Wells Fargo,0,Salon,1,0.01,No,0
+Autograph Journey,Wells Fargo,95,Salon,1,0.01,No,0
+Quicksilver,Capital One,0,Salon,1.5,0.01,No,0
+QuicksilverOne,Capital One,39,Salon,1.5,0.01,No,0
+Quicksilver Student,Capital One,0,Salon,1.5,0.01,No,0
+Quicksilver Secured,Capital One,0,Salon,1.5,0.01,No,0
+Savor,Capital One,95,Salon,1,0.01,No,0
+SavorOne,Capital One,0,Salon,1,0.01,No,0
+SavorOne (Fair Credit),Capital One,39,Salon,1,0.01,No,0
+Savor Student,Capital One,0,Salon,1,0.01,No,0
+Journey Student,Capital One,0,Salon,1,0.01,No,0
+Venture X,Capital One,395,Salon,2,0.01,No,0
+Venture,Capital One,95,Salon,2,0.01,No,0
+VentureOne,Capital One,0,Salon,1.2,0.01,No,0
+Active Cash,Wells Fargo,0,EVCharging,2,0.01,No,0
+Attune,Wells Fargo,0,EVCharging,4,0.01,No,0
+Cash Wise Visa,Wells Fargo,0,EVCharging,1.5,0.01,No,0
+Autograph,Wells Fargo,0,EVCharging,1,0.01,No,0
+Autograph Journey,Wells Fargo,95,EVCharging,1,0.01,No,0
+Quicksilver,Capital One,0,EVCharging,1.5,0.01,No,0
+QuicksilverOne,Capital One,39,EVCharging,1.5,0.01,No,0
+Quicksilver Student,Capital One,0,EVCharging,1.5,0.01,No,0
+Quicksilver Secured,Capital One,0,EVCharging,1.5,0.01,No,0
+Savor,Capital One,95,EVCharging,1,0.01,No,0
+SavorOne,Capital One,0,EVCharging,1,0.01,No,0
+SavorOne (Fair Credit),Capital One,39,EVCharging,1,0.01,No,0
+Savor Student,Capital One,0,EVCharging,1,0.01,No,0
+Journey Student,Capital One,0,EVCharging,1,0.01,No,0
+Venture X,Capital One,395,EVCharging,2,0.01,No,0
+Venture,Capital One,95,EVCharging,2,0.01,No,0
+VentureOne,Capital One,0,EVCharging,1.2,0.01,No,0
+Active Cash,Wells Fargo,0,PortalHotelsCars,0,0.01,No,0
+Attune,Wells Fargo,0,PortalHotelsCars,0,0.01,No,0
+Cash Wise Visa,Wells Fargo,0,PortalHotelsCars,0,0.01,No,0
+Autograph,Wells Fargo,0,PortalHotelsCars,0,0.01,No,0
+Autograph Journey,Wells Fargo,95,PortalHotelsCars,0,0.01,No,0
+Quicksilver,Capital One,0,PortalHotelsCars,0,0.01,No,0
+QuicksilverOne,Capital One,39,PortalHotelsCars,0,0.01,No,0
+Quicksilver Student,Capital One,0,PortalHotelsCars,0,0.01,No,0
+Quicksilver Secured,Capital One,0,PortalHotelsCars,0,0.01,No,0
+Savor,Capital One,95,PortalHotelsCars,0,0.01,No,0
+SavorOne,Capital One,0,PortalHotelsCars,0,0.01,No,0
+SavorOne (Fair Credit),Capital One,39,PortalHotelsCars,0,0.01,No,0
+Savor Student,Capital One,0,PortalHotelsCars,0,0.01,No,0
+Journey Student,Capital One,0,PortalHotelsCars,0,0.01,No,0
+Venture X,Capital One,395,PortalHotelsCars,10,0.01,No,0
+Venture,Capital One,95,PortalHotelsCars,5,0.01,No,0
+VentureOne,Capital One,0,PortalHotelsCars,5,0.01,No,0
+Active Cash,Wells Fargo,0,PortalFlights,0,0.01,No,0
+Attune,Wells Fargo,0,PortalFlights,0,0.01,No,0
+Cash Wise Visa,Wells Fargo,0,PortalFlights,0,0.01,No,0
+Autograph,Wells Fargo,0,PortalFlights,0,0.01,No,0
+Autograph Journey,Wells Fargo,95,PortalFlights,0,0.01,No,0
+Quicksilver,Capital One,0,PortalFlights,0,0.01,No,0
+QuicksilverOne,Capital One,39,PortalFlights,0,0.01,No,0
+Quicksilver Student,Capital One,0,PortalFlights,0,0.01,No,0
+Quicksilver Secured,Capital One,0,PortalFlights,0,0.01,No,0
+Savor,Capital One,95,PortalFlights,0,0.01,No,0
+SavorOne,Capital One,0,PortalFlights,0,0.01,No,0
+SavorOne (Fair Credit),Capital One,39,PortalFlights,0,0.01,No,0
+Savor Student,Capital One,0,PortalFlights,0,0.01,No,0
+Journey Student,Capital One,0,PortalFlights,0,0.01,No,0
+Venture X,Capital One,395,PortalFlights,5,0.01,No,0
+Venture,Capital One,95,PortalFlights,2,0.01,No,0
+VentureOne,Capital One,0,PortalFlights,1.2,0.01,No,0
+Active Cash,Wells Fargo,0,AllOther_OnTimeBonus,0,0.01,No,0
+Attune,Wells Fargo,0,AllOther_OnTimeBonus,0,0.01,No,0
+Cash Wise Visa,Wells Fargo,0,AllOther_OnTimeBonus,0,0.01,No,0
+Autograph,Wells Fargo,0,AllOther_OnTimeBonus,0,0.01,No,0
+Autograph Journey,Wells Fargo,95,AllOther_OnTimeBonus,0,0.01,No,0
+Quicksilver,Capital One,0,AllOther_OnTimeBonus,0,0.01,No,0
+QuicksilverOne,Capital One,39,AllOther_OnTimeBonus,0,0.01,No,0
+Quicksilver Student,Capital One,0,AllOther_OnTimeBonus,0,0.01,No,0
+Quicksilver Secured,Capital One,0,AllOther_OnTimeBonus,0,0.01,No,0
+Savor,Capital One,95,AllOther_OnTimeBonus,0,0.01,No,0
+SavorOne,Capital One,0,AllOther_OnTimeBonus,0,0.01,No,0
+SavorOne (Fair Credit),Capital One,39,AllOther_OnTimeBonus,0,0.01,No,0
+Savor Student,Capital One,0,AllOther_OnTimeBonus,0,0.01,No,0
+Journey Student,Capital One,0,AllOther_OnTimeBonus,0.2,0.01,No,0
+Venture X,Capital One,395,AllOther_OnTimeBonus,0,0.01,No,0
+Venture,Capital One,95,AllOther_OnTimeBonus,0,0.01,No,0
+VentureOne,Capital One,0,AllOther_OnTimeBonus,0,0.01,No,0
+Active Cash,Wells Fargo,0,Drugstores,2,0.01,No,0
+Attune,Wells Fargo,0,Drugstores,1,0.01,No,0
+Cash Wise Visa,Wells Fargo,0,Drugstores,1.5,0.01,No,0
+Autograph,Wells Fargo,0,Drugstores,1,0.01,No,0
+Autograph Journey,Wells Fargo,95,Drugstores,1,0.01,No,0
+Quicksilver,Capital One,0,Drugstores,1.5,0.01,No,0
+QuicksilverOne,Capital One,39,Drugstores,1.5,0.01,No,0
+Quicksilver Student,Capital One,0,Drugstores,1.5,0.01,No,0
+Quicksilver Secured,Capital One,0,Drugstores,1.5,0.01,No,0
+Savor,Capital One,95,Drugstores,1,0.01,No,0
+SavorOne,Capital One,0,Drugstores,1,0.01,No,0
+SavorOne (Fair Credit),Capital One,39,Drugstores,1,0.01,No,0
+Savor Student,Capital One,0,Drugstores,1,0.01,No,0
+Journey Student,Capital One,0,Drugstores,1,0.01,No,0
+Venture X,Capital One,395,Drugstores,2,0.01,No,0
+Venture,Capital One,95,Drugstores,2,0.01,No,0
+VentureOne,Capital One,0,Drugstores,1.2,0.01,No,0
+Unlimited Cash Rewards Credit Card,Bank of America,0,AllOther,1.5,0.01,No,0
+Unlimited Cash Rewards Credit Card,Bank of America,0,Dining,1.5,0.01,No,0
+Unlimited Cash Rewards Credit Card,Bank of America,0,Groceries,1.5,0.01,No,0
+Unlimited Cash Rewards Credit Card,Bank of America,0,Gas,1.5,0.01,No,0
+Unlimited Cash Rewards Credit Card,Bank of America,0,Transit,1.5,0.01,No,0
+Unlimited Cash Rewards Credit Card,Bank of America,0,Travel,1.5,0.01,No,0
+Unlimited Cash Rewards Credit Card,Bank of America,0,Entertainment,1.5,0.01,No,0
+Unlimited Cash Rewards Credit Card,Bank of America,0,Streaming,1.5,0.01,No,0
+Unlimited Cash Rewards Credit Card,Bank of America,0,PhonePlans,1.5,0.01,No,0
+Unlimited Cash Rewards Credit Card,Bank of America,0,Gym,1.5,0.01,No,0
+Unlimited Cash Rewards Credit Card,Bank of America,0,Salon,1.5,0.01,No,0
+Unlimited Cash Rewards Credit Card,Bank of America,0,EVCharging,1.5,0.01,No,0
+Unlimited Cash Rewards Credit Card,Bank of America,0,PortalHotelsCars,1.5,0.01,No,0
+Unlimited Cash Rewards Credit Card,Bank of America,0,PortalFlights,1.5,0.01,No,0
+Unlimited Cash Rewards Credit Card,Bank of America,0,AllOther_OnTimeBonus,1.5,0.01,No,0
+Unlimited Cash Rewards Credit Card,Bank of America,0,Drugstores,1.5,0.01,No,0
+Premium Rewards Elite Credit Card,Bank of America,550,AllOther,1.5,0.01,No,0
+Premium Rewards Elite Credit Card,Bank of America,550,Dining,2,0.01,No,0
+Premium Rewards Elite Credit Card,Bank of America,550,Groceries,1.5,0.01,No,0
+Premium Rewards Elite Credit Card,Bank of America,550,Gas,1.5,0.01,No,0
+Premium Rewards Elite Credit Card,Bank of America,550,Transit,1.5,0.01,No,0
+Premium Rewards Elite Credit Card,Bank of America,550,Travel,2,0.01,No,0
+Premium Rewards Elite Credit Card,Bank of America,550,Entertainment,1.5,0.01,No,0
+Premium Rewards Elite Credit Card,Bank of America,550,Streaming,1.5,0.01,No,0
+Premium Rewards Elite Credit Card,Bank of America,550,PhonePlans,1.5,0.01,No,0
+Premium Rewards Elite Credit Card,Bank of America,550,Gym,1.5,0.01,No,0
+Premium Rewards Elite Credit Card,Bank of America,550,Salon,1.5,0.01,No,0
+Premium Rewards Elite Credit Card,Bank of America,550,EVCharging,1.5,0.01,No,0
+Premium Rewards Elite Credit Card,Bank of America,550,PortalHotelsCars,1.5,0.01,No,0
+Premium Rewards Elite Credit Card,Bank of America,550,PortalFlights,1.5,0.01,No,0
+Premium Rewards Elite Credit Card,Bank of America,550,AllOther_OnTimeBonus,1.5,0.01,No,0
+Premium Rewards Elite Credit Card,Bank of America,550,Drugstores,1.5,0.01,No,0
+Premium Rewards Credit Card,Bank of America,95,AllOther,1.5,0.01,No,0
+Premium Rewards Credit Card,Bank of America,95,Dining,2,0.01,No,0
+Premium Rewards Credit Card,Bank of America,95,Groceries,1.5,0.01,No,0
+Premium Rewards Credit Card,Bank of America,95,Gas,1.5,0.01,No,0
+Premium Rewards Credit Card,Bank of America,95,Transit,1.5,0.01,No,0
+Premium Rewards Credit Card,Bank of America,95,Travel,2,0.01,No,0
+Premium Rewards Credit Card,Bank of America,95,Entertainment,1.5,0.01,No,0
+Premium Rewards Credit Card,Bank of America,95,Streaming,1.5,0.01,No,0
+Premium Rewards Credit Card,Bank of America,95,PhonePlans,1.5,0.01,No,0
+Premium Rewards Credit Card,Bank of America,95,Gym,1.5,0.01,No,0
+Premium Rewards Credit Card,Bank of America,95,Salon,1.5,0.01,No,0
+Premium Rewards Credit Card,Bank of America,95,EVCharging,1.5,0.01,No,0
+Premium Rewards Credit Card,Bank of America,95,PortalHotelsCars,1.5,0.01,No,0
+Premium Rewards Credit Card,Bank of America,95,PortalFlights,1.5,0.01,No,0
+Premium Rewards Credit Card,Bank of America,95,AllOther_OnTimeBonus,1.5,0.01,No,0
+Premium Rewards Credit Card,Bank of America,95,Drugstores,1.5,0.01,No,0
+it Chrome,Discover,0,AllOther,1,0.01,No,1000,quarterly
+it Chrome,Discover,0,Dining,2,0.01,No,1000,quarterly
+it Chrome,Discover,0,Groceries,1,0.01,No,1000,quarterly
+it Chrome,Discover,0,Gas,2,0.01,No,1000,quarterly
+it Chrome,Discover,0,Transit,1,0.01,No,1000,quarterly
+it Chrome,Discover,0,Travel,1,0.01,No,1000,quarterly
+it Chrome,Discover,0,Entertainment,1,0.01,No,1000,quarterly
+it Chrome,Discover,0,Streaming,1,0.01,No,1000,quarterly
+it Chrome,Discover,0,PhonePlans,1,0.01,No,1000,quarterly
+it Chrome,Discover,0,Gym,1,0.01,No,1000,quarterly
+it Chrome,Discover,0,Salon,1,0.01,No,1000,quarterly
+it Chrome,Discover,0,EVCharging,1,0.01,No,1000,quarterly
+it Chrome,Discover,0,PortalHotelsCars,1,0.01,No,1000,quarterly
+it Chrome,Discover,0,PortalFlights,1,0.01,No,1000,quarterly
+it Chrome,Discover,0,AllOther_OnTimeBonus,1,0.01,No,1000,quarterly
+it Chrome,Discover,0,Drugstores,1,0.01,No,1000,quarterly
+Blue Cash Preferred Card,American Express,95,AllOther,1,0.01,No,0
+Blue Cash Preferred Card,American Express,95,Dining,1,0.01,No,0
+Blue Cash Preferred Card,American Express,95,Groceries,6,0.01,No,0
+Blue Cash Preferred Card,American Express,95,Gas,3,0.01,No,0
+Blue Cash Preferred Card,American Express,95,Transit,3,0.01,No,0
+Blue Cash Preferred Card,American Express,95,Travel,1,0.01,No,0
+Blue Cash Preferred Card,American Express,95,Entertainment,1,0.01,No,0
+Blue Cash Preferred Card,American Express,95,Streaming,6,0.01,No,0
+Blue Cash Preferred Card,American Express,95,PhonePlans,1,0.01,No,0
+Blue Cash Preferred Card,American Express,95,Gym,1,0.01,No,0
+Blue Cash Preferred Card,American Express,95,Salon,1,0.01,No,0
+Blue Cash Preferred Card,American Express,95,EVCharging,1,0.01,No,0
+Blue Cash Preferred Card,American Express,95,PortalHotelsCars,1,0.01,No,0
+Blue Cash Preferred Card,American Express,95,PortalFlights,1,0.01,No,0
+Blue Cash Preferred Card,American Express,95,AllOther_OnTimeBonus,1,0.01,No,0
+Blue Cash Preferred Card,American Express,95,Drugstores,1,0.01,No,0
+Sapphire Reserve,Chase,795,AllOther,1,0.01,No,0
+Sapphire Reserve,Chase,795,Dining,3,0.01,No,0
+Sapphire Reserve,Chase,795,Groceries,1,0.01,No,0
+Sapphire Reserve,Chase,795,Gas,1,0.01,No,0
+Sapphire Reserve,Chase,795,Transit,1,0.01,No,0
+Sapphire Reserve,Chase,795,Travel,4,0.01,No,0
+Sapphire Reserve,Chase,795,Entertainment,1,0.01,No,0
+Sapphire Reserve,Chase,795,Streaming,1,0.01,No,0
+Sapphire Reserve,Chase,795,PhonePlans,1,0.01,No,0
+Sapphire Reserve,Chase,795,Gym,1,0.01,No,0
+Sapphire Reserve,Chase,795,Salon,1,0.01,No,0
+Sapphire Reserve,Chase,795,EVCharging,1,0.01,No,0
+Sapphire Reserve,Chase,795,PortalHotelsCars,8,0.01,No,0
+Sapphire Reserve,Chase,795,PortalFlights,8,0.01,No,0
+Sapphire Reserve,Chase,795,AllOther_OnTimeBonus,1,0.01,No,0
+Sapphire Reserve,Chase,795,Drugstores,1,0.01,No,0
+Sapphire Preferred,Chase,95,AllOther,1,0.01,No,0
+Sapphire Preferred,Chase,95,Dining,3,0.01,No,0
+Sapphire Preferred,Chase,95,Groceries,3,0.01,No,0
+Sapphire Preferred,Chase,95,Gas,1,0.01,No,0
+Sapphire Preferred,Chase,95,Transit,1,0.01,No,0
+Sapphire Preferred,Chase,95,Travel,1,0.01,No,0
+Sapphire Preferred,Chase,95,Entertainment,1,0.01,No,0
+Sapphire Preferred,Chase,95,Streaming,3,0.01,No,0
+Sapphire Preferred,Chase,95,PhonePlans,1,0.01,No,0
+Sapphire Preferred,Chase,95,Gym,1,0.01,No,0
+Sapphire Preferred,Chase,95,Salon,1,0.01,No,0
+Sapphire Preferred,Chase,95,EVCharging,1,0.01,No,0
+Sapphire Preferred,Chase,95,PortalHotelsCars,5,0.01,No,0
+Sapphire Preferred,Chase,95,PortalFlights,5,0.01,No,0
+Sapphire Preferred,Chase,95,AllOther_OnTimeBonus,1,0.01,No,0
+Sapphire Preferred,Chase,95,Drugstores,1,0.01,No,0
+Freedom Unlimited,Chase,0,AllOther,1.5,0.01,No,0
+Freedom Unlimited,Chase,0,Dining,3,0.01,No,0
+Freedom Unlimited,Chase,0,Groceries,1.5,0.01,No,0
+Freedom Unlimited,Chase,0,Gas,1.5,0.01,No,0
+Freedom Unlimited,Chase,0,Transit,1.5,0.01,No,0
+Freedom Unlimited,Chase,0,Travel,1.5,0.01,No,0
+Freedom Unlimited,Chase,0,Entertainment,1.5,0.01,No,0
+Freedom Unlimited,Chase,0,Streaming,1.5,0.01,No,0
+Freedom Unlimited,Chase,0,PhonePlans,1.5,0.01,No,0
+Freedom Unlimited,Chase,0,Gym,1.5,0.01,No,0
+Freedom Unlimited,Chase,0,Salon,1.5,0.01,No,0
+Freedom Unlimited,Chase,0,EVCharging,1.5,0.01,No,0
+Freedom Unlimited,Chase,0,PortalHotelsCars,5,0.01,No,0
+Freedom Unlimited,Chase,0,PortalFlights,5,0.01,No,0
+Freedom Unlimited,Chase,0,AllOther_OnTimeBonus,1.5,0.01,No,0
+Freedom Unlimited,Chase,0,Drugstores,3,0.01,No,0
+Freedom Flex,Chase,0,AllOther,1,0.01,Yes,1500,quarterly
+Freedom Flex,Chase,0,Dining,3,0.01,Yes,1500,quarterly
+Freedom Flex,Chase,0,Groceries,1,0.01,Yes,1500,quarterly
+Freedom Flex,Chase,0,Gas,1,0.01,Yes,1500,quarterly
+Freedom Flex,Chase,0,Transit,1,0.01,Yes,1500,quarterly
+Freedom Flex,Chase,0,Travel,1,0.01,Yes,1500,quarterly
+Freedom Flex,Chase,0,Entertainment,1,0.01,Yes,1500,quarterly
+Freedom Flex,Chase,0,Streaming,1,0.01,Yes,1500,quarterly
+Freedom Flex,Chase,0,PhonePlans,1,0.01,Yes,1500,quarterly
+Freedom Flex,Chase,0,Gym,1,0.01,Yes,1500,quarterly
+Freedom Flex,Chase,0,Salon,1,0.01,Yes,1500,quarterly
+Freedom Flex,Chase,0,EVCharging,1,0.01,Yes,1500,quarterly
+Freedom Flex,Chase,0,PortalHotelsCars,5,0.01,Yes,1500,quarterly
+Freedom Flex,Chase,0,PortalFlights,5,0.01,Yes,1500,quarterly
+Freedom Flex,Chase,0,AllOther_OnTimeBonus,1,0.01,Yes,1500,quarterly
+Freedom Flex,Chase,0,Drugstores,1,0.01,Yes,1500,quarterly
+Strata Elite,Citi,595,AllOther,1.5,0.01,No,0
+Strata Elite,Citi,595,Dining,3,0.01,No,0
+Strata Elite,Citi,595,Groceries,1.5,0.01,No,0
+Strata Elite,Citi,595,Gas,1.5,0.01,No,0
+Strata Elite,Citi,595,Transit,1.5,0.01,No,0
+Strata Elite,Citi,595,Travel,1.5,0.01,No,0
+Strata Elite,Citi,595,Entertainment,1.5,0.01,No,0
+Strata Elite,Citi,595,Streaming,1.5,0.01,No,0
+Strata Elite,Citi,595,PhonePlans,1.5,0.01,No,0
+Strata Elite,Citi,595,Gym,1.5,0.01,No,0
+Strata Elite,Citi,595,Salon,1.5,0.01,No,0
+Strata Elite,Citi,595,EVCharging,1.5,0.01,No,0
+Strata Elite,Citi,595,PortalHotelsCars,12,0.01,No,0
+Strata Elite,Citi,595,PortalFlights,6,0.01,No,0
+Strata Elite,Citi,595,AllOther_OnTimeBonus,1.5,0.01,No,0
+Strata Elite,Citi,595,Drugstores,1.5,0.01,No,0
+Strata Premier,Citi,95,AllOther,1,0.01,No,0
+Strata Premier,Citi,95,Dining,3,0.01,No,0
+Strata Premier,Citi,95,Groceries,1,0.01,No,0
+Strata Premier,Citi,95,Gas,3,0.01,No,0
+Strata Premier,Citi,95,Transit,3,0.01,No,0
+Strata Premier,Citi,95,Travel,3,0.01,No,0
+Strata Premier,Citi,95,Entertainment,1,0.01,No,0
+Strata Premier,Citi,95,Streaming,1,0.01,No,0
+Strata Premier,Citi,95,PhonePlans,1,0.01,No,0
+Strata Premier,Citi,95,Gym,1,0.01,No,0
+Strata Premier,Citi,95,Salon,1,0.01,No,0
+Strata Premier,Citi,95,EVCharging,3,0.01,No,0
+Strata Premier,Citi,95,PortalHotelsCars,10,0.01,No,0
+Strata Premier,Citi,95,PortalFlights,10,0.01,No,0
+Strata Premier,Citi,95,AllOther_OnTimeBonus,1,0.01,No,0
+Strata Premier,Citi,95,Drugstores,1,0.01,No,0
+Strata,Citi,0,AllOther,1,0.01,No,0
+Strata,Citi,0,Dining,2,0.01,No,0
+Strata,Citi,0,Groceries,3,0.01,No,0
+Strata,Citi,0,Gas,3,0.01,No,0
+Strata,Citi,0,Transit,3,0.01,No,0
+Strata,Citi,0,Travel,1,0.01,No,0
+Strata,Citi,0,Entertainment,1,0.01,No,0
+Strata,Citi,0,Streaming,1,0.01,No,0
+Strata,Citi,0,PhonePlans,1,0.01,No,0
+Strata,Citi,0,Gym,1,0.01,No,0
+Strata,Citi,0,Salon,1,0.01,No,0
+Strata,Citi,0,EVCharging,3,0.01,No,0
+Strata,Citi,0,PortalHotelsCars,5,0.01,No,0
+Strata,Citi,0,PortalFlights,5,0.01,No,0
+Strata,Citi,0,AllOther_OnTimeBonus,1,0.01,No,0
+Strata,Citi,0,Drugstores,1,0.01,No,0
+Double Cash,Citi,0,AllOther,2,0.01,No,0
+Double Cash,Citi,0,Dining,2,0.01,No,0
+Double Cash,Citi,0,Groceries,2,0.01,No,0
+Double Cash,Citi,0,Gas,2,0.01,No,0
+Double Cash,Citi,0,Transit,2,0.01,No,0
+Double Cash,Citi,0,Travel,2,0.01,No,0
+Double Cash,Citi,0,Entertainment,2,0.01,No,0
+Double Cash,Citi,0,Streaming,2,0.01,No,0
+Double Cash,Citi,0,PhonePlans,2,0.01,No,0
+Double Cash,Citi,0,Gym,2,0.01,No,0
+Double Cash,Citi,0,Salon,2,0.01,No,0
+Double Cash,Citi,0,EVCharging,2,0.01,No,0
+Double Cash,Citi,0,PortalHotelsCars,5,0.01,No,0
+Double Cash,Citi,0,PortalFlights,5,0.01,No,0
+Double Cash,Citi,0,AllOther_OnTimeBonus,2,0.01,No,0
+Double Cash,Citi,0,Drugstores,2,0.01,No,0

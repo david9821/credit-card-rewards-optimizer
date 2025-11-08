@@ -1,0 +1,460 @@
+# Page 2: Credit Card Optimizer
+#
+# Upload transactions and display line + pie charts with dropdowns. An Optimize
+# button runs the dummy optimizer and shows results in an offcanvas.
+
+import pandas as pd
+import plotly.express as px
+import dash
+from dash import Input, Output, State, callback_context, dcc, html
+import dash_bootstrap_components as dbc
+
+from optimize_usr import run_optimization_pure
+from utils import parse_contents, load_carddata
+
+
+TITLE = "Credit Card Points Optimizer"
+PAGE_TITLE = "Optimizer"
+
+dash.register_page(
+    __name__,
+    name=PAGE_TITLE,
+    title=f"{PAGE_TITLE} | {TITLE}",
+)
+
+
+def layout():
+    uploader = dcc.Upload(
+        id='upload-data',
+        children=html.Div([
+            'Drag and Drop or ',
+            html.A('Select Files')
+        ]),
+        style={
+            'width': '100%',
+            'height': '60px',
+            'lineHeight': '60px',
+            'borderWidth': '1px',
+            'borderStyle': 'dashed',
+            'borderRadius': '5px',
+            'textAlign': 'center',
+            'margin': '10px'
+        },
+        # Do not allow multiple files to be uploaded
+        multiple=False
+    )
+
+    # Two chart sections, each with its own dropdown
+    line_section = html.Div(
+        [
+            html.Div(
+                [
+                    dcc.Dropdown(
+                        id="line-mode",
+                        options=[
+                            {"label": "Spending by year", "value": "year"},
+                            {"label": "Spending by month", "value": "month"},
+                            {"label": "Spending by quarter", "value": "quarter"},
+                        ],
+                        value="year",
+                        clearable=False,
+                        style={"width": "70%"},
+                    )
+                ],
+                className="chart-controls",
+            ),
+            html.Div(id="line-chart-container"),
+        ],
+        className="chart-box",
+    )
+
+    pie_section = html.Div(
+        [
+            html.Div(
+                [
+                    dcc.Dropdown(
+                        id="pie-mode",
+                        options=[
+                            {"label": "Spending by category", "value": "category"},
+                            {"label": "Spending by weekday", "value": "weekday"},
+                            {"label": "Spending by quarter", "value": "quarter"},
+                        ],
+                        value="category",
+                        clearable=False,
+                        style={"width": "70%"},
+                    )
+                ],
+                className="chart-controls",
+            ),
+            html.Div(id="pie-chart-container"),
+        ],
+        className="chart-box",
+    )
+
+    optimize_btn = html.Button("Optimize", id="optimize-btn", className="btn-strong")
+    
+    tab1 = dbc.Tab(label="Insights", tab_id="insights", children=[
+                dbc.Row([
+                    dbc.Col([
+                        # Content for the first column
+                        pie_section
+                    ], width=6), # This column takes up 6 out of 12 columns
+                    dbc.Col([
+                        # Content for the second column
+                        line_section
+                    ], width=6), # This column takes up 6 out of 12 columns
+                ])
+            ])
+    
+    tab2 = dbc.Tab(label="Recommendations", tab_id="recommendations", children=[
+                dbc.Row([
+                    dbc.Col([
+                        # Content for the first column
+                        # pie_section
+                    ], width=6), # This column takes up 6 out of 12 columns
+                    dbc.Col([
+                        # Content for the second column
+                        # line_section
+                    ], width=6), # This column takes up 6 out of 12 columns
+                ]),
+                # Container where optimization results will be rendered
+                html.Div(id="recommendations-container", style={"marginTop": "16px"}),
+            ])
+
+    tabs = dbc.Tabs([tab1, tab2], id="main-tabs", active_tab="insights")
+
+
+    # tabs = dbc.Tabs(
+    #     [dbc.Tab(tab1_content, label="Insights"),
+    #     dbc.Tab(tab2_content, label="Recommendations"),
+    #     ])
+
+      
+
+    page_layout = [html.H3("Credit Card Points Optimizer"),
+        html.H4("Instructions:"),
+        html.Ol([
+            html.Li("Upload your credit card transactions file to see a summary of your spending."),
+            html.Li("Click the 'Optimize' buttom to view credit card recommendations tailored to your spending habits."),
+        ]),
+        html.Hr(),
+    uploader,
+    html.Div([optimize_btn], className="optimize-container"),
+        html.Hr(),
+        html.Div(tabs)]
+
+    return page_layout
+
+
+def _prepare_agg(df, mode):
+    """Aggregate df into timeseries for line chart based on mode.
+    Robust to column naming and ensures 'period' and 'amount' columns exist.
+    """
+    df = df.copy()
+    # Ensure correct dtypes
+    df["DATE"] = pd.to_datetime(df["DATE"], errors="coerce")
+    df = df.dropna(subset=["DATE"])  # drop rows with invalid dates
+    df["MERCHANDISE_AMT"] = pd.to_numeric(
+        df["MERCHANDISE_AMT"], errors="coerce"
+    ).fillna(0.0)
+
+    if mode == "year":
+        s = (
+            df.assign(period=df["DATE"].dt.year)
+            .groupby("period", as_index=False)["MERCHANDISE_AMT"]
+            .sum()
+        )
+    elif mode == "month":
+        s = (
+            df.assign(period=df["DATE"].dt.to_period("M").astype(str))
+            .groupby("period", as_index=False)["MERCHANDISE_AMT"]
+            .sum()
+        )
+    else:
+        s = (
+            df.assign(period=df["DATE"].dt.to_period("Q").astype(str))
+            .groupby("period", as_index=False)["MERCHANDISE_AMT"]
+            .sum()
+        )
+    s = s.rename(columns={"MERCHANDISE_AMT": "amount"})
+    return s
+
+
+##### CALLBACKS #####
+
+def register_callbacks(app):
+    @app.callback(
+        Output("line-chart-container", "children"),
+        Output("pie-chart-container", "children"),
+        Input("upload-data", "contents"),
+        Input("upload-data", "filename"),
+        Input("line-mode", "value"),
+        Input("pie-mode", "value"),
+    )
+    def update_charts(contents, filename, line_mode, pie_mode):
+        # Return placeholder if no data uploaded
+        if not contents:
+            line_placeholder = html.Div(
+                "No data uploaded. Please upload a file to see the chart.",
+                style={"textAlign": "center", "color": "#888", "padding": "60px"},
+            )
+            pie_placeholder = html.Div(
+                "No data uploaded. Please upload a file to see the chart.",
+                style={"textAlign": "center", "color": "#888", "padding": "60px"},
+            )
+            return line_placeholder, pie_placeholder
+
+        try:
+            # Parse uploaded file
+            df = parse_contents(contents, filename)
+
+            # Ensure required columns exist and rename if needed
+            df = df.rename(
+                columns={
+                    "date": "DATE",
+                    "merchant": "MERCHANT",
+                    "amount": "MERCHANDISE_AMT",
+                    "category": "CAT_DESCR",
+                }
+            )
+
+            # Validate required columns for charts
+            required_cols = ["DATE", "MERCHANDISE_AMT"]  # Only need these for charts
+            missing = [col for col in required_cols if col not in df.columns]
+            if missing:
+                error_msg = f"Missing required columns: {', '.join(missing)}"
+                return (
+                    html.Div(
+                        error_msg,
+                        style={
+                            "textAlign": "center",
+                            "color": "#b91c1c",
+                            "padding": "60px",
+                        },
+                    ),
+                    html.Div(
+                        error_msg,
+                        style={
+                            "textAlign": "center",
+                            "color": "#b91c1c",
+                            "padding": "60px",
+                        },
+                    ),
+                )
+
+        except Exception as e:
+            error_msg = f"Error parsing file: {str(e)}"
+            error_div = html.Div(
+                error_msg,
+                style={"textAlign": "center", "color": "#b91c1c", "padding": "60px"},
+            )
+            return error_div, error_div
+
+        # Prepare line chart with fallback: if only one year present, show monthly instead
+        line_agg = _prepare_agg(df, line_mode)
+        used_mode = line_mode
+        title_note = ""
+        if line_mode == "year" and len(line_agg.index) <= 1:
+            used_mode = "month"
+            line_agg = _prepare_agg(df, used_mode)
+            title_note = " "
+
+        
+        line_agg = line_agg.sort_values("period")
+
+        fig_line = px.line(
+            line_agg,
+            x="period",
+            y="amount",
+            title=f"Spending over time{title_note}",
+            markers=True,
+            color_discrete_sequence=px.colors.qualitative.Set2,
+        )
+        fig_line.update_layout(height=400, template="plotly_white")
+
+        # Prepare pie chart
+        if pie_mode == "category":
+            pie_agg = df.groupby("CAT_DESCR", as_index=False)["MERCHANDISE_AMT"].sum()
+            fig_pie = px.pie(
+                pie_agg,
+                names="CAT_DESCR",
+                values="MERCHANDISE_AMT",
+                title="Spending by category",
+                color_discrete_sequence=px.colors.qualitative.Set2,
+            )
+        elif pie_mode == "weekday":
+            df["weekday"] = pd.to_datetime(df["DATE"]).dt.day_name()
+            pie_agg = df.groupby("weekday", as_index=False)["MERCHANDISE_AMT"].sum()
+            fig_pie = px.pie(
+                pie_agg,
+                names="weekday",
+                values="MERCHANDISE_AMT",
+                title="Spending by weekday",
+                color_discrete_sequence=px.colors.qualitative.Set2,
+            )
+        else:
+            df["quarter"] = pd.to_datetime(df["DATE"]).dt.to_period("Q").astype(str)
+            pie_agg = df.groupby("quarter", as_index=False)["MERCHANDISE_AMT"].sum()
+            fig_pie = px.pie(
+                pie_agg,
+                names="quarter",
+                values="MERCHANDISE_AMT",
+                title="Spending by quarter",
+                color_discrete_sequence=px.colors.qualitative.Set2,
+            )
+        fig_pie.update_layout(height=400, template="plotly_white")
+
+        return dcc.Graph(figure=fig_line), dcc.Graph(figure=fig_pie)
+
+    @app.callback(
+        Output("recommendations-container", "children"),
+        Output("main-tabs", "active_tab"),
+        Input("optimize-btn", "n_clicks"),
+        State("upload-data", "contents"),
+        State("upload-data", "filename"),
+    )
+    def handle_optimization(n_clicks, contents, filename):
+        ctx = callback_context
+        # If not triggered or no clicks yet, return placeholder and don't change tab
+        if not ctx.triggered or not n_clicks:
+            placeholder = html.Div(
+                "Upload data and click Optimize to see recommendations.",
+                style={"textAlign": "center", "color": "#888", "padding": "20px"},
+            )
+            return placeholder, dash.no_update
+
+        # If no uploaded contents, show message in recommendations tab
+        if not contents:
+            return (
+                html.Div(html.P("Please upload data first", className="muted")),
+                "recommendations",
+            )
+
+        try:
+            # Parse uploaded file
+            df = parse_contents(contents, filename)
+
+            # Ensure required columns exist and rename if needed
+            df = df.rename(
+                columns={
+                    "date": "DATE",
+                    "merchant": "MERCHANT",
+                    "amount": "MERCHANDISE_AMT",
+                    "category": "CAT_DESCR",
+                }
+            )
+
+            # Validate required columns
+            required_cols = ["DATE", "MERCHANT", "MERCHANDISE_AMT", "CAT_DESCR"]
+            missing = [col for col in required_cols if col not in df.columns]
+            if missing:
+                return (
+                    html.Div(
+                        html.P(
+                            f"Missing required columns: {', '.join(missing)}",
+                            className="error-text",
+                        )
+                    ),
+                    "recommendations",
+                )
+        except Exception as e:
+            return (
+                html.Div(html.P("Error parsing file: " + str(e), className="error-text")),
+                "recommendations",
+            )
+
+        try:
+            # Run optimization with default CardData.csv
+            # Use the pure wrapper to avoid mutating module globals
+            # Load canonical card data via utils loader so behavior is centralized
+            card_df = load_carddata()
+            res = run_optimization_pure(
+                txn_df_or_path=df,
+                carddata_path_or_df=card_df,
+                entity_level="ALL",  # Treat all transactions as one user
+            )
+
+            # Format results nicely with the requested structure
+            details = res.get("details", {})
+            summary = details.get("summary", {})
+
+            # Single-line summary with spaced columns (approx. 3 tabs via margin)
+            summary_row = html.P(
+                [
+                    html.Span([html.Strong("Net Value: "), f"${summary.get('net_value_$', 0):,.2f}"], style={"display": "inline-block", "marginRight": "3rem"}),
+                    html.Span([html.Strong("Gross Rewards: "), f"${summary.get('gross_rewards_$', 0):,.2f}"], style={"display": "inline-block", "marginRight": "3rem"}),
+                    html.Span([html.Strong("Annual Fees: "), f"${summary.get('total_fees_$', 0):,.2f}"], style={"display": "inline-block", "marginRight": "3rem"}),
+                    html.Span([html.Strong("Effective Cashback: "), f"{summary.get('effective_cashback_pct', 0):.2f}%"], style={"display": "inline-block"}),
+                ],
+                className="summary-box",
+            )
+
+            # Build formatted children to match requested output exactly
+            # Determine primary card (fallbacks if different naming present)
+            cards_list = details.get("cards", [])
+            primary = (
+                details.get("primary_card")
+                or details.get("primary")
+                or res.get("y")
+                or (cards_list[0]["card"] if cards_list else None)
+            )
+
+            # Recommended cards section: Primary + enumerated cards
+            recommended_children = []
+            recommended_children.append(html.P([html.Strong("Primary Card:"), html.Span(f" {primary}")]))
+            # Avoid repeating the primary card in the enumerated list. Re-enumerate
+            others = [c for c in cards_list if c.get("card") != primary]
+            for i, card in enumerate(others):
+                recommended_children.append(
+                    html.P([
+                        html.Strong(f"Card {i+1}: "),
+                        html.Span(f"{card.get('card', 'Unknown')} (Annual Fee: ${card.get('fee', 0):,.2f})"),
+                    ])
+                )
+
+            # Rewards single-line summary (with spacing)
+            rewards_row = html.P(
+                [
+                    html.Span([html.Strong("Net Value:"), html.Span(f" ${summary.get('net_value_$', 0):,.2f}")], style={"display": "inline-block", "marginRight": "3rem"}),
+                    html.Span([html.Strong("Gross Rewards:"), html.Span(f" ${summary.get('gross_rewards_$', 0):,.2f}")], style={"display": "inline-block", "marginRight": "3rem"}),
+                    html.Span([html.Strong("Annual Fees:"), html.Span(f" ${summary.get('total_fees_$', 0):,.2f}")], style={"display": "inline-block", "marginRight": "3rem"}),
+                    html.Span([html.Strong("Effective Cashback:"), html.Span(f" {summary.get('effective_cashback_pct', 0):.2f}%")], style={"display": "inline-block"}),
+                ],
+                className="rewards-box",
+            )
+
+            # Category assignment lines
+            categories_children = []
+            for cat in sorted(details.get("by_category", []), key=lambda x: x.get("gross_return_$", 0), reverse=True):
+                cat_name = cat.get("category", "")
+                assigned = cat.get("assigned_card", "")
+                multiplier = cat.get("multiplier", "")
+                gross = cat.get("gross_return_$", 0)
+                categories_children.append(
+                    html.P([
+                        html.Strong(f"{cat_name}:") , html.Span(f" {assigned} "),
+                        html.Span(f"({multiplier}x, ${gross:,.2f} back)", className="muted"),
+                    ])
+                )
+
+            children = [
+                html.H3("Optimization Summary"),
+                # Recommended Cards heading removed per user request
+                html.Div(recommended_children, className="cards-box"),
+                html.H5("Rewards"),
+                rewards_row,
+                html.H5("Category Assignment"),
+                html.Div(categories_children, className="categories-box"),
+            ]
+        except Exception as e:
+            return (
+                html.Div(html.P("Error running optimization: " + str(e), className="error-text")),
+                "recommendations",
+            )
+
+        # Return results and switch to recommendations tab
+        return children, "recommendations"
+
+
+
+layout()

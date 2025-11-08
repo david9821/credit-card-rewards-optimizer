@@ -1,0 +1,14 @@
+[project]
+name = "creditcardoptimizer"
+version = "0.1.0"
+description = "Credit Card Optimizer for CSE 6242"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+      "dash",
+      "dash_bootstrap_components",
+      "pandas",
+      "pulp",
+      "plotly",
+      "gunicorn",
+      "numpy"]

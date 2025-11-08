@@ -1,0 +1,145 @@
+DATE,MERCHANT,MERCHANDISE_AMT,CAT_DESCR
+2025-01-01,Delta,650.00,Travel
+2025-01-02,Marriott,220.00,Travel
+2025-01-03,Hertz,95.00,Travel
+2025-01-04,Disney,120.00,Travel
+2025-01-05,Airport Diner,28.00,Dining
+2025-01-06,SP+ Parking,34.00,Transit
+2025-01-07,Delta,420.00,Travel
+2025-01-08,Hyatt,260.00,Travel
+2025-01-09,Enterprise,110.00,Travel
+2025-01-10,Universal Studios,135.00,Travel
+2025-01-11,Airport Diner,22.00,Dining
+2025-01-12,City Parking,29.00,Transit
+2025-01-13,United Airlines,780.00,Travel
+2025-01-14,Hilton,275.00,Travel
+2025-01-15,Alamo,105.00,Travel
+2025-01-16,Met Museum,30.00,Travel
+2025-01-17,Airport Cafe,19.00,Dining
+2025-01-18,LAZ Parking,32.00,Transit
+2025-01-19,American Airlines,520.00,Travel
+2025-01-20,Marriott,240.00,Travel
+2025-01-21,Sixt,120.00,Travel
+2025-01-22,National Park,50.00,Travel
+2025-01-23,Airport Diner,24.50,Dining
+2025-01-24,SP+ Parking,36.00,Transit
+2025-01-25,JetBlue,410.00,Travel
+2025-01-26,Hilton,260.00,Travel
+2025-01-27,Hertz,100.00,Travel
+2025-01-28,Aquarium,42.00,Travel
+2025-01-29,Airport Cafe,21.00,Dining
+2025-01-30,City Parking,28.00,Transit
+2025-02-01,Delta,720.00,Travel
+2025-02-02,Hyatt,245.00,Travel
+2025-02-03,Enterprise,115.00,Travel
+2025-02-04,Theme Park,145.00,Travel
+2025-02-05,Airport Diner,23.00,Dining
+2025-02-06,LAZ Parking,33.00,Transit
+2025-02-07,United Airlines,660.00,Travel
+2025-02-08,Marriott,230.00,Travel
+2025-02-09,Alamo,98.00,Travel
+2025-02-10,Museum of Art,38.00,Travel
+2025-02-11,Airport Diner,26.00,Dining
+2025-02-12,SP+ Parking,31.00,Transit
+2025-02-13,American Airlines,840.00,Travel
+2025-02-14,Hilton,255.00,Travel
+2025-02-15,Sixt,125.00,Travel
+2025-02-16,National Park,60.00,Travel
+2025-02-17,Airport Cafe,20.00,Dining
+2025-02-18,City Parking,30.00,Transit
+2025-02-19,JetBlue,390.00,Travel
+2025-02-20,Hyatt,280.00,Travel
+2025-02-21,Hertz,110.00,Travel
+2025-02-22,Aquarium,44.00,Travel
+2025-02-23,Airport Diner,27.00,Dining
+2025-02-24,LAZ Parking,34.00,Transit
+2025-02-25,Delta,610.00,Travel
+2025-02-26,Marriott,260.00,Travel
+2025-02-27,Enterprise,120.00,Travel
+2025-02-28,Theme Park,150.00,Travel
+2025-03-01,Airport Diner,25.00,Dining
+2025-03-02,SP+ Parking,33.00,Transit
+2025-03-03,United Airlines,700.00,Travel
+2025-03-04,Hilton,270.00,Travel
+2025-03-05,Alamo,105.00,Travel
+2025-03-06,Museum of Science,36.00,Travel
+2025-03-07,Airport Cafe,22.50,Dining
+2025-03-08,City Parking,29.00,Transit
+2025-03-09,American Airlines,900.00,Travel
+2025-03-10,Hyatt,295.00,Travel
+2025-03-11,Sixt,130.00,Travel
+2025-03-12,National Park,55.00,Travel
+2025-03-13,Airport Diner,26.50,Dining
+2025-03-14,LAZ Parking,35.00,Transit
+2025-03-15,JetBlue,430.00,Travel
+2025-03-16,Marriott,255.00,Travel
+2025-03-17,Hertz,115.00,Travel
+2025-03-18,Aquarium,48.00,Travel
+2025-03-19,Airport Diner,24.00,Dining
+2025-03-20,SP+ Parking,32.00,Transit
+2025-03-21,Delta,640.00,Travel
+2025-03-22,Hilton,285.00,Travel
+2025-03-23,Enterprise,125.00,Travel
+2025-03-24,Theme Park,155.00,Travel
+2025-03-25,Airport Cafe,21.50,Dining
+2025-03-26,City Parking,31.00,Transit
+2025-03-27,United Airlines,740.00,Travel
+2025-03-28,Hyatt,265.00,Travel
+2025-03-29,Alamo,110.00,Travel
+2025-03-30,Museum of Art,42.00,Travel
+2025-03-31,Airport Diner,23.50,Dining
+2025-04-01,LAZ Parking,33.00,Transit
+2025-04-02,American Airlines,880.00,Travel
+2025-04-03,Marriott,275.00,Travel
+2025-04-04,Sixt,138.00,Travel
+2025-04-05,National Park,65.00,Travel
+2025-04-06,Airport Diner,26.00,Dining
+2025-04-07,City Parking,29.00,Transit
+2025-04-08,JetBlue,410.00,Travel
+2025-04-09,Hilton,290.00,Travel
+2025-04-10,Hertz,120.00,Travel
+2025-04-11,Aquarium,46.00,Travel
+2025-04-12,Airport Diner,24.50,Dining
+2025-04-13,SP+ Parking,35.00,Transit
+2025-04-14,Delta,660.00,Travel
+2025-04-15,Hyatt,310.00,Travel
+2025-04-16,Enterprise,118.00,Travel
+2025-04-17,Theme Park,160.00,Travel
+2025-04-18,Airport Cafe,22.00,Dining
+2025-04-19,City Parking,28.00,Transit
+2025-04-20,United Airlines,720.00,Travel
+2025-04-21,Marriott,265.00,Travel
+2025-04-22,Alamo,112.00,Travel
+2025-04-23,Museum of Science,40.00,Travel
+2025-04-24,Airport Diner,23.00,Dining
+2025-04-25,LAZ Parking,34.00,Transit
+2025-04-26,American Airlines,860.00,Travel
+2025-04-27,Hilton,305.00,Travel
+2025-04-28,Sixt,135.00,Travel
+2025-04-29,National Park,58.00,Travel
+2025-04-30,Airport Diner,25.00,Dining
+2025-05-01,City Parking,30.00,Transit
+2025-05-02,JetBlue,395.00,Travel
+2025-05-03,Hyatt,280.00,Travel
+2025-05-04,Hertz,125.00,Travel
+2025-05-05,Aquarium,52.00,Travel
+2025-05-06,Airport Diner,26.50,Dining
+2025-05-07,SP+ Parking,36.00,Transit
+2025-05-08,Delta,700.00,Travel
+2025-05-09,Marriott,295.00,Travel
+2025-05-10,Enterprise,130.00,Travel
+2025-05-11,Theme Park,165.00,Travel
+2025-05-12,Airport Cafe,23.00,Dining
+2025-05-13,City Parking,31.00,Transit
+2025-05-14,United Airlines,760.00,Travel
+2025-05-15,Hilton,315.00,Travel
+2025-05-16,Alamo,118.00,Travel
+2025-05-17,Museum of Art,45.00,Travel
+2025-05-18,Airport Diner,24.00,Dining
+2025-05-19,LAZ Parking,35.00,Transit
+2025-05-20,American Airlines,920.00,Travel
+2025-05-21,Hyatt,305.00,Travel
+2025-05-22,Sixt,132.00,Travel
+2025-05-23,National Park,62.00,Travel
+2025-05-24,Airport Diner,25.50,Dining
+2025-05-25,City Parking,29.00,Transit

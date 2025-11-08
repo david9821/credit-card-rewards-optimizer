@@ -1,0 +1,13 @@
+# Python-generated files
+__pycache__/
+*.pyc
+build/
+dist/
+wheels/
+*.egg-info
+#MacOS files
+.DS_Store
+# Virtual environments
+.venv
+#data files
+data/delaware_sample.csv

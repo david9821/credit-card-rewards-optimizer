@@ -1,0 +1,305 @@
+DATE,MERCHANT,MERCHANDISE_AMT,CAT_DESCR
+2025-01-01,Amazon,120.50,Groceries
+2025-01-02,Uber,35.00,Transit
+2025-01-03,Whole Foods,250.00,Groceries
+2025-01-04,Delta,400.00,Travel
+2025-01-05,Starbucks,15.00,Dining
+2025-01-06,Shell,60.00,Gas
+2025-01-07,Netflix,12.99,Streaming
+2025-01-08,Target,180.00,Groceries
+2025-01-09,Apple,999.00,Electronics
+2025-01-10,Chipotle,22.00,Dining
+2025-01-11,Amazon,130.00,Groceries
+2025-01-12,Uber,40.00,Transit
+2025-01-13,Whole Foods,260.00,Groceries
+2025-01-14,Delta,420.00,Travel
+2025-01-15,Starbucks,16.00,Dining
+2025-01-16,Shell,65.00,Gas
+2025-01-17,Netflix,12.99,Streaming
+2025-01-18,Target,190.00,Groceries
+2025-01-19,Apple,1050.00,Electronics
+2025-01-20,Chipotle,23.00,Dining
+2025-01-21,Amazon,140.00,Groceries
+2025-01-22,Uber,45.00,Transit
+2025-01-23,Whole Foods,270.00,Groceries
+2025-01-24,Delta,440.00,Travel
+2025-01-25,Starbucks,17.00,Dining
+2025-01-26,Shell,70.00,Gas
+2025-01-27,Netflix,12.99,Streaming
+2025-01-28,Target,200.00,Groceries
+2025-01-29,Apple,1100.00,Electronics
+2025-01-30,Chipotle,24.00,Dining
+2025-01-31,Amazon,150.00,Groceries
+2025-02-01,Uber,50.00,Transit
+2025-02-02,Whole Foods,280.00,Groceries
+2025-02-03,Delta,460.00,Travel
+2025-02-04,Starbucks,18.00,Dining
+2025-02-05,Shell,75.00,Gas
+2025-02-06,Netflix,12.99,Streaming
+2025-02-07,Target,210.00,Groceries
+2025-02-08,Apple,1150.00,Electronics
+2025-02-09,Chipotle,25.00,Dining
+2025-02-10,Amazon,160.00,Groceries
+2025-02-11,Uber,55.00,Transit
+2025-02-12,Whole Foods,290.00,Groceries
+2025-02-13,Delta,480.00,Travel
+2025-02-14,Starbucks,19.00,Dining
+2025-02-15,Shell,80.00,Gas
+2025-02-16,Netflix,12.99,Streaming
+2025-02-17,Target,220.00,Groceries
+2025-02-18,Apple,1200.00,Electronics
+2025-02-19,Chipotle,26.00,Dining
+2025-02-20,Amazon,170.00,Groceries
+2025-02-21,Uber,60.00,Transit
+2025-02-22,Whole Foods,300.00,Groceries
+2025-02-23,Delta,500.00,Travel
+2025-02-24,Starbucks,20.00,Dining
+2025-02-25,Shell,85.00,Gas
+2025-02-26,Netflix,12.99,Streaming
+2025-02-27,Target,230.00,Groceries
+2025-02-28,Apple,1250.00,Electronics
+2025-03-01,Chipotle,27.00,Dining
+2025-03-02,Amazon,180.00,Groceries
+2025-03-03,Uber,65.00,Transit
+2025-03-04,Whole Foods,310.00,Groceries
+2025-03-05,Delta,520.00,Travel
+2025-03-06,Starbucks,21.00,Dining
+2025-03-07,Shell,90.00,Gas
+2025-03-08,Netflix,12.99,Streaming
+2025-03-09,Target,240.00,Groceries
+2025-03-10,Apple,1300.00,Electronics
+2025-03-11,Chipotle,28.00,Dining
+2025-03-12,Amazon,190.00,Groceries
+2025-03-13,Uber,70.00,Transit
+2025-03-14,Whole Foods,320.00,Groceries
+2025-03-15,Delta,540.00,Travel
+2025-03-16,Starbucks,22.00,Dining
+2025-03-17,Shell,95.00,Gas
+2025-03-18,Netflix,12.99,Streaming
+2025-03-19,Target,250.00,Groceries
+2025-03-20,Apple,1350.00,Electronics
+2025-03-21,Chipotle,29.00,Dining
+2025-03-22,Amazon,200.00,Groceries
+2025-03-23,Uber,75.00,Transit
+2025-03-24,Whole Foods,330.00,Groceries
+2025-03-25,Delta,560.00,Travel
+2025-03-26,Starbucks,23.00,Dining
+2025-03-27,Shell,100.00,Gas
+2025-03-28,Netflix,12.99,Streaming
+2025-03-29,Target,260.00,Groceries
+2025-03-30,Apple,1400.00,Electronics
+2025-03-31,Chipotle,30.00,Dining
+2025-04-01,Amazon,210.00,Groceries
+2025-04-02,Uber,80.00,Transit
+2025-04-03,Whole Foods,340.00,Groceries
+2025-04-04,Delta,580.00,Travel
+2025-04-05,Starbucks,24.00,Dining
+2025-04-06,Shell,105.00,Gas
+2025-04-07,Netflix,12.99,Streaming
+2025-04-08,Target,270.00,Groceries
+2025-04-09,Apple,1450.00,Electronics
+2025-04-10,Chipotle,31.00,Dining
+2025-04-11,Amazon,220.00,Groceries
+2025-04-12,Uber,85.00,Transit
+2025-04-13,Whole Foods,350.00,Groceries
+2025-04-14,Delta,600.00,Travel
+2025-04-15,Starbucks,25.00,Dining
+2025-04-16,Shell,110.00,Gas
+2025-04-17,Netflix,12.99,Streaming
+2025-04-18,Target,280.00,Groceries
+2025-04-19,Apple,1500.00,Electronics
+2025-04-20,Chipotle,32.00,Dining
+2025-04-21,Amazon,230.00,Groceries
+2025-04-22,Uber,90.00,Transit
+2025-04-23,Whole Foods,360.00,Groceries
+2025-04-24,Delta,620.00,Travel
+2025-04-25,Starbucks,26.00,Dining
+2025-04-26,Shell,115.00,Gas
+2025-04-27,Netflix,12.99,Streaming
+2025-04-28,Target,290.00,Groceries
+2025-04-29,Apple,1550.00,Electronics
+2025-04-30,Chipotle,33.00,Dining
+2025-05-01,Amazon,240.00,Groceries
+2025-05-02,Uber,95.00,Transit
+2025-05-03,Whole Foods,370.00,Groceries
+2025-05-04,Delta,640.00,Travel
+2025-05-05,Starbucks,27.00,Dining
+2025-05-06,Shell,120.00,Gas
+2025-05-07,Netflix,12.99,Streaming
+2025-05-08,Target,300.00,Groceries
+2025-05-09,Apple,1600.00,Electronics
+2025-05-10,Chipotle,34.00,Dining
+2025-05-11,Amazon,250.00,Groceries
+2025-05-12,Uber,100.00,Transit
+2025-05-13,Whole Foods,380.00,Groceries
+2025-05-14,Delta,660.00,Travel
+2025-05-15,Starbucks,28.00,Dining
+2025-05-16,Shell,125.00,Gas
+2025-05-17,Netflix,12.99,Streaming
+2025-05-18,Target,310.00,Groceries
+2025-05-19,Apple,1650.00,Electronics
+2025-05-20,Chipotle,35.00,Dining
+2025-05-21,Amazon,260.00,Groceries
+2025-05-22,Uber,105.00,Transit
+2025-05-23,Whole Foods,390.00,Groceries
+2025-05-24,Delta,680.00,Travel
+2025-05-25,Starbucks,29.00,Dining
+2025-05-26,Shell,130.00,Gas
+2025-05-27,Netflix,12.99,Streaming
+2025-05-28,Target,320.00,Groceries
+2025-05-29,Apple,1700.00,Electronics
+2025-05-30,Chipotle,36.00,Dining
+2025-05-31,Amazon,270.00,Groceries
+2025-06-01,Uber,110.00,Transit
+2025-06-02,Whole Foods,400.00,Groceries
+2025-06-03,Delta,700.00,Travel
+2025-06-04,Starbucks,30.00,Dining
+2025-06-05,Shell,135.00,Gas
+2025-06-06,Netflix,12.99,Streaming
+2025-06-07,Target,330.00,Groceries
+2025-06-08,Apple,1750.00,Electronics
+2025-06-09,Chipotle,37.00,Dining
+2025-06-10,Amazon,280.00,Groceries
+2025-06-11,Uber,115.00,Transit
+2025-06-12,Whole Foods,410.00,Groceries
+2025-06-13,Delta,720.00,Travel
+2025-06-14,Starbucks,31.00,Dining
+2025-06-15,Shell,140.00,Gas
+2025-06-16,Netflix,12.99,Streaming
+2025-06-17,Target,340.00,Groceries
+2025-06-18,Apple,1800.00,Electronics
+2025-06-19,Chipotle,38.00,Dining
+2025-06-20,Amazon,290.00,Groceries
+2025-06-21,Uber,120.00,Transit
+2025-06-22,Whole Foods,420.00,Groceries
+2025-06-23,Delta,740.00,Travel
+2025-06-24,Starbucks,32.00,Dining
+2025-06-25,Shell,145.00,Gas
+2025-06-26,Netflix,12.99,Streaming
+2025-06-27,Target,350.00,Groceries
+2025-06-28,Apple,1850.00,Electronics
+2025-06-29,Chipotle,39.00,Dining
+2025-06-30,Amazon,300.00,Groceries
+2025-07-01,Uber,125.00,Transit
+2025-07-02,Whole Foods,430.00,Groceries
+2025-07-03,Delta,760.00,Travel
+2025-07-04,Starbucks,33.00,Dining
+2025-07-05,Shell,150.00,Gas
+2025-07-06,Netflix,12.99,Streaming
+2025-07-07,Target,360.00,Groceries
+2025-07-08,Apple,1900.00,Electronics
+2025-07-09,Chipotle,40.00,Dining
+2025-07-10,Amazon,310.00,Groceries
+2025-07-11,Uber,130.00,Transit
+2025-07-12,Whole Foods,440.00,Groceries
+2025-07-13,Delta,780.00,Travel
+2025-07-14,Starbucks,34.00,Dining
+2025-07-15,Shell,155.00,Gas
+2025-07-16,Netflix,12.99,Streaming
+2025-07-17,Target,370.00,Groceries
+2025-07-18,Apple,1950.00,Electronics
+2025-07-19,Chipotle,41.00,Dining
+2025-07-20,Amazon,320.00,Groceries
+2025-07-21,Uber,135.00,Transit
+2025-07-22,Whole Foods,450.00,Groceries
+2025-07-23,Delta,800.00,Travel
+2025-07-24,Starbucks,35.00,Dining
+2025-07-25,Shell,160.00,Gas
+2025-07-26,Netflix,12.99,Streaming
+2025-07-27,Target,380.00,Groceries
+2025-07-28,Apple,2000.00,Electronics
+2025-07-29,Chipotle,42.00,Dining
+2025-07-30,Amazon,330.00,Groceries
+2025-07-31,Uber,140.00,Transit
+2025-08-01,Whole Foods,460.00,Groceries
+2025-08-02,Delta,820.00,Travel
+2025-08-03,Starbucks,36.00,Dining
+2025-08-04,Shell,165.00,Gas
+2025-08-05,Netflix,12.99,Streaming
+2025-08-06,Target,390.00,Groceries
+2025-08-07,Apple,2050.00,Electronics
+2025-08-08,Chipotle,43.00,Dining
+2025-08-09,Amazon,340.00,Groceries
+2025-08-10,Uber,145.00,Transit
+2025-08-11,Whole Foods,470.00,Groceries
+2025-08-12,Delta,840.00,Travel
+2025-08-13,Starbucks,37.00,Dining
+2025-08-14,Shell,170.00,Gas
+2025-08-15,Netflix,12.99,Streaming
+2025-08-16,Target,400.00,Groceries
+2025-08-17,Apple,2100.00,Electronics
+2025-08-18,Chipotle,44.00,Dining
+2025-08-19,Amazon,350.00,Groceries
+2025-08-20,Uber,150.00,Transit
+2025-08-21,Whole Foods,480.00,Groceries
+2025-08-22,Delta,860.00,Travel
+2025-08-23,Starbucks,38.00,Dining
+2025-08-24,Shell,175.00,Gas
+2025-08-25,Netflix,12.99,Streaming
+2025-08-26,Target,410.00,Groceries
+2025-08-27,Apple,2150.00,Electronics
+2025-08-28,Chipotle,45.00,Dining
+2025-08-29,Amazon,360.00,Groceries
+2025-08-30,Uber,155.00,Transit
+2025-08-31,Whole Foods,490.00,Groceries
+2025-09-01,Delta,880.00,Travel
+2025-09-02,Starbucks,39.00,Dining
+2025-09-03,Shell,180.00,Gas
+2025-09-04,Netflix,12.99,Streaming
+2025-09-05,Target,420.00,Groceries
+2025-09-06,Apple,2200.00,Electronics
+2025-09-07,Chipotle,46.00,Dining
+2025-09-08,Amazon,370.00,Groceries
+2025-09-09,Uber,160.00,Transit
+2025-09-10,Whole Foods,500.00,Groceries
+2025-09-11,Delta,900.00,Travel
+2025-09-12,Starbucks,40.00,Dining
+2025-09-13,Shell,185.00,Gas
+2025-09-14,Netflix,12.99,Streaming
+2025-09-15,Target,430.00,Groceries
+2025-09-16,Apple,2250.00,Electronics
+2025-09-17,Chipotle,47.00,Dining
+2025-09-18,Amazon,380.00,Groceries
+2025-09-19,Uber,165.00,Transit
+2025-09-20,Whole Foods,510.00,Groceries
+2025-09-21,Delta,920.00,Travel
+2025-09-22,Starbucks,41.00,Dining
+2025-09-23,Shell,190.00,Gas
+2025-09-24,Netflix,12.99,Streaming
+2025-09-25,Target,440.00,Groceries
+2025-09-26,Apple,2300.00,Electronics
+2025-09-27,Chipotle,48.00,Dining
+2025-09-28,Amazon,390.00,Groceries
+2025-09-29,Uber,170.00,Transit
+2025-09-30,Whole Foods,520.00,Groceries
+2025-10-01,Delta,940.00,Travel
+2025-10-02,Starbucks,42.00,Dining
+2025-10-03,Shell,195.00,Gas
+2025-10-04,Netflix,12.99,Streaming
+2025-10-05,Target,450.00,Groceries
+2025-10-06,Apple,2350.00,Electronics
+2025-10-07,Chipotle,49.00,Dining
+2025-10-08,Amazon,400.00,Groceries
+2025-10-09,Uber,175.00,Transit
+2025-10-10,Whole Foods,530.00,Groceries
+2025-10-11,Delta,960.00,Travel
+2025-10-12,Starbucks,43.00,Dining
+2025-10-13,Shell,200.00,Gas
+2025-10-14,Netflix,12.99,Streaming
+2025-10-15,Target,460.00,Groceries
+2025-10-16,Apple,2400.00,Electronics
+2025-10-17,Chipotle,50.00,Dining
+2025-10-18,Amazon,410.00,Groceries
+2025-10-19,Uber,180.00,Transit
+2025-10-20,Whole Foods,540.00,Groceries
+2025-10-21,Delta,980.00,Travel
+2025-10-22,Starbucks,44.00,Dining
+2025-10-23,Shell,205.00,Gas
+2025-10-24,Netflix,12.99,Streaming
+2025-10-25,Target,470.00,Groceries
+2025-10-26,Apple,2450.00,Electronics
+2025-10-27,Chipotle,51.00,Dining
+2025-10-28,Amazon,420.00,Groceries
+2025-10-29,Uber,185.00,Transit
+2025-10-30,Whole Foods,550.00,Groceries
+2025-10-31,Delta,1000.00,Travel

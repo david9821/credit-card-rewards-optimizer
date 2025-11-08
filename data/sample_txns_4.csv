@@ -1,0 +1,154 @@
+DATE,MERCHANT,MERCHANDISE_AMT,CAT_DESCR
+2025-01-01,E-ZPass,4.25,Bridge And Road Fees Tolls
+DATE,MERCHANT,MERCHANDISE_AMT,CAT_DESCR
+2025-01-01,Whole Foods,120.00,Groceries
+2025-01-02,Shell,45.00,Gas
+2025-01-03,Starbucks,8.50,Dining
+2025-01-04,Walgreens,18.75,Pharmacy
+2025-01-05,Trader Joe's,64.20,Groceries
+2025-01-06,Exxon,52.00,Gas
+2025-01-07,McDonald's,5.75,Dining
+2025-01-08,CVS,12.30,Pharmacy
+2025-01-09,Costco,180.00,Groceries
+2025-01-10,Chevron,48.00,Gas
+2025-01-11,Pizza Hut,22.50,Dining
+2025-01-12,Rite Aid,16.40,Pharmacy
+2025-01-13,Whole Foods,98.00,Groceries
+2025-01-14,Shell,60.00,Gas
+2025-01-15,SUBWAY,7.25,Dining
+2025-01-16,Walgreens,21.00,Pharmacy
+2025-01-17,Trader Joe's,54.60,Groceries
+2025-01-18,Exxon,50.00,Gas
+2025-01-19,Starbucks,6.75,Dining
+2025-01-20,CVS,14.20,Pharmacy
+2025-01-21,Costco,200.00,Groceries
+2025-01-22,Chevron,55.00,Gas
+2025-01-23,McDonald's,6.25,Dining
+2025-01-24,Rite Aid,13.80,Pharmacy
+2025-01-25,Whole Foods,110.00,Groceries
+2025-01-26,Shell,58.00,Gas
+2025-01-27,Pizza Hut,19.00,Dining
+2025-01-28,Walgreens,20.50,Pharmacy
+2025-01-29,Trader Joe's,70.20,Groceries
+2025-01-30,Exxon,49.00,Gas
+2025-01-31,McDonald's,5.95,Dining
+2025-02-01,CVS,15.60,Pharmacy
+2025-02-02,Costco,190.00,Groceries
+2025-02-03,Chevron,52.00,Gas
+2025-02-04,Starbucks,9.20,Dining
+2025-02-05,Rite Aid,14.00,Pharmacy
+2025-02-06,Whole Foods,130.00,Groceries
+2025-02-07,Shell,62.00,Gas
+2025-02-08,SUBWAY,8.00,Dining
+2025-02-09,Walgreens,19.50,Pharmacy
+2025-02-10,Trader Joe's,68.10,Groceries
+2025-02-11,Exxon,51.00,Gas
+2025-02-12,Pizza Hut,21.00,Dining
+2025-02-13,CVS,13.20,Pharmacy
+2025-02-14,Costco,205.00,Groceries
+2025-02-15,Chevron,58.00,Gas
+2025-02-16,McDonald's,6.50,Dining
+2025-02-17,Rite Aid,12.90,Pharmacy
+2025-02-18,Whole Foods,115.00,Groceries
+2025-02-19,Shell,59.00,Gas
+2025-02-20,Starbucks,10.00,Dining
+2025-02-21,Walgreens,22.40,Pharmacy
+2025-02-22,Trader Joe's,75.30,Groceries
+2025-02-23,Exxon,53.00,Gas
+2025-02-24,SUBWAY,7.80,Dining
+2025-02-25,CVS,16.80,Pharmacy
+2025-02-26,Costco,210.00,Groceries
+2025-02-27,Chevron,60.00,Gas
+2025-02-28,Pizza Hut,20.00,Dining
+2025-03-01,Walgreens,18.90,Pharmacy
+2025-03-02,Whole Foods,125.00,Groceries
+2025-03-03,Shell,61.00,Gas
+2025-03-04,Starbucks,9.50,Dining
+2025-03-05,Rite Aid,15.30,Pharmacy
+2025-03-06,Trader Joe's,69.40,Groceries
+2025-03-07,Exxon,54.00,Gas
+2025-03-08,McDonald's,6.10,Dining
+2025-03-09,CVS,14.70,Pharmacy
+2025-03-10,Costco,195.00,Groceries
+2025-03-11,Chevron,57.00,Gas
+2025-03-12,Pizza Hut,21.50,Dining
+2025-03-13,Walgreens,19.80,Pharmacy
+2025-03-14,Trader Joe's,72.20,Groceries
+2025-03-15,Exxon,55.00,Gas
+2025-03-16,Starbucks,10.25,Dining
+2025-03-17,Rite Aid,13.50,Pharmacy
+2025-03-18,Whole Foods,118.00,Groceries
+2025-03-19,Shell,63.00,Gas
+2025-03-20,McDonald's,5.85,Dining
+2025-03-21,CVS,15.20,Pharmacy
+2025-03-22,Costco,205.00,Groceries
+2025-03-23,Chevron,59.50,Gas
+2025-03-24,Starbucks,9.80,Dining
+2025-03-25,Rite Aid,14.80,Pharmacy
+2025-03-26,Trader Joe's,71.10,Groceries
+2025-03-27,Exxon,56.00,Gas
+2025-03-28,Pizza Hut,19.50,Dining
+2025-03-29,Walgreens,20.10,Pharmacy
+2025-03-30,Whole Foods,122.00,Groceries
+2025-03-31,Shell,60.50,Gas
+2025-04-01,Starbucks,8.90,Dining
+2025-04-02,Rite Aid,15.60,Pharmacy
+2025-04-03,Costco,198.00,Groceries
+2025-04-04,Chevron,58.50,Gas
+2025-04-05,McDonald's,6.30,Dining
+2025-04-06,CVS,14.90,Pharmacy
+2025-04-07,Trader Joe's,73.00,Groceries
+2025-04-08,Exxon,57.00,Gas
+2025-04-09,Starbucks,9.40,Dining
+2025-04-10,Rite Aid,13.90,Pharmacy
+2025-04-11,Whole Foods,119.00,Groceries
+2025-04-12,Shell,62.50,Gas
+2025-04-13,Pizza Hut,20.50,Dining
+2025-04-14,Walgreens,21.30,Pharmacy
+2025-04-15,Costco,202.00,Groceries
+2025-04-16,Chevron,60.20,Gas
+2025-04-17,McDonald's,6.00,Dining
+2025-04-18,CVS,15.00,Pharmacy
+2025-04-19,Trader Joe's,74.40,Groceries
+2025-04-20,Exxon,55.50,Gas
+2025-04-21,Starbucks,10.10,Dining
+2025-04-22,Rite Aid,13.70,Pharmacy
+2025-04-23,Costco,207.00,Groceries
+2025-04-24,Chevron,61.00,Gas
+2025-04-25,Pizza Hut,19.80,Dining
+2025-04-26,Walgreens,20.70,Pharmacy
+2025-04-27,Whole Foods,121.00,Groceries
+2025-04-28,Shell,59.80,Gas
+2025-04-29,McDonald's,5.95,Dining
+2025-04-30,CVS,14.80,Pharmacy
+2025-05-01,Trader Joe's,69.80,Groceries
+2025-05-02,Exxon,56.20,Gas
+2025-05-03,Starbucks,9.10,Dining
+2025-05-04,Rite Aid,14.60,Pharmacy
+2025-05-05,Costco,204.00,Groceries
+2025-05-06,Chevron,58.80,Gas
+2025-05-07,Pizza Hut,21.20,Dining
+2025-05-08,Walgreens,19.90,Pharmacy
+2025-05-09,Whole Foods,118.50,Groceries
+2025-05-10,Shell,60.10,Gas
+2025-05-11,McDonald's,6.10,Dining
+2025-05-12,CVS,15.10,Pharmacy
+2025-05-13,Trader Joe's,72.00,Groceries
+2025-05-14,Exxon,57.80,Gas
+2025-05-15,Starbucks,9.60,Dining
+2025-05-16,Rite Aid,13.80,Pharmacy
+2025-05-17,Costco,201.00,Groceries
+2025-05-18,Chevron,59.20,Gas
+2025-05-19,Pizza Hut,20.30,Dining
+2025-05-20,Walgreens,20.00,Pharmacy
+2025-05-21,Whole Foods,120.80,Groceries
+2025-05-22,Shell,61.50,Gas
+2025-05-23,McDonald's,6.05,Dining
+2025-05-24,CVS,14.60,Pharmacy
+2025-05-25,Trader Joe's,70.10,Groceries
+2025-05-26,Exxon,56.90,Gas
+2025-05-27,Starbucks,9.00,Dining
+2025-05-28,Rite Aid,15.20,Pharmacy
+2025-05-29,Costco,203.50,Groceries
+2025-05-30,Chevron,59.80,Gas
+2025-05-31,Pizza Hut,20.70,Eating Places Restaurants
