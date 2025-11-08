@@ -1,16 +1,16 @@
 # Credit Card Optimizer
 
-This is our team project for the class CSE6242. We have built an interactive web application using dash for analyzing credit card transactions. We have created an optimizing engine using PuLP to make card selection by maximizing rewards. The app loads real transaction data made available by State of Delaware, runs our optimization engine and displays interactive charts. 
+This is our team project for the class CSE6242. We have built an interactive web application using dash for analyzing credit card transactions. We have created an optimizing engine using PuLP to make card selection by maximizing rewards. The app loads real transaction data made available by State of Delaware, runs our optimization engine and displays interactive charts.
 
 ## Features
 
 - **Overview**: To give an overall description of the project.
 - **Credit Cards**: To show all the credit cards that have been used by the optimization engine.
 - **Data Explorer**: To analyze Delaware transaction data with interactive visualizations and display top three credit cards that would have given maximum rewards on these transactions. Some other charts include:
-  - Spending by category 
-  - Category share 
-  - Top departments by spend 
-  - Spending over time 
+  - Spending by category
+  - Category share
+  - Top departments by spend
+  - Spending over time
 - **Optimizer**: Users can upload their transaction CSV and run optimization to see recommended cards and category assignments. They can also interactively visualize their transactions using line and pie charts.
 - **About**: Team information page
 
@@ -124,7 +124,7 @@ micromamba env remove -n creditcard
 
 ---
 
-## Option D: Run with uv 
+## Option D: Run with uv
 
 ```bash
 # Install uv if not already installed
@@ -204,7 +204,6 @@ CreditCardOptimizer/
 ├── callbacks.py              # Page routing and callback registration
 ├── utils.py                  # Helper functions (CSV parsing, data loading)
 ├── optimize_usr.py           # Optimization wrapper for user-uploaded data
-├── main.py                   # Alternative entry point (optional)
 ├── requirements.txt          # Python dependencies (generated from pyproject.toml)
 ├── pyproject.toml            # Project metadata and dependencies
 ├── Dockerfile                # Multi-stage Docker build configuration
@@ -296,7 +295,6 @@ If you encounter import errors, ensure all dependencies are installed:
 pip install -r requirements.txt
 ```
 
-
 ## Development
 
 ### Running in Debug Mode
@@ -371,5 +369,3 @@ The Docker image uses Gunicorn by default (see `Dockerfile`).
 3. Commit your changes (`git commit -am 'Add new feature'`)
 4. Push to the branch (`git push origin feature/your-feature`)
 5. Create a Pull Request
-
-

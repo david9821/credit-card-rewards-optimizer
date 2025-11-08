@@ -8,16 +8,13 @@ import json
 
 import pandas as pd
 
-
+# Return absolute path to a file in 'data/' directory.
 def get_data_path(filename):
-    """Return absolute path to a file under the package `data/` directory.
 
-    Example: get_data_path('CardData.csv') -> '/.../project/data/CardData.csv'
-    """
     data_dir = os.path.join(os.path.dirname(__file__), "data")
     return os.path.join(data_dir, filename)
 
-# Parse the `contents` payload coming from `dcc.Upload`
+# Parse the 'contents' payload coming from 'dcc.Upload' when a user uploads a file.
 def parse_contents(contents, filename=None):
     
     if isinstance(contents, list):
@@ -38,39 +35,9 @@ def parse_contents(contents, filename=None):
     except Exception:
         raise
 
-
-def detect_columns(df):
-    """Flexible detection of common column names used across datasets."""
-    cols = {c.lower(): c for c in df.columns}
-
-    def pick(cands, default=None):
-        for c in cands:
-            if c.lower() in cols:
-                return cols[c.lower()]
-        return default
-
-    date_col = pick(["post_date", "txn_date", "transaction_date", "date", "post_dt"]) or next(iter(df.columns))
-    amt_col = pick(["merchandise_amt", "amount", "amt"]) or next(iter(df.columns))
-    div_col = pick(["div_name", "dept_name", "department", "dept"]) or next(iter(df.columns))
-    cat_col = pick(["cat_descr", "category", "model_cat"]) or next(iter(df.columns))
-    fiscal_year_col = pick(["fiscal_year", "year"])  # optional
-    fiscal_qtr_col = pick(["fiscal_qtr", "quarter", "qtr"])  # optional
-    fiscal_period_col = pick(["fiscal_period", "period", "fiscal_month", "month"])  # optional
-    return (
-        date_col,
-        amt_col,
-        div_col,
-        cat_col,
-        fiscal_year_col,
-        fiscal_qtr_col,
-        fiscal_period_col,
-    )
-
-
+# Load category mapping JSON from specified path or default location.
 def load_cat_map(path_or_none=None):
-    """Load category mapping JSON (returns dict). If path_or_none is None,
-    reads from data/cat_map.json in the project directory.
-    """
+
     if path_or_none is None:
         cat_map_path = get_data_path("cat_map.json")
     else:
@@ -81,12 +48,9 @@ def load_cat_map(path_or_none=None):
     except Exception:
         return {}
 
-
+# Loads passed CardData.csv as a pandas DataFrame or from default location.
 def load_carddata(path_or_df=None):
-    """Load CardData.csv as a pandas DataFrame.
 
-    Accepts either a path, a DataFrame, or None (uses default data/CardData.csv).
-    """
     if path_or_df is None:
         path_or_df = get_data_path("CardData.csv")
     if isinstance(path_or_df, (str, bytes)):
@@ -96,14 +60,9 @@ def load_carddata(path_or_df=None):
     df.columns = [c.strip() for c in df.columns]
     return df
 
-
+# Loads passed delaware_sample.csv as a pandas DataFrame or from default location.
 def load_delaware(path_or_df=None, dtype=None):
-    """Load the delaware sample transactions as a DataFrame.
 
-    If path_or_df is None, reads from data/delaware_sample.csv. If a DataFrame
-    is supplied, returns a copy. `dtype` is forwarded to pd.read_csv when a path
-    is used.
-    """
     if path_or_df is None:
         path_or_df = get_data_path("delaware_sample.csv")
     if isinstance(path_or_df, (str, bytes)):
@@ -111,96 +70,48 @@ def load_delaware(path_or_df=None, dtype=None):
     else:
         return path_or_df.copy()
 
-
+# Load one of the sample transaction CSVs from the data folder. This fucntion is used to provide users with sample data for trying out the app
 def load_sample_txns(name="sample_txns_1.csv"):
-    """Load one of the sample transaction CSVs from the data folder.
 
-    Example: load_sample_txns('sample_txns_2.csv')
-    """
     return pd.read_csv(get_data_path(name), dtype=str)
 
 
-def prepare_bundle(path_or_df):
-    """Read transactions (path or DataFrame) and return the same bundle used by explorer.
+# Prepare data for charts on explorer page.
+def prepare_bundle(df):
+   
+    df = df.copy()
+    
+    df["TRANS_DT"] = pd.to_datetime(df["TRANS_DT"])
+    df["MERCHANDISE_AMT"] = pd.to_numeric(df["MERCHANDISE_AMT"], errors="coerce")
+    df["FISCAL_YEAR"] = pd.to_numeric(df["FISCAL_YEAR"], errors="coerce")
+    df["FISCAL_PERIOD"] = pd.to_numeric(df["FISCAL_PERIOD"], errors="coerce")
 
-    Returns dict with keys: years, by_year, by_quarter, by_div, by_model
-    """
-    # read raw; keep strings then coerce
-    if isinstance(path_or_df, (str, bytes)):
-        df = pd.read_csv(path_or_df, dtype=str)
-    else:
-        df = path_or_df.copy()
-
-    date_col, amt_col, div_col, cat_col, fy_col, fq_col, fp_col = detect_columns(df)
-
-    # amount
-    amt = (
-        df[amt_col]
-        .astype(str)
-        .str.replace(",", "", regex=False)
-        .replace({"": None, "nan": None})
-        .astype(float)
-    )
-
-    # date
-    date = pd.to_datetime(df[date_col], errors="coerce")
-    base = pd.DataFrame(
-        {
-            "date": date,
-            "amount": amt,
-            "div": df[div_col].astype(str),
-            "cat_descr": df[cat_col].astype(str),
-        }
-    ).dropna(subset=["date", "amount"])  # ensure valid rows only
-
-    # Year and Quarter
-    if fy_col and fy_col in df.columns:
-        base["year"] = pd.to_numeric(df[fy_col], errors="coerce").astype("Int64")
-    else:
-        base["year"] = base["date"].dt.year
-
-    # Quarter: prefer fiscal period -> derive Q1..Q4; else use existing fiscal quarter; else from calendar month
-    def assign_quarter(month):
-        try:
-            m = int(month)
-        except Exception:
-            return None
-        if m in (1, 2, 3):
-            return "Q1"
-        elif m in (4, 5, 6):
-            return "Q2"
-        elif m in (7, 8, 9):
-            return "Q3"
-        elif m in (10, 11, 12):
-            return "Q4"
-        else:
-            return None
-
-    if fp_col and fp_col in df.columns:
-        base["quarter"] = df[fp_col].apply(assign_quarter)
-    elif fq_col and fq_col in df.columns:
-        base["quarter"] = df[fq_col].astype(str)
-    else:
-        base["quarter"] = "Q" + base["date"].dt.quarter.astype(str)
-    base["quarter"] = pd.Categorical(base["quarter"], categories=["Q1", "Q2", "Q3", "Q4"], ordered=True)
-
-    # Category mapping from JSON (data folder relative to project root)
-    data_dir = os.path.join(os.path.dirname(__file__), "data")
-    cat_map_path = os.path.join(data_dir, "cat_map.json")
-    try:
-        with open(cat_map_path, "r") as f:
-            mapping = json.load(f)
-    except Exception:
-        mapping = {}
-    base["MODEL_CAT"] = base["cat_descr"].map(mapping).fillna("all_other")
-
-    # aggregates
+    df = df.dropna(subset=["TRANS_DT", "MERCHANDISE_AMT"])
+    
+    # Rename columns to be used in aggregation logic and on the explorer page
+    base = df.rename(columns={
+        "TRANS_DT": "date",
+        "MERCHANDISE_AMT": "amount",
+        "DIV_NAME": "div",
+        "CAT_DESCR": "cat_descr",
+        "FISCAL_YEAR": "year"
+    })
+    
+    # Map FISCAL_PERIOD (1-12) to quarters Q1-Q4
+    base["quarter"] = pd.cut(df["FISCAL_PERIOD"], bins=[0, 3, 6, 9, 12], labels=["Q1", "Q2", "Q3", "Q4"], include_lowest=True)
+    
+    # Apply category mapping
+    cat_map = load_cat_map()
+    base["MODEL_CAT"] = base["cat_descr"].map(cat_map).fillna("all_other")
+    
+    # Aggregations
     by_year = base.groupby("year", as_index=False)["amount"].sum()
     by_quarter = base.groupby(["year", "quarter"], as_index=False)["amount"].sum()
     by_div = base.groupby(["year", "div"], as_index=False)["amount"].sum()
     by_model = base.groupby(["year", "MODEL_CAT"], as_index=False)["amount"].sum()
-
-    years = [y for y in sorted(pd.Series(base["year"]).dropna().unique().tolist())]
+    
+    years = sorted(base["year"].dropna().unique().tolist())
+    
     return {
         "years": years,
         "by_year": by_year.to_dict("records"),
@@ -208,3 +119,69 @@ def prepare_bundle(path_or_df):
         "by_div": by_div.to_dict("records"),
         "by_model": by_model.to_dict("records"),
     }
+
+
+def aggregate_top_n_with_other(df, label_col, value_col, n=8):
+    """Return top-n rows by value_col with the remainder aggregated as 'Other'.
+    Only label_col and value_col are preserved; values are summed if duplicates exist.
+    """
+    if df.empty:
+        return df
+    work = df[[label_col, value_col]].copy()
+    work = work.groupby(label_col, as_index=False)[value_col].sum()
+    work = work.sort_values(value_col, ascending=False)
+    if len(work) <= n:
+        return work
+    top = work.iloc[:n].copy()
+    other_val = work.iloc[n:][value_col].sum()
+    other = pd.DataFrame([{label_col: "Other", value_col: other_val}])
+    return pd.concat([top, other], ignore_index=True)
+
+# Create a blank figure.
+def create_blank_figure(height=360):
+    
+    import plotly.graph_objects as go
+    
+    fig = go.Figure()
+    fig.update_xaxes(visible=False)
+    fig.update_yaxes(visible=False)
+    fig.update_layout(
+        showlegend=False,
+        xaxis_showgrid=False,
+        yaxis_showgrid=False,
+        xaxis_zeroline=False,
+        yaxis_zeroline=False,
+        margin=dict(t=10, r=10, b=10, l=10),
+        height=height,
+    )
+    return fig
+
+# Format card rewards summary
+def format_card_rewards_summary(card_rows):
+    
+    agg = card_rows.groupby("category")["multiplier"].max().reset_index()
+
+    def keep_row(r):
+        cat = str(r["category"]).strip()
+        mult = float(r["multiplier"] or 0)
+        return cat.lower() in ("allother", "all_other") or mult > 1.0
+
+    agg = agg[agg.apply(keep_row, axis=1)]
+    
+    agg["is_all"] = agg["category"].str.lower().isin(["allother", "all_other"])
+    agg = agg.sort_values(["is_all", "multiplier"], ascending=[True, False])
+    # Friendly labels
+    label_map = {
+        "AllOther": "All Other",
+        "allother": "All Other",
+        "all_other": "All Other",
+        "PhonePlans": "Phone Plans",
+        "EVCharging": "EV Charging",
+        "PortalHotelsCars": "Portal Hotels/Cars",
+        "PortalFlights": "Portal Flights",
+    }
+    parts = [
+        f"{label_map.get(str(cat), str(cat))}: {float(mult):g}x"
+        for cat, mult in zip(agg["category"], agg["multiplier"])
+    ]
+    return " | ".join(parts)

@@ -18,7 +18,6 @@ app = dash.Dash(
 
 server = app.server
 
-# app.layout = build_layout(app)
 app.layout = app_layout
 
 # # Register callbacks (this function imports page modules and registers their callbacks)

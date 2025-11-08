@@ -10,7 +10,7 @@ from dash import Input, Output, State, callback_context, dcc, html
 import dash_bootstrap_components as dbc
 
 from optimize_usr import run_optimization_pure
-from utils import parse_contents, load_carddata
+from utils import parse_contents, load_carddata, load_sample_txns
 
 
 TITLE = "Credit Card Points Optimizer"
@@ -43,6 +43,30 @@ def layout():
         # Do not allow multiple files to be uploaded
         multiple=False
     )
+
+    # Sample data selector
+    sample_selector = html.Div([
+        html.Label("Or try a sample dataset:", style={"fontWeight": "500", "marginBottom": "8px"}),
+        dbc.Row([
+            dbc.Col([
+                dcc.Dropdown(
+                    id='sample-selector',
+                    options=[
+                        {'label': 'Sample Dataset 1', 'value': 'sample_txns_1.csv'},
+                        {'label': 'Sample Dataset 2', 'value': 'sample_txns_2.csv'},
+                        {'label': 'Sample Dataset 3', 'value': 'sample_txns_3.csv'},
+                        {'label': 'Sample Dataset 4', 'value': 'sample_txns_4.csv'},
+                    ],
+                    placeholder="Select a sample dataset...",
+                    clearable=True,
+                    style={"width": "100%"}
+                )
+            ], width=8),
+            dbc.Col([
+                dbc.Button("Load Sample", id="load-sample-btn", color="secondary", outline=True, className="w-100")
+            ], width=4)
+        ]),
+    ], style={"margin": "20px 10px"})
 
     # Two chart sections, each with its own dropdown
     line_section = html.Div(
@@ -139,6 +163,7 @@ def layout():
         ]),
         html.Hr(),
     uploader,
+    sample_selector,
     html.Div([optimize_btn], className="optimize-container"),
         html.Hr(),
         html.Div(tabs)]
@@ -184,6 +209,48 @@ def _prepare_agg(df, mode):
 
 def register_callbacks(app):
     @app.callback(
+        Output("upload-data", "contents"),
+        Output("upload-data", "filename"),
+        Output("main-tabs", "active_tab", allow_duplicate=True),
+        Input("load-sample-btn", "n_clicks"),
+        State("sample-selector", "value"),
+        prevent_initial_call=True
+    )
+    def load_sample_data(n_clicks, sample_name):
+        """Load selected sample transaction file and convert to upload format."""
+        if not n_clicks or not sample_name:
+            return dash.no_update, dash.no_update, dash.no_update
+        
+        try:
+            # Load the sample CSV
+            df = load_sample_txns(sample_name)
+            
+            # Clean up: remove rows that are duplicate headers
+            # (Some sample files might have header rows in the data)
+            header_cols = df.columns.tolist()
+            # Filter out rows where all values match the header
+            df = df[~df.apply(lambda row: all(str(row[col]).strip() == col for col in header_cols), axis=1)]
+            
+            # Reset index after filtering
+            df = df.reset_index(drop=True)
+            
+            # Convert DataFrame to CSV string
+            csv_string = df.to_csv(index=False)
+            
+            # Encode to base64 (mimicking dcc.Upload format)
+            import base64
+            encoded = base64.b64encode(csv_string.encode()).decode()
+            
+            # Create the data URL format that dcc.Upload expects
+            contents = f"data:text/csv;base64,{encoded}"
+            
+            # Return contents, filename, and switch to insights tab
+            return contents, sample_name, "insights"
+        except Exception as e:
+            print(f"Error loading sample: {e}")
+            return dash.no_update, dash.no_update, dash.no_update
+
+    @app.callback(
         Output("line-chart-container", "children"),
         Output("pie-chart-container", "children"),
         Input("upload-data", "contents"),
@@ -208,15 +275,21 @@ def register_callbacks(app):
             # Parse uploaded file
             df = parse_contents(contents, filename)
 
-            # Ensure required columns exist and rename if needed
-            df = df.rename(
-                columns={
-                    "date": "DATE",
-                    "merchant": "MERCHANT",
-                    "amount": "MERCHANDISE_AMT",
-                    "category": "CAT_DESCR",
-                }
-            )
+            # Normalize column names: handle both lowercase and uppercase
+            # Create a case-insensitive mapping
+            col_mapping = {}
+            for col in df.columns:
+                lower_col = col.lower()
+                if lower_col == "date":
+                    col_mapping[col] = "DATE"
+                elif lower_col == "merchant":
+                    col_mapping[col] = "MERCHANT"
+                elif lower_col in ["amount", "merchandise_amt"]:
+                    col_mapping[col] = "MERCHANDISE_AMT"
+                elif lower_col in ["category", "cat_descr"]:
+                    col_mapping[col] = "CAT_DESCR"
+            
+            df = df.rename(columns=col_mapping)
 
             # Validate required columns for charts
             required_cols = ["DATE", "MERCHANDISE_AMT"]  # Only need these for charts
@@ -273,36 +346,53 @@ def register_callbacks(app):
         fig_line.update_layout(height=400, template="plotly_white")
 
         # Prepare pie chart
-        if pie_mode == "category":
-            pie_agg = df.groupby("CAT_DESCR", as_index=False)["MERCHANDISE_AMT"].sum()
+        try:
+            if pie_mode == "category":
+                # Check if CAT_DESCR column exists
+                if "CAT_DESCR" not in df.columns:
+                    fig_pie = px.pie(
+                        values=[1],
+                        names=["No category data"],
+                        title="Category data not available",
+                    )
+                else:
+                    pie_agg = df.groupby("CAT_DESCR", as_index=False)["MERCHANDISE_AMT"].sum()
+                    fig_pie = px.pie(
+                        pie_agg,
+                        names="CAT_DESCR",
+                        values="MERCHANDISE_AMT",
+                        title="Spending by category",
+                        color_discrete_sequence=px.colors.qualitative.Set2,
+                    )
+            elif pie_mode == "weekday":
+                df["weekday"] = pd.to_datetime(df["DATE"]).dt.day_name()
+                pie_agg = df.groupby("weekday", as_index=False)["MERCHANDISE_AMT"].sum()
+                fig_pie = px.pie(
+                    pie_agg,
+                    names="weekday",
+                    values="MERCHANDISE_AMT",
+                    title="Spending by weekday",
+                    color_discrete_sequence=px.colors.qualitative.Set2,
+                )
+            else:
+                df["quarter"] = pd.to_datetime(df["DATE"]).dt.to_period("Q").astype(str)
+                pie_agg = df.groupby("quarter", as_index=False)["MERCHANDISE_AMT"].sum()
+                fig_pie = px.pie(
+                    pie_agg,
+                    names="quarter",
+                    values="MERCHANDISE_AMT",
+                    title="Spending by quarter",
+                    color_discrete_sequence=px.colors.qualitative.Set2,
+                )
+            fig_pie.update_layout(height=400, template="plotly_white")
+        except Exception as e:
+            # If pie chart fails, show error message
             fig_pie = px.pie(
-                pie_agg,
-                names="CAT_DESCR",
-                values="MERCHANDISE_AMT",
-                title="Spending by category",
-                color_discrete_sequence=px.colors.qualitative.Set2,
+                values=[1],
+                names=[f"Error: {str(e)}"],
+                title="Error creating pie chart",
             )
-        elif pie_mode == "weekday":
-            df["weekday"] = pd.to_datetime(df["DATE"]).dt.day_name()
-            pie_agg = df.groupby("weekday", as_index=False)["MERCHANDISE_AMT"].sum()
-            fig_pie = px.pie(
-                pie_agg,
-                names="weekday",
-                values="MERCHANDISE_AMT",
-                title="Spending by weekday",
-                color_discrete_sequence=px.colors.qualitative.Set2,
-            )
-        else:
-            df["quarter"] = pd.to_datetime(df["DATE"]).dt.to_period("Q").astype(str)
-            pie_agg = df.groupby("quarter", as_index=False)["MERCHANDISE_AMT"].sum()
-            fig_pie = px.pie(
-                pie_agg,
-                names="quarter",
-                values="MERCHANDISE_AMT",
-                title="Spending by quarter",
-                color_discrete_sequence=px.colors.qualitative.Set2,
-            )
-        fig_pie.update_layout(height=400, template="plotly_white")
+            fig_pie.update_layout(height=400, template="plotly_white")
 
         return dcc.Graph(figure=fig_line), dcc.Graph(figure=fig_pie)
 
@@ -334,15 +424,21 @@ def register_callbacks(app):
             # Parse uploaded file
             df = parse_contents(contents, filename)
 
-            # Ensure required columns exist and rename if needed
-            df = df.rename(
-                columns={
-                    "date": "DATE",
-                    "merchant": "MERCHANT",
-                    "amount": "MERCHANDISE_AMT",
-                    "category": "CAT_DESCR",
-                }
-            )
+            # Normalize column names: handle both lowercase and uppercase
+            # Create a case-insensitive mapping
+            col_mapping = {}
+            for col in df.columns:
+                lower_col = col.lower()
+                if lower_col == "date":
+                    col_mapping[col] = "DATE"
+                elif lower_col == "merchant":
+                    col_mapping[col] = "MERCHANT"
+                elif lower_col in ["amount", "merchandise_amt"]:
+                    col_mapping[col] = "MERCHANDISE_AMT"
+                elif lower_col in ["category", "cat_descr"]:
+                    col_mapping[col] = "CAT_DESCR"
+            
+            df = df.rename(columns=col_mapping)
 
             # Validate required columns
             required_cols = ["DATE", "MERCHANT", "MERCHANDISE_AMT", "CAT_DESCR"]

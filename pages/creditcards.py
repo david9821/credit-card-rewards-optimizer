@@ -3,7 +3,7 @@ from dash import dcc, html, dash_table
 import dash_bootstrap_components as dbc
 
 import pandas as pd
-from utils import load_carddata
+from utils import load_carddata, format_card_rewards_summary
 
 TITLE = "Credit Card Points Optimizer"
 PAGE_TITLE = "Credit Cards"
@@ -20,37 +20,6 @@ dash.register_page(
 # ]
 
 
-
-# Helper function to summarize rewards for a single card
-def summarize_rewards(card_rows):
-    
-    agg = card_rows.groupby("category")["multiplier"].max().reset_index()
-
-    def keep_row(r):
-        cat = str(r["category"]).strip()
-        mult = float(r["multiplier"] or 0)
-        return cat.lower() in ("allother", "all_other") or mult > 1.0
-
-    agg = agg[agg.apply(keep_row, axis=1)]
-    
-    agg["is_all"] = agg["category"].str.lower().isin(["allother", "all_other"])
-    agg = agg.sort_values(["is_all", "multiplier"], ascending=[True, False])
-    # Friendly labels
-    label_map = {
-        "AllOther": "All Other",
-        "allother": "All Other",
-        "all_other": "All Other",
-        "PhonePlans": "Phone Plans",
-        "EVCharging": "EV Charging",
-        "PortalHotelsCars": "Portal Hotels/Cars",
-        "PortalFlights": "Portal Flights",
-    }
-    parts = [
-        f"{label_map.get(str(cat), str(cat))}: {float(mult):g}x"
-        for cat, mult in zip(agg["category"], agg["multiplier"])
-    ]
-    return " | ".join(parts[:8])  # cap to 8 items for readability
-
 # Function to read and normalize card data from CSV
 def read_cards():
     
@@ -61,7 +30,7 @@ def read_cards():
         issuer = sub["issuer"].iloc[0]
         fee = sub["annual_fee"].iloc[0]
         pv = sub["point_value"].iloc[0] if "point_value" in sub.columns else None
-        rewards = summarize_rewards(sub[["category", "multiplier"]].copy())
+        rewards = format_card_rewards_summary(sub[["category", "multiplier"]].copy())
         rows.append(
             {
                 "name": card,
@@ -208,8 +177,5 @@ def register_callbacks(app):
         if sort_by:
             df = df.sort_values(by=sort_by, ascending=ascending)
         return df.to_dict("records")
-
-
-layout()
 
 

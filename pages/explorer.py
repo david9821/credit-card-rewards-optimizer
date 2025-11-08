@@ -15,7 +15,7 @@ import dash
 from dash import dcc, html
 
 from optimize_usr import run_optimization_pure
-from utils import prepare_bundle, load_delaware, load_carddata
+from utils import prepare_bundle, load_delaware, load_carddata, aggregate_top_n_with_other, create_blank_figure
 
 TITLE = "Credit Card Points Optimizer"
 PAGE_TITLE = "Data Explorer"
@@ -26,44 +26,6 @@ dash.register_page(
     name=PAGE_TITLE,
     title=f"{PAGE_TITLE} | {TITLE}",
 )
-
-
-
-
-def _top_n_with_other(df, label_col, value_col, n=8):
-    """Return top-n rows by value_col with the remainder aggregated as 'Other'.
-    Only label_col and value_col are preserved; values are summed if duplicates exist.
-    """
-    if df.empty:
-        return df
-    work = df[[label_col, value_col]].copy()
-    work = work.groupby(label_col, as_index=False)[value_col].sum()
-    work = work.sort_values(value_col, ascending=False)
-    if len(work) <= n:
-        return work
-    top = work.iloc[:n].copy()
-    other_val = work.iloc[n:][value_col].sum()
-    other = pd.DataFrame([{label_col: "Other", value_col: other_val}])
-    return pd.concat([top, other], ignore_index=True)
-
-
-def _blank_fig():
-    fig = go.Figure()
-    fig.update_xaxes(visible=False)
-    fig.update_yaxes(visible=False)
-    fig.update_layout(
-        showlegend=False,
-        xaxis_showgrid=False,
-        yaxis_showgrid=False,
-        xaxis_zeroline=False,
-        yaxis_zeroline=False,
-        margin=dict(t=10, r=10, b=10, l=10),
-        height=360,
-    )
-    return fig
-
-
-
 
 
 def _figure_year_bar(rows, year="ALL"):
@@ -265,7 +227,7 @@ def layout():
                             ),
                             dcc.Graph(
                                 id="graph-1",
-                                figure=_blank_fig(),
+                                figure=create_blank_figure(),
                                 style={"height": "360px"},
                             ),
                         ],
@@ -283,7 +245,7 @@ def layout():
                             ),
                             dcc.Graph(
                                 id="graph-2",
-                                figure=_blank_fig(),
+                                figure=create_blank_figure(),
                                 style={"height": "360px"},
                             ),
                         ],
@@ -306,7 +268,7 @@ def layout():
                             ),
                             dcc.Graph(
                                 id="graph-3",
-                                figure=_blank_fig(),
+                                figure=create_blank_figure(),
                                 style={"height": "360px"},
                             ),
                         ],
@@ -324,7 +286,7 @@ def layout():
                             ),
                             dcc.Graph(
                                 id="graph-4",
-                                figure=_blank_fig(),
+                                figure=create_blank_figure(),
                                 style={"height": "360px"},
                             ),
                         ],
@@ -419,7 +381,7 @@ def register_callbacks(app):
     )
     def update_chart1(year, data):
         if not data:
-            return _blank_fig()
+            return create_blank_figure()
         return _figure_year_bar(data.get("by_year", []), year or "ALL")
 
     @app.callback(
@@ -429,7 +391,7 @@ def register_callbacks(app):
     )
     def update_chart2(year, data):
         if not data:
-            return _blank_fig()
+            return create_blank_figure()
         return _figure_quarter_pie(data.get("by_quarter", []), year or "ALL")
 
     @app.callback(
@@ -439,7 +401,7 @@ def register_callbacks(app):
     )
     def update_chart3(year, data):
         if not data:
-            return _blank_fig()
+            return create_blank_figure()
         return _figure_div_top10(data.get("by_div", []), year or "ALL")
 
     @app.callback(
@@ -449,5 +411,5 @@ def register_callbacks(app):
     )
     def update_chart4(year, data):
         if not data:
-            return _blank_fig()
+            return create_blank_figure()
         return _figure_model_pie(data.get("by_model", []), year or "ALL")
