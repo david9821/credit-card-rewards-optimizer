@@ -469,9 +469,3 @@ def run_optimization_pure(txn_df_or_path, carddata_path_or_df=None, entity_level
                 single['top_cards'] = top
 
     return single
-
-
-# Note: compatibility wrappers and the older stateful `run_optimization` entrypoint
-# were removed to encourage use of the pure, non-mutating API `run_optimization_pure`.
-# If you need backward compatibility, re-introduce small shim functions that call
-# `run_optimization_pure` and emit DeprecationWarning.

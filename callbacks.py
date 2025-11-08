@@ -3,7 +3,7 @@
 # register_callbacks to attach page-specific callbacks.
 
 def register_callbacks(app):
-    # Importing here to avoid circular imports at module import time.
+    # to avoid circular imports at module import time.
     from pages import overview, creditcards,explorer, optimizer, about
 
     creditcards.register_callbacks(app)
