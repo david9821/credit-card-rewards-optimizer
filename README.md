@@ -53,7 +53,7 @@ source .venv/bin/activate
 # .venv\Scripts\activate
 
 # Install dependencies
-pip install .
+pip install pyproject.toml
 
 # Run the app
 python app.py
