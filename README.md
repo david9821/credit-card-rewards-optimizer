@@ -40,9 +40,9 @@ cd CreditCardOptimizer
 cd CreditCardOptimizer
 ```
 
-### 2. Choose Your Installation Method
+### 2. Install and Run the Application
 
-## Option A: Run Directly without virtual environment
+#### Option A: Run Directly without virtual environment
 
 **Not recommended** – Because it may cause conflicts with system Python packages.
 
@@ -54,11 +54,11 @@ pip3 install -r requirements.txt
 python3 app.py
 ```
 
-Then open your browser to **http://127.0.0.1:8050**
+Then open your browser to **<http://127.0.0.1:8050>**
 
 ---
 
-## Option B: Run with Python venv (Recommended)
+#### Option B: Run with Python venv (Recommended)
 
 ```bash
 # Create a virtual environment
@@ -77,7 +77,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Open your browser to **http://127.0.0.1:8050**
+Open your browser to **<http://127.0.0.1:8050>**
 
 To deactivate the virtual environment when done:
 
@@ -87,7 +87,7 @@ deactivate
 
 ---
 
-## Option C: Run with Micromamba
+#### Option C: Run with Micromamba
 
 [Micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html) is a fast, lightweight package manager compatible with Conda.
 
@@ -108,7 +108,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Open your browser to **http://127.0.0.1:8050**
+Open your browser to **<http://127.0.0.1:8050>**
 
 To deactivate:
 
@@ -124,7 +124,7 @@ micromamba env remove -n creditcard
 
 ---
 
-## Option D: Run with uv
+#### Option D: Run with uv
 
 ```bash
 # Install uv if not already installed
@@ -133,29 +133,15 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 # Or with pip:
 # pip install uv
 
-# Create a virtual environment
-uv venv
-
-# Activate the virtual environment
-# On macOS/Linux:
-source .venv/bin/activate
-# On Windows:
-# .venv\Scripts\activate
-
-# Install dependencies from pyproject.toml
-uv pip install -r requirements.txt
-# Or sync directly from pyproject.toml:
-# uv pip sync requirements.txt
-
-# Run the app
-python app.py
+# Create a virtual environment, install dependencies, and run the app
+uv run app.py
 ```
 
-Open your browser to **http://127.0.0.1:8050**
+Open your browser to **<http://127.0.0.1:8050>**
 
 ---
 
-## Option E: Run with Docker
+#### Option E: Run with Docker
 
 The application includes a multi-stage Dockerfile for production deployment.
 
@@ -167,7 +153,7 @@ docker build -t creditcard-optimizer .
 docker run -p 8050:8050 creditcard-optimizer
 ```
 
-Open your browser to **http://127.0.0.1:8050**
+Open your browser to **<http://127.0.0.1:8050>**
 
 **Optional flags:**
 
@@ -191,7 +177,7 @@ docker rm creditcard-app
 
 Once the application is running, open your web browser and navigate to:
 
-**http://127.0.0.1:8050** or **http://localhost:8050**
+**<http://127.0.0.1:8050>** or **<http://localhost:8050>**
 
 The app will be accessible on port **8050** by default.
 
