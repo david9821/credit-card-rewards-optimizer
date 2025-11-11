@@ -27,7 +27,20 @@ cd CreditCardOptimizer
 
 ### 2. Install and Run the Application
 
-#### Option B: Run with Python venv (Recommended)
+#### Option A: Run with uv (Recommended)
+
+```bash
+# Install uv if not already installed
+# macOS/Linux:
+curl -LsSf https://astral.sh/uv/install.sh | sh
+# Or with pip:
+# pip install uv
+
+# Create a virtual environment, install dependencies, and run the app
+uv run app.py
+```
+
+#### Option B: Run with Python venv
 
 ```bash
 # Create a virtual environment
@@ -44,27 +57,6 @@ pip install .
 
 # Run the app
 python app.py
-```
-
-Open your browser to **<http://127.0.0.1:8050>**
-
-To deactivate the virtual environment when done:
-
-```bash
-deactivate
-```
-
-#### Option D: Run with uv
-
-```bash
-# Install uv if not already installed
-# macOS/Linux:
-curl -LsSf https://astral.sh/uv/install.sh | sh
-# Or with pip:
-# pip install uv
-
-# Create a virtual environment, install dependencies, and run the app
-uv run app.py
 ```
 
 Open your browser to **<http://127.0.0.1:8050>**
