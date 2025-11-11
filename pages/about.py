@@ -14,7 +14,7 @@ layout = [
     html.H3("About"),
     html.P(
         [
-            "This dashboard was created for Georgia Tech's Online Master of Science in Analytics program.",
+            "This application was created for the Data and Visual Analytics course, part of Georgia Tech's Online Master of Science in Analytics program.",
         ]
     ),
     html.H5("Authors"),
