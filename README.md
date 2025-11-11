@@ -134,7 +134,7 @@ The `data/cat_map.json` file maps raw transaction categories to standardized spe
 
 ### Running in Debug Mode
 
-The app runs in debug mode by default (see `app.py`):
+The app runs in debug mode by default (see [`app.py`](./app.py)):
 
 ```python
 app.run(port=8050, debug=True)
@@ -150,18 +150,6 @@ For production, set `debug=False` or use Gunicorn:
 
 ```bash
 gunicorn app:server --bind 0.0.0.0:8050
-```
-
-### Updating Dependencies
-
-If you modify `pyproject.toml`, regenerate `requirements.txt`:
-
-```bash
-# With uv:
-uv pip compile pyproject.toml -o requirements.txt
-
-# Or manually update requirements.txt and install:
-pip install -r requirements.txt
 ```
 
 ## Production Deployment
