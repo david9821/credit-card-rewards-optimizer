@@ -130,24 +130,6 @@ Expected columns:
 
 The `data/cat_map.json` file maps raw transaction categories to standardized spending categories used by the optimizer. Edit this file to customize category mapping for your transaction data.
 
-## Troubleshooting
-
-### Port Already in Use
-
-If port 8050 is already in use, you can change the port in `app.py`:
-
-```python
-app.run(port=8051, debug=True)  # Change 8050 to another port
-```
-
-### Missing Dependencies
-
-If you encounter import errors, ensure all dependencies are installed:
-
-```bash
-pip install -r requirements.txt
-```
-
 ## Development
 
 ### Running in Debug Mode
