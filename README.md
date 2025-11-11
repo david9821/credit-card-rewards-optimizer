@@ -183,7 +183,7 @@ The app will be accessible on port **8050** by default.
 
 ## Project Structure
 
-```
+```text
 CreditCardOptimizer/
 ├── app.py                    # Entry point; sets up the Dash app and server
 ├── layout.py                 # Sidebar and main layout definition
