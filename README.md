@@ -71,11 +71,11 @@ docker build -t creditcard-optimizer .
 docker run -p 8050:8050 creditcard-optimizer
 ```
 
-## Accessing the Application
+### Accessing the Application
 
 Once the application is running, open your web browser and navigate to:
 
-**<http://127.0.0.1:8050>** or **<http://localhost:8050>**
+**<http://localhost:8050>**
 
 The app will be accessible on port **8050** by default.
 
