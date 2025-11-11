@@ -140,27 +140,13 @@ The app runs in debug mode by default (see [`app.py`](./app.py)):
 app.run(port=8050, debug=True)
 ```
 
-Debug mode enables:
-
-- Hot reloading (automatic refresh on code changes)
-- Detailed error messages in the browser
-- Interactive debugger
-
-For production, set `debug=False` or use Gunicorn:
-
-```bash
-gunicorn app:server --bind 0.0.0.0:8050
-```
+For production, set `debug=False`.
 
 ## Production Deployment
 
-For production deployment, use Gunicorn (already included in dependencies):
+For production deployment, use docker
 
 ```bash
-# Run with Gunicorn (4 workers)
-gunicorn app:server --bind 0.0.0.0:8050 --workers 4
-
-# Or use the Docker image (recommended)
 docker run -p 8050:8050 creditcard-optimizer
 ```
 
