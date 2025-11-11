@@ -2,18 +2,6 @@
 
 This is our team project for the class CSE6242. We have built an interactive web application using dash for analyzing credit card transactions. We have created an optimizing engine using PuLP to make card selection by maximizing rewards. The app loads real transaction data made available by State of Delaware, runs our optimization engine and displays interactive charts.
 
-## Features
-
-- **Overview**: To give an overall description of the project.
-- **Credit Cards**: To show all the credit cards that have been used by the optimization engine.
-- **Data Explorer**: To analyze Delaware transaction data with interactive visualizations and display top three credit cards that would have given maximum rewards on these transactions. Some other charts include:
-  - Spending by category
-  - Category share
-  - Top departments by spend
-  - Spending over time
-- **Optimizer**: Users can upload their transaction CSV and run optimization to see recommended cards and category assignments. They can also interactively visualize their transactions using line and pie charts.
-- **About**: Team information page
-
 ## Prerequisites
 
 - **Python 3.12 or higher** (required)
@@ -35,28 +23,9 @@ python3 --version
 git clone https://github.gatech.edu/aasthana41/CreditCardOptimizer.git
 
 cd CreditCardOptimizer
-
-# Or download and extract the ZIP file, then navigate to the folder
-cd CreditCardOptimizer
 ```
 
 ### 2. Install and Run the Application
-
-#### Option A: Run Directly without virtual environment
-
-**Not recommended** – Because it may cause conflicts with system Python packages.
-
-```bash
-# Install dependencies globally
-pip3 install -r requirements.txt
-
-# Run the app
-python3 app.py
-```
-
-Then open your browser to **<http://127.0.0.1:8050>**
-
----
 
 #### Option B: Run with Python venv (Recommended)
 
@@ -84,45 +53,6 @@ To deactivate the virtual environment when done:
 ```bash
 deactivate
 ```
-
----
-
-#### Option C: Run with Micromamba
-
-[Micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html) is a fast, lightweight package manager compatible with Conda.
-
-```bash
-# Install micromamba if not already installed
-# See: https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html
-
-# Create a new environment with Python 3.12
-micromamba create -n creditcard python=3.12 -c conda-forge
-
-# Activate the environment
-micromamba activate creditcard
-
-# Install dependencies using pip
-pip install -r requirements.txt
-
-# Run the app
-python app.py
-```
-
-Open your browser to **<http://127.0.0.1:8050>**
-
-To deactivate:
-
-```bash
-micromamba deactivate
-```
-
-To remove the environment:
-
-```bash
-micromamba env remove -n creditcard
-```
-
----
 
 #### Option D: Run with uv
 
