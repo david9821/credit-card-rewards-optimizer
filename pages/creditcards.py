@@ -1,9 +1,9 @@
 import dash
-from dash import dcc, html, dash_table
-import dash_bootstrap_components as dbc
-
 import pandas as pd
-from utils import load_carddata, format_card_rewards_summary
+from dash import dash_table, dcc, html
+
+import config.constants as const
+from utilities import format_card_rewards_summary, load_data
 
 TITLE = "Credit Card Points Optimizer"
 PAGE_TITLE = "Credit Cards"
@@ -22,8 +22,7 @@ dash.register_page(
 
 # Function to read and normalize card data from CSV
 def read_cards():
-    
-    raw = load_carddata()
+    raw = load_data(const.CARD_DATA_CSV)
     raw.columns = [c.strip() for c in raw.columns]
     rows = []
     for card, sub in raw.groupby("card_name", sort=True):
@@ -177,5 +176,3 @@ def register_callbacks(app):
         if sort_by:
             df = df.sort_values(by=sort_by, ascending=ascending)
         return df.to_dict("records")
-
-

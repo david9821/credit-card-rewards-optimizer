@@ -3,15 +3,14 @@
 # Upload transactions and display line + pie charts with dropdowns. An Optimize
 # button runs the dummy optimizer and shows results in an offcanvas.
 
+import dash
+import dash_bootstrap_components as dbc
 import pandas as pd
 import plotly.express as px
-import dash
 from dash import Input, Output, State, callback_context, dcc, html
-import dash_bootstrap_components as dbc
 
-from optimize_usr import run_optimization_pure
-from utils import parse_contents, load_carddata, load_sample_txns
-
+from optimization_engine import run_optimization
+from utilities import load_sample_txns, parse_contents
 
 TITLE = "Credit Card Points Optimizer"
 PAGE_TITLE = "Optimizer"
@@ -25,48 +24,77 @@ dash.register_page(
 
 def layout():
     uploader = dcc.Upload(
-        id='upload-data',
-        children=html.Div([
-            'Drag and Drop or ',
-            html.A('Select Files')
-        ]),
+        id="upload-data",
+        children=html.Div(["Drag and Drop or ", html.A("Select Files")]),
         style={
-            'width': '100%',
-            'height': '60px',
-            'lineHeight': '60px',
-            'borderWidth': '1px',
-            'borderStyle': 'dashed',
-            'borderRadius': '5px',
-            'textAlign': 'center',
-            'margin': '10px'
+            "width": "100%",
+            "height": "60px",
+            "lineHeight": "60px",
+            "borderWidth": "1px",
+            "borderStyle": "dashed",
+            "borderRadius": "5px",
+            "textAlign": "center",
+            "margin": "10px",
         },
         # Do not allow multiple files to be uploaded
-        multiple=False
+        multiple=False,
     )
 
     # Sample data selector
-    sample_selector = html.Div([
-        html.Label("Or try a sample dataset:", style={"fontWeight": "500", "marginBottom": "8px"}),
-        dbc.Row([
-            dbc.Col([
-                dcc.Dropdown(
-                    id='sample-selector',
-                    options=[
-                        {'label': 'Sample Dataset 1', 'value': 'sample_txns_1.csv'},
-                        {'label': 'Sample Dataset 2', 'value': 'sample_txns_2.csv'},
-                        {'label': 'Sample Dataset 3', 'value': 'sample_txns_3.csv'},
-                        {'label': 'Sample Dataset 4', 'value': 'sample_txns_4.csv'},
-                    ],
-                    placeholder="Select a sample dataset...",
-                    clearable=True,
-                    style={"width": "100%"}
-                )
-            ], width=8),
-            dbc.Col([
-                dbc.Button("Load Sample", id="load-sample-btn", color="secondary", outline=True, className="w-100")
-            ], width=4)
-        ]),
-    ], style={"margin": "20px 10px"})
+    sample_selector = html.Div(
+        [
+            html.Label(
+                "Or try a sample dataset:",
+                style={"fontWeight": "500", "marginBottom": "8px"},
+            ),
+            dbc.Row(
+                [
+                    dbc.Col(
+                        [
+                            dcc.Dropdown(
+                                id="sample-selector",
+                                options=[
+                                    {
+                                        "label": "Sample Dataset 1",
+                                        "value": "sample_txns_1.csv",
+                                    },
+                                    {
+                                        "label": "Sample Dataset 2",
+                                        "value": "sample_txns_2.csv",
+                                    },
+                                    {
+                                        "label": "Sample Dataset 3",
+                                        "value": "sample_txns_3.csv",
+                                    },
+                                    {
+                                        "label": "Sample Dataset 4",
+                                        "value": "sample_txns_4.csv",
+                                    },
+                                ],
+                                placeholder="Select a sample dataset...",
+                                clearable=True,
+                                style={"width": "100%"},
+                            )
+                        ],
+                        width=8,
+                    ),
+                    dbc.Col(
+                        [
+                            dbc.Button(
+                                "Load Sample",
+                                id="load-sample-btn",
+                                color="secondary",
+                                outline=True,
+                                className="w-100",
+                            )
+                        ],
+                        width=4,
+                    ),
+                ]
+            ),
+        ],
+        style={"margin": "20px 10px"},
+    )
 
     # Two chart sections, each with its own dropdown
     line_section = html.Div(
@@ -116,57 +144,86 @@ def layout():
     )
 
     optimize_btn = html.Button("Optimize", id="optimize-btn", className="btn-strong")
-    
-    tab1 = dbc.Tab(label="Insights", tab_id="insights", children=[
-                dbc.Row([
-                    dbc.Col([
-                        # Content for the first column
-                        pie_section
-                    ], width=6), # This column takes up 6 out of 12 columns
-                    dbc.Col([
-                        # Content for the second column
-                        line_section
-                    ], width=6), # This column takes up 6 out of 12 columns
-                ])
-            ])
-    
-    tab2 = dbc.Tab(label="Recommendations", tab_id="recommendations", children=[
-                dbc.Row([
-                    dbc.Col([
-                        # Content for the first column
-                        # pie_section
-                    ], width=6), # This column takes up 6 out of 12 columns
-                    dbc.Col([
-                        # Content for the second column
-                        # line_section
-                    ], width=6), # This column takes up 6 out of 12 columns
-                ]),
-                # Container where optimization results will be rendered
-                html.Div(id="recommendations-container", style={"marginTop": "16px"}),
-            ])
+
+    tab1 = dbc.Tab(
+        label="Insights",
+        tab_id="insights",
+        children=[
+            dbc.Row(
+                [
+                    dbc.Col(
+                        [
+                            # Content for the first column
+                            pie_section
+                        ],
+                        width=6,
+                    ),  # This column takes up 6 out of 12 columns
+                    dbc.Col(
+                        [
+                            # Content for the second column
+                            line_section
+                        ],
+                        width=6,
+                    ),  # This column takes up 6 out of 12 columns
+                ]
+            )
+        ],
+    )
+
+    tab2 = dbc.Tab(
+        label="Recommendations",
+        tab_id="recommendations",
+        children=[
+            dbc.Row(
+                [
+                    dbc.Col(
+                        [
+                            # Content for the first column
+                            # pie_section
+                        ],
+                        width=6,
+                    ),  # This column takes up 6 out of 12 columns
+                    dbc.Col(
+                        [
+                            # Content for the second column
+                            # line_section
+                        ],
+                        width=6,
+                    ),  # This column takes up 6 out of 12 columns
+                ]
+            ),
+            # Container where optimization results will be rendered
+            html.Div(id="recommendations-container", style={"marginTop": "16px"}),
+        ],
+    )
 
     tabs = dbc.Tabs([tab1, tab2], id="main-tabs", active_tab="insights")
-
 
     # tabs = dbc.Tabs(
     #     [dbc.Tab(tab1_content, label="Insights"),
     #     dbc.Tab(tab2_content, label="Recommendations"),
     #     ])
 
-      
-
-    page_layout = [html.H3("Credit Card Points Optimizer"),
+    page_layout = [
+        html.H3("Credit Card Points Optimizer"),
         html.H4("Instructions:"),
-        html.Ol([
-            html.Li("Upload your credit card transactions file to see a summary of your spending."),
-            html.Li("Click the 'Optimize' buttom to view credit card recommendations tailored to your spending habits."),
-        ]),
+        html.Ol(
+            [
+                html.Li(
+                    "Upload your credit card transactions file to see a summary of your spending."
+                ),
+                html.Li(
+                    "Click the 'Optimize' buttom to view credit card recommendations tailored to your spending habits."
+                ),
+            ]
+        ),
         html.Hr(),
-    uploader,
-    sample_selector,
-    html.Div([optimize_btn], className="optimize-container"),
+        uploader,
+        sample_selector,
+        html.Div([optimize_btn], className="optimize-container"),
         html.Hr(),
-        html.Div(tabs)]
+        html.Div(tabs),
+    ]
 
     return page_layout
 
@@ -207,6 +264,7 @@ def _prepare_agg(df, mode):
 
 ##### CALLBACKS #####
 
+
 def register_callbacks(app):
     @app.callback(
         Output("upload-data", "contents"),
@@ -214,36 +272,44 @@ def register_callbacks(app):
         Output("main-tabs", "active_tab", allow_duplicate=True),
         Input("load-sample-btn", "n_clicks"),
         State("sample-selector", "value"),
-        prevent_initial_call=True
+        prevent_initial_call=True,
     )
     def load_sample_data(n_clicks, sample_name):
         """Load selected sample transaction file and convert to upload format."""
         if not n_clicks or not sample_name:
             return dash.no_update, dash.no_update, dash.no_update
-        
+
         try:
             # Load the sample CSV
             df = load_sample_txns(sample_name)
-            
+
             # Clean up: remove rows that are duplicate headers
             # (Some sample files might have header rows in the data)
             header_cols = df.columns.tolist()
             # Filter out rows where all values match the header
-            df = df[~df.apply(lambda row: all(str(row[col]).strip() == col for col in header_cols), axis=1)]
-            
+            df = df[
+                ~df.apply(
+                    lambda row: all(
+                        str(row[col]).strip() == col for col in header_cols
+                    ),
+                    axis=1,
+                )
+            ]
+
             # Reset index after filtering
             df = df.reset_index(drop=True)
-            
+
             # Convert DataFrame to CSV string
             csv_string = df.to_csv(index=False)
-            
+
             # Encode to base64 (mimicking dcc.Upload format)
             import base64
+
             encoded = base64.b64encode(csv_string.encode()).decode()
-            
+
             # Create the data URL format that dcc.Upload expects
             contents = f"data:text/csv;base64,{encoded}"
-            
+
             # Return contents, filename, and switch to insights tab
             return contents, sample_name, "insights"
         except Exception as e:
@@ -288,7 +354,7 @@ def register_callbacks(app):
                     col_mapping[col] = "MERCHANDISE_AMT"
                 elif lower_col in ["category", "cat_descr"]:
                     col_mapping[col] = "CAT_DESCR"
-            
+
             df = df.rename(columns=col_mapping)
 
             # Validate required columns for charts
@@ -332,7 +398,6 @@ def register_callbacks(app):
             line_agg = _prepare_agg(df, used_mode)
             title_note = " "
 
-        
         line_agg = line_agg.sort_values("period")
 
         fig_line = px.line(
@@ -356,7 +421,9 @@ def register_callbacks(app):
                         title="Category data not available",
                     )
                 else:
-                    pie_agg = df.groupby("CAT_DESCR", as_index=False)["MERCHANDISE_AMT"].sum()
+                    pie_agg = df.groupby("CAT_DESCR", as_index=False)[
+                        "MERCHANDISE_AMT"
+                    ].sum()
                     fig_pie = px.pie(
                         pie_agg,
                         names="CAT_DESCR",
@@ -437,7 +504,7 @@ def register_callbacks(app):
                     col_mapping[col] = "MERCHANDISE_AMT"
                 elif lower_col in ["category", "cat_descr"]:
                     col_mapping[col] = "CAT_DESCR"
-            
+
             df = df.rename(columns=col_mapping)
 
             # Validate required columns
@@ -455,18 +522,16 @@ def register_callbacks(app):
                 )
         except Exception as e:
             return (
-                html.Div(html.P("Error parsing file: " + str(e), className="error-text")),
+                html.Div(
+                    html.P("Error parsing file: " + str(e), className="error-text")
+                ),
                 "recommendations",
             )
 
         try:
             # Run optimization with default CardData.csv
-            # Use the pure wrapper to avoid mutating module globals
-            # Load canonical card data via utils loader so behavior is centralized
-            card_df = load_carddata()
-            res = run_optimization_pure(
-                txn_df_or_path=df,
-                carddata_path_or_df=card_df,
+            res = run_optimization(
+                txn_df=df,
                 entity_level="ALL",  # Treat all transactions as one user
             )
 
@@ -477,10 +542,34 @@ def register_callbacks(app):
             # Single-line summary with spaced columns (approx. 3 tabs via margin)
             summary_row = html.P(
                 [
-                    html.Span([html.Strong("Net Value: "), f"${summary.get('net_value_$', 0):,.2f}"], style={"display": "inline-block", "marginRight": "3rem"}),
-                    html.Span([html.Strong("Gross Rewards: "), f"${summary.get('gross_rewards_$', 0):,.2f}"], style={"display": "inline-block", "marginRight": "3rem"}),
-                    html.Span([html.Strong("Annual Fees: "), f"${summary.get('total_fees_$', 0):,.2f}"], style={"display": "inline-block", "marginRight": "3rem"}),
-                    html.Span([html.Strong("Effective Cashback: "), f"{summary.get('effective_cashback_pct', 0):.2f}%"], style={"display": "inline-block"}),
+                    html.Span(
+                        [
+                            html.Strong("Net Value: "),
+                            f"${summary.get('net_value_$', 0):,.2f}",
+                        ],
+                        style={"display": "inline-block", "marginRight": "3rem"},
+                    ),
+                    html.Span(
+                        [
+                            html.Strong("Gross Rewards: "),
+                            f"${summary.get('gross_rewards_$', 0):,.2f}",
+                        ],
+                        style={"display": "inline-block", "marginRight": "3rem"},
+                    ),
+                    html.Span(
+                        [
+                            html.Strong("Annual Fees: "),
+                            f"${summary.get('total_fees_$', 0):,.2f}",
+                        ],
+                        style={"display": "inline-block", "marginRight": "3rem"},
+                    ),
+                    html.Span(
+                        [
+                            html.Strong("Effective Cashback: "),
+                            f"{summary.get('effective_cashback_pct', 0):.2f}%",
+                        ],
+                        style={"display": "inline-block"},
+                    ),
                 ],
                 className="summary-box",
             )
@@ -497,40 +586,82 @@ def register_callbacks(app):
 
             # Recommended cards section: Primary + enumerated cards
             recommended_children = []
-            recommended_children.append(html.P([html.Strong("Primary Card:"), html.Span(f" {primary}")]))
+            recommended_children.append(
+                html.P([html.Strong("Primary Card:"), html.Span(f" {primary}")])
+            )
             # Avoid repeating the primary card in the enumerated list. Re-enumerate
             others = [c for c in cards_list if c.get("card") != primary]
             for i, card in enumerate(others):
                 recommended_children.append(
-                    html.P([
-                        html.Strong(f"Card {i+1}: "),
-                        html.Span(f"{card.get('card', 'Unknown')} (Annual Fee: ${card.get('fee', 0):,.2f})"),
-                    ])
+                    html.P(
+                        [
+                            html.Strong(f"Card {i + 1}: "),
+                            html.Span(
+                                f"{card.get('card', 'Unknown')} (Annual Fee: ${card.get('fee', 0):,.2f})"
+                            ),
+                        ]
+                    )
                 )
 
             # Rewards single-line summary (with spacing)
             rewards_row = html.P(
                 [
-                    html.Span([html.Strong("Net Value:"), html.Span(f" ${summary.get('net_value_$', 0):,.2f}")], style={"display": "inline-block", "marginRight": "3rem"}),
-                    html.Span([html.Strong("Gross Rewards:"), html.Span(f" ${summary.get('gross_rewards_$', 0):,.2f}")], style={"display": "inline-block", "marginRight": "3rem"}),
-                    html.Span([html.Strong("Annual Fees:"), html.Span(f" ${summary.get('total_fees_$', 0):,.2f}")], style={"display": "inline-block", "marginRight": "3rem"}),
-                    html.Span([html.Strong("Effective Cashback:"), html.Span(f" {summary.get('effective_cashback_pct', 0):.2f}%")], style={"display": "inline-block"}),
+                    html.Span(
+                        [
+                            html.Strong("Net Value:"),
+                            html.Span(f" ${summary.get('net_value_$', 0):,.2f}"),
+                        ],
+                        style={"display": "inline-block", "marginRight": "3rem"},
+                    ),
+                    html.Span(
+                        [
+                            html.Strong("Gross Rewards:"),
+                            html.Span(f" ${summary.get('gross_rewards_$', 0):,.2f}"),
+                        ],
+                        style={"display": "inline-block", "marginRight": "3rem"},
+                    ),
+                    html.Span(
+                        [
+                            html.Strong("Annual Fees:"),
+                            html.Span(f" ${summary.get('total_fees_$', 0):,.2f}"),
+                        ],
+                        style={"display": "inline-block", "marginRight": "3rem"},
+                    ),
+                    html.Span(
+                        [
+                            html.Strong("Effective Cashback:"),
+                            html.Span(
+                                f" {summary.get('effective_cashback_pct', 0):.2f}%"
+                            ),
+                        ],
+                        style={"display": "inline-block"},
+                    ),
                 ],
                 className="rewards-box",
             )
 
             # Category assignment lines
             categories_children = []
-            for cat in sorted(details.get("by_category", []), key=lambda x: x.get("gross_return_$", 0), reverse=True):
+            for cat in sorted(
+                details.get("by_category", []),
+                key=lambda x: x.get("gross_return_$", 0),
+                reverse=True,
+            ):
                 cat_name = cat.get("category", "")
                 assigned = cat.get("assigned_card", "")
                 multiplier = cat.get("multiplier", "")
                 gross = cat.get("gross_return_$", 0)
                 categories_children.append(
-                    html.P([
-                        html.Strong(f"{cat_name}:") , html.Span(f" {assigned} "),
-                        html.Span(f"({multiplier}x, ${gross:,.2f} back)", className="muted"),
-                    ])
+                    html.P(
+                        [
+                            html.Strong(f"{cat_name}:"),
+                            html.Span(f" {assigned} "),
+                            html.Span(
+                                f"({multiplier}x, ${gross:,.2f} back)",
+                                className="muted",
+                            ),
+                        ]
+                    )
                 )
 
             children = [
@@ -544,13 +675,16 @@ def register_callbacks(app):
             ]
         except Exception as e:
             return (
-                html.Div(html.P("Error running optimization: " + str(e), className="error-text")),
+                html.Div(
+                    html.P(
+                        "Error running optimization: " + str(e), className="error-text"
+                    )
+                ),
                 "recommendations",
             )
 
         # Return results and switch to recommendations tab
         return children, "recommendations"
-
 
 
 layout()

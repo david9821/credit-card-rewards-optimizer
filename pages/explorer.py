@@ -8,14 +8,13 @@
 # Chart 3: Bar — top 10 departments by spend (year dropdown)
 # Chart 4: Line — spending over the last two years (daily sum)
 
+import dash
 import pandas as pd
 import plotly.express as px
-import plotly.graph_objects as go
-import dash
 from dash import dcc, html
 
-from optimize_usr import run_optimization_pure
-from utils import prepare_bundle, load_delaware, load_carddata, aggregate_top_n_with_other, create_blank_figure
+from optimization_engine import run_optimization
+from utilities import create_blank_figure, load_data, prepare_bundle
 
 TITLE = "Credit Card Points Optimizer"
 PAGE_TITLE = "Data Explorer"
@@ -37,13 +36,12 @@ def _figure_year_bar(rows, year="ALL"):
         )
         fig.update_xaxes(showticklabels=False, title=None)
         return fig
-    
+
     if year != "ALL":
         df = df[df["year"] == year]
-        
+
     df = df.sort_values("year")
     df["amount_mil"] = df["amount"] / 1_000_000.0
-    
 
     df["year"] = df["year"].astype(str)
 
@@ -51,26 +49,25 @@ def _figure_year_bar(rows, year="ALL"):
         df,
         x="year",
         y="amount_mil",
-        color="year",  
+        color="year",
         color_discrete_sequence=px.colors.qualitative.Set2,
         title=None,
         text="amount_mil",
     )
-    
+
     fig.update_traces(
         texttemplate="$%{text:,.0f} mil", textposition="auto", cliponaxis=True
     )
-    
-    
+
     fig.update_layout(
         uniformtext_minsize=8,
         uniformtext_mode="hide",
         margin=dict(t=40, r=20, b=40, l=40),
         height=360,
-        showlegend=False, 
+        showlegend=False,
         template="plotly_white",
     )
-    
+
     fig.update_xaxes(title=None, automargin=True)
     fig.update_yaxes(tickprefix="$", ticksuffix=" mil", automargin=True, title="amount")
     return fig
@@ -323,7 +320,8 @@ def register_callbacks(app):
     )
     def on_explore(n):
         # Build aggregates and run optimizer (overall)
-        df = load_delaware(dtype=str)
+        df = load_data("delaware_sample.csv")
+        df = df.astype(str)
         bundle = prepare_bundle(df)
         years = bundle.get("years", [])
         year_opts = [{"label": "All Years", "value": "ALL"}] + [
@@ -331,17 +329,14 @@ def register_callbacks(app):
         ]
         year_opts_allonly = [{"label": "All Years", "value": "ALL"}]
         # figures for ALL by default
-        fig1 = _figure_year_bar(bundle["by_year"], "ALL")  
+        fig1 = _figure_year_bar(bundle["by_year"], "ALL")
         fig2 = _figure_quarter_pie(bundle["by_quarter"], "ALL")
         fig3 = _figure_div_top10(bundle["by_div"], "ALL")
         fig4 = _figure_model_pie(bundle["by_model"], "ALL")
 
-        # Use the pure optimizer API to compute overall top-N cards for the full dataset
-        # Load canonical card data via utils loader so behavior is centralized
-        card_df = load_carddata()
-        res = run_optimization_pure(
-            txn_df_or_path=df,
-            carddata_path_or_df=card_df,
+        # Run optimization to compute top-N cards for the full dataset
+        res = run_optimization(
+            txn_df="delaware_sample.csv",
             entity_level="ALL",
             top_n=3,
         )
