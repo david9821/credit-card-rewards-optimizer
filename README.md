@@ -149,32 +149,3 @@ For production deployment, use docker
 ```bash
 docker run -p 8050:8050 creditcard-optimizer
 ```
-
-The Docker image uses Gunicorn by default (see `Dockerfile`).
-
-## Important Notes
-
-- **No Environment Variables Required**: The application works out of the box with no configuration needed
-- **CSS-Based UI**: All animations and UI interactions are CSS-based; no custom JavaScript is used
-- **Chart Optimization**: Charts are constrained to prevent overflow (top-N aggregation, monthly resampling for time series, fixed heights)
-- **Optimizer Constraints**: The optimizer uses PuLP (CBC solver) to maximize net rewards (gross rewards - annual fees) subject to a maximum of 3 cards
-- **Data Files Included**: Sample transaction data and credit card information are included in the `data/` directory
-- **Bootstrap Theme**: The app uses the SANDSTONE Bootstrap theme from Dash Bootstrap Components
-
-## Technologies Used
-
-- **[Dash](https://dash.plotly.com/)** – Web framework for interactive Python apps
-- **[Plotly](https://plotly.com/python/)** – Interactive charting library
-- **[Dash Bootstrap Components](https://dash-bootstrap-components.opensource.faculty.ai/)** – Bootstrap styling for Dash
-- **[PuLP](https://coin-or.github.io/pulp/)** – Linear programming optimization library
-- **[Pandas](https://pandas.pydata.org/)** – Data manipulation and analysis
-- **[Gunicorn](https://gunicorn.org/)** – WSGI HTTP server for production
-- **[Docker](https://www.docker.com/)** – Containerization platform
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/your-feature`)
-3. Commit your changes (`git commit -am 'Add new feature'`)
-4. Push to the branch (`git push origin feature/your-feature`)
-5. Create a Pull Request
