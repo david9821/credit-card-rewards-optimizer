@@ -79,50 +79,19 @@ Once the application is running, open your web browser and navigate to:
 
 The app will be accessible on port **8050** by default.
 
-## Project Structure
+## Key Files
 
-```text
-CreditCardOptimizer/
-├── app.py                    # Entry point; sets up the Dash app and server
-├── layout.py                 # Sidebar and main layout definition
-├── callbacks.py              # Page routing and callback registration
-├── utils.py                  # Helper functions (CSV parsing, data loading)
-├── optimize_usr.py           # Optimization wrapper for user-uploaded data
-├── requirements.txt          # Python dependencies (generated from pyproject.toml)
-├── pyproject.toml            # Project metadata and dependencies
-├── Dockerfile                # Multi-stage Docker build configuration
-├── README.md                 # This file
-├── pages/                    # Modular page components
-│   ├── __init__.py
-│   ├── overview.py           # Overview/home page
-│   ├── creditcards.py        # Credit card browser
-│   ├── explorer.py           # Data explorer with visualizations
-│   ├── optimizer.py          # Transaction upload and optimization
-│   └── about.py              # Team information
-├── assets/                   # Static assets
-│   ├── style.css             # Custom CSS styling
-│   └── img/                  # Images (logos, etc.)
-├── data/                     # Data files
-│   ├── CardData.csv          # Credit card info (multipliers, fees, categories)
-│   ├── cat_map.json          # Category mapping for transaction classification
-│   ├── sample_txns_1.csv     # Sample transaction files for testing
-│   ├── sample_txns_2.csv
-│   ├── sample_txns_3.csv
-│   └── sample_txns_4.csv
-└── __pycache__/              # Python cache (generated)
-```
-
-**Key Files:**
-
-- `app.py` – Main entry point; initializes the Dash app with Bootstrap theme
-- `utils.py` – Contains `load_carddata()`, `parse_contents()`, and other data utilities
-- `optimize_usr.py` – Runs PuLP optimization to select top 3 credit cards
-- `data/CardData.csv` – Canonical credit card dataset (loaded via `utils.load_carddata()`)
+- [`app.py`](./app.py) – Main entry point; initializes the Dash app with Bootstrap theme
+- [`optimize_usr.py`](./optimize_usr.py) – Runs PuLP optimization to select top 3 credit cards
+- files in [`pages`](./pages/) - pages of the web application
+- `data/CardData.csv` – Canonical credit card dataset
 - `data/cat_map.json` – Maps transaction categories to standard spending categories
 
-## How to Extend
+## Contributing
 
-- **Add a new page**: Create `pages/pageX.py` with `layout()` function and `register_callbacks(app)` function, then import and register it in `callbacks.py`.
+### Adding or changing pages
+
+- **Add a new page**: Create `pages/page_name.py` with `layout()` function and `register_callbacks(app)` function, then import and register it in `callbacks.py`.
 - **Modify sidebar**: Edit `layout.py` and update the `NAVBAR` dictionary to add/remove links.
 - **Update styles**: Customize `assets/style.css` for visual styling.
 - **Change optimization logic**: Edit `optimize_usr.py` to modify PuLP constraints or objective function.
