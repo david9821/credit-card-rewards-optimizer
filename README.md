@@ -44,7 +44,7 @@ uv run app.py
 
 ```bash
 # Create a virtual environment
-python3 -m venv .venv
+python -m venv .venv
 
 # Activate the virtual environment
 # On macOS/Linux:
@@ -59,10 +59,6 @@ pip install .
 python app.py
 ```
 
-Open your browser to **<http://127.0.0.1:8050>**
-
----
-
 #### Option E: Run with Docker
 
 The application includes a multi-stage Dockerfile for production deployment.
@@ -74,26 +70,6 @@ docker build -t creditcard-optimizer .
 # Run the container
 docker run -p 8050:8050 creditcard-optimizer
 ```
-
-Open your browser to **<http://127.0.0.1:8050>**
-
-**Optional flags:**
-
-```bash
-# Run in detached mode (background)
-docker run -d -p 8050:8050 --name creditcard-app creditcard-optimizer
-
-# View logs
-docker logs creditcard-app
-
-# Stop the container
-docker stop creditcard-app
-
-# Remove the container
-docker rm creditcard-app
-```
-
----
 
 ## Accessing the Application
 
