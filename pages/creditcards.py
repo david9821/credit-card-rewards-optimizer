@@ -126,16 +126,31 @@ def layout():
             "padding": "8px",
             "maxWidth": "220px",
             "whiteSpace": "normal",
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": "14px",  # Adjust size: 12px, 14px, 16px, etc.
+        },
+        style_data={
+            "backgroundColor": "white",
+            "color": "#262626",
+            "border": "1px solid #e5e7eb",
         },
         style_header={"fontWeight": "bold", "background": "#f3f4f6"},
         style_cell_conditional=[
             {"if": {"column_id": "issuer"}, "maxWidth": "176px"},
             {"if": {"column_id": "fee"}, "maxWidth": "132px"},
-            # {"if": {"column_id": "point_value"}, "maxWidth": "176px"},
             {
                 "if": {"column_id": "rewards"},
                 "maxWidth": "320px",
                 "whiteSpace": "normal",
+            },
+        ],
+        style_data_conditional=[
+            {"if": {"row_index": "odd"}, "backgroundColor": "#f9fafb"},
+            {"if": {"row_index": "even"}, "backgroundColor": "white"},
+            {
+                "if": {"state": "active"},
+                "backgroundColor": "rgba(179, 163, 105, 0.22)",
+                "border": "2px solid #b3a369",
             },
         ],
         sort_action="none",
