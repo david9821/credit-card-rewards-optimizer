@@ -1,7 +1,4 @@
-"""
-Utility functions for data loading, parsing, and processing.
-Centralized module for all data preparation and helper functions.
-"""
+####  Utility functions for data loading, parsing, and processing. It also prepares data for charts and displays.
 
 import base64
 import io
@@ -12,19 +9,19 @@ import pandas as pd
 import config.constants as const
 
 
+# Helper fn to get absolute file path in data/ directory.
 def get_file_path(filename):
-    """Return absolute path to a file in 'data/' directory."""
     data_dir = os.path.join(os.path.dirname(__file__), "data")
     return os.path.join(data_dir, filename)
 
 
+# Helper fn to load a CSV file and return as DataFrame.
 def load_data(name):
-    """Load data.csv into a DataFrame from the data/ directory."""
     return pd.read_csv(get_file_path(name))
 
 
+# Helper fn to parse 'contents' from dcc.Upload.
 def parse_contents(contents, filename=None):
-    """Parse the 'contents' payload from dcc.Upload when a user uploads a file."""
     if isinstance(contents, list):
         if len(contents) == 0:
             raise ValueError("No contents provided")
@@ -44,13 +41,13 @@ def parse_contents(contents, filename=None):
         raise
 
 
+# Helper fn to load a sample transactions CSV.
 def load_sample_txns(name="sample_txns_1.csv"):
-    """Load one of the sample transaction CSVs from the data folder."""
     return pd.read_csv(get_file_path(name), dtype=str)
 
 
+# Helper fn to standardize category names.
 def canonical(cat):
-    """Standardize category names to canonical form."""
     if pd.isna(cat):
         return "all_other"
 
@@ -58,8 +55,8 @@ def canonical(cat):
     return const.CATEGORY_ALIAS.get(s, s if s in const.CANONICAL_CATS else "all_other")
 
 
+# Helper fn to infer rewards program from issuer if missing.
 def infer_program(row):
-    """Infer rewards program from issuer if missing."""
     if "program" in row and pd.notnull(row["program"]) and str(row["program"]).strip():
         return str(row["program"]).strip().upper()
 
@@ -67,8 +64,8 @@ def infer_program(row):
     return const.PROGRAM_BY_ISSUER.get(issuer, "CASH")
 
 
+# Helper fn to ensure all cards have 'all_other' category.
 def inject_all_other_if_missing(df_cards):
-    """Ensure all cards have an 'all_other' category entry with 1x multiplier."""
     have = set(df_cards.loc[df_cards["category"] == "all_other", "card_name"])
     all_cards = set(df_cards["card_name"])
     missing = sorted(all_cards - have)
@@ -85,11 +82,8 @@ def inject_all_other_if_missing(df_cards):
     return pd.concat([df_cards, base], ignore_index=True)
 
 
+# Helper fn to load and process card data from CardData.csv.
 def get_cards_table():
-    """
-    Load and process card data from CardData.csv.
-    Returns dictionary: {card_name: {program, fee, point_value, rate: {category: multiplier}}}
-    """
     df = load_data(const.CARD_DATA_CSV)
     df.columns = [c.strip().lower() for c in df.columns]
 
@@ -130,8 +124,8 @@ def get_cards_table():
     return cards
 
 
+# Helper fn to create a series object for ENTITY column. Used for optimization.
 def entity_series(df, level):
-    """Create entity series based on aggregation level."""
     if isinstance(level, str) and level.strip().lower() == "all":
         return pd.Series(["ALL_USERS"] * len(df), name="ENTITY")
     if level in df.columns:
@@ -141,14 +135,8 @@ def entity_series(df, level):
     )
 
 
+# Helper fn to load and prepare transaction data for optimization.
 def load_txns(filename_or_df, entity_level="ALL"):
-    """
-    Load and prepare transaction data for optimization.
-    Args:
-        filename_or_df: Either a filename string or a DataFrame
-        entity_level: Aggregation level ('ALL', 'DEPT_NAME', etc.)
-    Returns DataFrame with columns: ENTITY, MODEL_CAT, MERCHANDISE_AMT
-    """
     if isinstance(filename_or_df, str):
         df = load_data(filename_or_df)
     else:
@@ -176,8 +164,8 @@ def load_txns(filename_or_df, entity_level="ALL"):
     return df[["ENTITY", "MODEL_CAT", "MERCHANDISE_AMT"]]
 
 
+# Helper fn to prepare data for charts on explorer page.
 def prepare_bundle(df):
-    """Prepare data for charts on explorer page."""
     df = df.copy()
 
     df["TRANS_DT"] = pd.to_datetime(df["TRANS_DT"])
@@ -222,23 +210,8 @@ def prepare_bundle(df):
     }
 
 
-def aggregate_top_n_with_other(df, label_col, value_col, n=8):
-    """Return top-n rows by value_col with the remainder aggregated as 'Other'."""
-    if df.empty:
-        return df
-    work = df[[label_col, value_col]].copy()
-    work = work.groupby(label_col, as_index=False)[value_col].sum()
-    work = work.sort_values(value_col, ascending=False)
-    if len(work) <= n:
-        return work
-    top = work.iloc[:n].copy()
-    other_val = work.iloc[n:][value_col].sum()
-    other = pd.DataFrame([{label_col: "Other", value_col: other_val}])
-    return pd.concat([top, other], ignore_index=True)
-
-
+# Helper fn to create a blank Plotly figure.
 def create_blank_figure(height=360):
-    """Create a blank Plotly figure."""
     import plotly.graph_objects as go
 
     fig = go.Figure()
@@ -256,8 +229,8 @@ def create_blank_figure(height=360):
     return fig
 
 
+# Helper fn to format card rewards summary for display on app.
 def format_card_rewards_summary(card_rows):
-    """Format card rewards summary for display."""
     agg = card_rows.groupby("category")["multiplier"].max().reset_index()
 
     def keep_row(r):

@@ -47,17 +47,20 @@ body {
 .nav-link {
   display: block;
   padding: 10px 12px;
-  color: var(--text-primary);
+  color: #262626 !important;
   margin-bottom: 6px;
   border-radius: 6px;
   text-decoration: none;
 }
+.nav-link i {
+  margin-right: 12px !important;
+}
 .nav-link:hover {
-  background: #e2e8f0;
-  color: var(--accent);
+  background: #262626;
+  color: #b3a369;
 }
 .nav-link.active {
-  background: var(--accent);
+  background: #b3a369 !important;
   color: white;
 }
 .sidebar-bottom {
@@ -140,7 +143,7 @@ body {
 }
 
 .btn-strong {
-  background: var(--accent);
+  background: #b3a369;
   color: white;
   /* vertical padding halved (20 -> 10) to reduce height by ~50%;
      horizontal padding increased by 50% (40 -> 60) to lengthen button */
@@ -208,4 +211,12 @@ body {
 .small-note {
   font-size: 13px;
   color: var(--muted);
+}
+
+a {
+  color: #b3a369 !important;
+}
+
+a:hover {
+  color: #8a7a4d !important;
 }

@@ -1,0 +1,4383 @@
+{
+  "ACADEMIA ANTONIA ALONSO": {
+    "Z": 39154.04,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 39249.04,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 39249.04,
+        "total_fees_$": 95.0,
+        "net_value_$": 39154.04,
+        "effective_cashback_pct": 3.008
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 1281271.1,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 38438.133
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 12169.7,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 486.788
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 8103.0,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 324.12
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "ACADEMY OF DOVER CHARTER SCHL": {
+    "Z": 19146.0,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 19241.0,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 19241.0,
+        "total_fees_$": 95.0,
+        "net_value_$": 19146.0,
+        "effective_cashback_pct": 3.057
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 581280.21,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 17438.4063
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 17923.32,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 716.9328
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 27141.6,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 1085.664
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "ADVISORY COUNC EXCEPTNL CITIZN": {
+    "Z": 1891.51,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Freedom Unlimited",
+      "travel": "Autograph"
+    },
+    "g": 1891.51,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph",
+          "fee": 0.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Freedom Unlimited",
+        "travel": "Autograph"
+      },
+      "summary": {
+        "gross_rewards_$": 1891.51,
+        "total_fees_$": 0.0,
+        "net_value_$": 1891.51,
+        "effective_cashback_pct": 3.0
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 56304.51,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 1689.1353
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 2134.5299999999997,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 64.0359
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph",
+          "spend": 4611.14,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 138.3342
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "APPOQUINIMINK SCHOOL DISTRICT": {
+    "Z": 479817.86,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 479912.86,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 479912.86,
+        "total_fees_$": 95.0,
+        "net_value_$": 479817.86,
+        "effective_cashback_pct": 3.143
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 13069072.25,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 392072.1675
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 345245.95,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 13809.838000000002
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 1850771.48,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 74030.8592
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "AUDITOR OF ACCOUNTS": {
+    "Z": 12726.41,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 12821.41,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 12821.41,
+        "total_fees_$": 95.0,
+        "net_value_$": 12726.41,
+        "effective_cashback_pct": 3.19
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 313519.86,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 9405.5958
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 19016.25,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 760.65
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 66379.12,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 2655.1648
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "BRANDYWINE SCHOOL DISTRICT": {
+    "Z": 80447.13,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 80542.13,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 80542.13,
+        "total_fees_$": 95.0,
+        "net_value_$": 80447.13,
+        "effective_cashback_pct": 3.272
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 1779521.02,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 53385.630600000004
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 118395.49,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 4735.819600000001
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 560517.02,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 22420.680800000002
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "BRYAN ALLEN STEVENSON SCH OF E": {
+    "Z": 199.03,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited"
+    },
+    "g": 199.03,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited"
+      },
+      "summary": {
+        "gross_rewards_$": 199.03,
+        "total_fees_$": 0.0,
+        "net_value_$": 199.03,
+        "effective_cashback_pct": 3.0
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 6634.49,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 199.03470000000002
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "CAESAR RODNEY SCHOOL DISTRICT": {
+    "Z": 127270.95,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 127365.95,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 127365.95,
+        "total_fees_$": 95.0,
+        "net_value_$": 127270.95,
+        "effective_cashback_pct": 3.176
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 3290334.4,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 98710.03199999999
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 75578.49,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 3023.1396000000004
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 640819.42,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 25632.776800000003
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "CAMPUS COMMUNITY SCHOOL": {
+    "Z": 10572.19,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 10667.19,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 10667.19,
+        "total_fees_$": 95.0,
+        "net_value_$": 10572.19,
+        "effective_cashback_pct": 3.05
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 319706.13,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 9591.1839
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 15094.28,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 603.7712
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 11805.97,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 472.23879999999997
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "CAPE HENLOPEN SCHOOL DISTRICT": {
+    "Z": 209373.32,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 209468.32,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 209468.32,
+        "total_fees_$": 95.0,
+        "net_value_$": 209373.32,
+        "effective_cashback_pct": 3.176
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 5425659.59,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 162769.7877
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 314524.2,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 12580.968
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 852939.01,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 34117.5604
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "CAPITAL SCHOOL DISTRICT": {
+    "Z": 62636.85,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 62731.85,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 62731.85,
+        "total_fees_$": 95.0,
+        "net_value_$": 62636.85,
+        "effective_cashback_pct": 3.327
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 1257289.97,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 37718.699100000005
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 100770.48,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 4030.8192
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 524558.4,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 20982.336000000003
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "CHARTER SCHOOL OF NEW CASTLE": {
+    "Z": 71430.29,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 71525.29,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 71525.29,
+        "total_fees_$": 95.0,
+        "net_value_$": 71430.29,
+        "effective_cashback_pct": 3.109
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 2038943.58,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 61168.307400000005
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 161434.32,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 6457.3728
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 97490.23,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 3899.6092
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "CHRISTINA SCHOOL DISTRICT": {
+    "Z": 83651.78,
+    "y": "Autograph Journey",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 83746.78,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 83746.78,
+        "total_fees_$": 95.0,
+        "net_value_$": 83651.78,
+        "effective_cashback_pct": 3.608
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 899668.31,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 26990.049300000002
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 54345.07,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 2173.8028
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 1364573.2,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 54582.928
+        }
+      ],
+      "primary_card": "Autograph Journey"
+    }
+  },
+  "COLONIAL SCHOOL DISTRICT": {
+    "Z": 129358.12,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 129453.12,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 129453.12,
+        "total_fees_$": 95.0,
+        "net_value_$": 129358.12,
+        "effective_cashback_pct": 3.211
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 3170226.56,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 95106.7968
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 68336.0,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 2733.44
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 790322.05,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 31612.882
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DEL TECH AND COMM COLLEGE": {
+    "Z": 1243901.93,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 1243996.93,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 1243996.93,
+        "total_fees_$": 95.0,
+        "net_value_$": 1243901.93,
+        "effective_cashback_pct": 3.102
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 35999229.38,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 1079976.8814
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 1391997.35,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 55679.89400000001
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 2708503.75,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 108340.15000000001
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DELAWARE DESIGN-LAB HS": {
+    "Z": 443.43,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Freedom Unlimited",
+      "travel": "Autograph"
+    },
+    "g": 443.43,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph",
+          "fee": 0.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Freedom Unlimited",
+        "travel": "Autograph"
+      },
+      "summary": {
+        "gross_rewards_$": 443.43,
+        "total_fees_$": 0.0,
+        "net_value_$": 443.43,
+        "effective_cashback_pct": 3.0
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 11830.94,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 354.9282
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 624.45,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 18.733500000000003
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph",
+          "spend": 2325.77,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 69.7731
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DELAWARE MILITARY ACADEMY": {
+    "Z": 34797.02,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 34892.02,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 34892.02,
+        "total_fees_$": 95.0,
+        "net_value_$": 34797.02,
+        "effective_cashback_pct": 3.101
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 998603.49,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 29958.104699999996
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 102909.21,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 4116.3684
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 20438.62,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 817.5448
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DELAWARE NATIONAL GUARD": {
+    "Z": 38411.09,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 38506.09,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 38506.09,
+        "total_fees_$": 95.0,
+        "net_value_$": 38411.09,
+        "effective_cashback_pct": 3.197
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 955707.48,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 28671.2244
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 28004.32,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 1120.1728
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 217867.37,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 8714.6948
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DELMAR SCHOOL DISTRICT": {
+    "Z": 32414.89,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 32509.89,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 32509.89,
+        "total_fees_$": 95.0,
+        "net_value_$": 32414.89,
+        "effective_cashback_pct": 3.128
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 893522.81,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 26805.6843
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 4774.21,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 190.9684
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 137831.05,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 5513.241999999999
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DEPARTMENT OF HUMAN RESOURCES": {
+    "Z": 36634.56,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 36729.56,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 36729.56,
+        "total_fees_$": 95.0,
+        "net_value_$": 36634.56,
+        "effective_cashback_pct": 3.084
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 1079237.73,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 32377.1319
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 44191.52,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 1767.6607999999999
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 64619.25,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 2584.77
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DEPT OF AGRICULTURE": {
+    "Z": 160281.12,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 160376.12,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 160376.12,
+        "total_fees_$": 95.0,
+        "net_value_$": 160281.12,
+        "effective_cashback_pct": 3.208
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 3949740.28,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 118492.2084
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 240776.41,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 9631.0564
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 806321.49,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 32252.8596
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DEPT OF CORRECTIONS": {
+    "Z": 6825968.98,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 6826063.98,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 6826063.98,
+        "total_fees_$": 95.0,
+        "net_value_$": 6825968.98,
+        "effective_cashback_pct": 3.043
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 214685996.82,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 6440579.904600001
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 7582324.84,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 303292.9936
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 2054777.1300000001,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 82191.0852
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DEPT OF EDUCATION": {
+    "Z": 208324.44,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 208419.44,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 208419.44,
+        "total_fees_$": 95.0,
+        "net_value_$": 208324.44,
+        "effective_cashback_pct": 3.205
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 5155687.23,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 154670.61690000002
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 280759.22,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 11230.368799999998
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 1062961.3,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 42518.452000000005
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DEPT OF EDUCATION CONTINUED": {
+    "Z": 27495.15,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 27590.15,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 27590.15,
+        "total_fees_$": 95.0,
+        "net_value_$": 27495.15,
+        "effective_cashback_pct": 3.034
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 866015.67,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 25980.470100000002
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 28386.8,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 1135.472
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 11855.29,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 474.21160000000003
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DEPT OF ELECTIONS": {
+    "Z": 41829.47,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 41924.47,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 41924.47,
+        "total_fees_$": 95.0,
+        "net_value_$": 41829.47,
+        "effective_cashback_pct": 3.068
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 1260951.42,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 37828.5426
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 62810.48,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 2512.4192000000003
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 39587.81,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 1583.5123999999998
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DEPT OF FINANCE": {
+    "Z": 117084.47,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 117179.47,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 117179.47,
+        "total_fees_$": 95.0,
+        "net_value_$": 117084.47,
+        "effective_cashback_pct": 3.185
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 2985411.52,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 89562.3456
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 126820.77,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 5072.830800000001
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 563607.43,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 22544.2972
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DEPT OF HEALTH AND SOCIAL SV": {
+    "Z": 764064.8,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 764159.8,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 764159.8,
+        "total_fees_$": 95.0,
+        "net_value_$": 764064.8,
+        "effective_cashback_pct": 3.263
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 17257534.12,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 517726.0236
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 1218539.16,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 48741.566399999996
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 4942305.36,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 197692.21440000003
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DEPT OF LABOR": {
+    "Z": 162659.24,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 162754.24,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 162754.24,
+        "total_fees_$": 95.0,
+        "net_value_$": 162659.24,
+        "effective_cashback_pct": 3.235
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 3839884.23,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 115196.5269
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 154829.08,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 6193.1632
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 1034113.85,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 41364.554
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DEPT OF NATRL RES AND ENV CONT": {
+    "Z": 1300987.68,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 1301082.68,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 1301082.68,
+        "total_fees_$": 95.0,
+        "net_value_$": 1300987.68,
+        "effective_cashback_pct": 3.063
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 39796466.21,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 1193893.9863
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 825289.98,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 33011.5992
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 1854427.38,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 74177.0952
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DEPT OF SAFETY AND HOMELAND": {
+    "Z": 754305.56,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 754400.56,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 754400.56,
+        "total_fees_$": 95.0,
+        "net_value_$": 754305.56,
+        "effective_cashback_pct": 3.184
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 19336814.92,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 580104.4476000001
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 686705.93,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 27468.237200000003
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 3670696.98,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 146827.8792
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DEPT OF STATE": {
+    "Z": 571981.11,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 572076.11,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 572076.11,
+        "total_fees_$": 95.0,
+        "net_value_$": 571981.11,
+        "effective_cashback_pct": 3.151
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 15402892.17,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 462086.76509999996
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 605745.47,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 24229.8188
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 2143988.05,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 85759.522
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DEPT OF TECHNOLOGY AND INFOR": {
+    "Z": 871427.14,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 871522.14,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 871522.14,
+        "total_fees_$": 95.0,
+        "net_value_$": 871427.14,
+        "effective_cashback_pct": 3.02
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 28263772.08,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 847913.1623999999
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 107974.23,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 4318.9692
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 482250.29,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 19290.011599999998
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DEPT OF TRANSPORTATION": {
+    "Z": 3328230.76,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 3328325.76,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 3328325.76,
+        "total_fees_$": 95.0,
+        "net_value_$": 3328230.76,
+        "effective_cashback_pct": 3.017
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 108404607.58,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 3252138.2274
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 428242.49,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 17129.6996
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 1476445.83,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 59057.8332
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "DESIGN THINKING ACADEMY": {
+    "Z": 814.52,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Freedom Unlimited",
+      "travel": "Autograph"
+    },
+    "g": 814.52,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph",
+          "fee": 0.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Freedom Unlimited",
+        "travel": "Autograph"
+      },
+      "summary": {
+        "gross_rewards_$": 814.52,
+        "total_fees_$": 0.0,
+        "net_value_$": 814.52,
+        "effective_cashback_pct": 3.0
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 22515.44,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 675.4631999999999
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 1124.33,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 33.7299
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph",
+          "spend": 3510.7799999999997,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 105.3234
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "EARLY COLLEGE HIGH SCHOOL": {
+    "Z": 34005.66,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 34100.66,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 34100.66,
+        "total_fees_$": 95.0,
+        "net_value_$": 34005.66,
+        "effective_cashback_pct": 3.233
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 797134.5,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 23914.035
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 61692.49,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 2467.6996
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 192973.24,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 7718.9295999999995
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "EAST SIDE CHARTER SCHOOL": {
+    "Z": 50599.93,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 50694.93,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 50694.93,
+        "total_fees_$": 95.0,
+        "net_value_$": 50599.93,
+        "effective_cashback_pct": 3.059
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 1546512.15,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 46395.364499999996
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 60752.74,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 2430.1096
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 46736.42,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 1869.4568
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "EXECUTIVE": {
+    "Z": 911525.16,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 911620.16,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 911620.16,
+        "total_fees_$": 95.0,
+        "net_value_$": 911525.16,
+        "effective_cashback_pct": 3.032
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 29082203.43,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 872466.1028999999
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 200652.72,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 8026.1088
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 778198.72,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 31127.9488
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "FAMILY FOUNDATIONS ACADEMY": {
+    "Z": 4474.24,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Freedom Unlimited",
+      "travel": "Autograph"
+    },
+    "g": 4474.24,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph",
+          "fee": 0.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Freedom Unlimited",
+        "travel": "Autograph"
+      },
+      "summary": {
+        "gross_rewards_$": 4474.24,
+        "total_fees_$": 0.0,
+        "net_value_$": 4474.24,
+        "effective_cashback_pct": 3.0
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 140120.79,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 4203.6237
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 5069.71,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 152.09130000000002
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph",
+          "spend": 3950.95,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 118.5285
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "FIRE PREVENTION COMMISSION": {
+    "Z": 79034.13,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 79129.13,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 79129.13,
+        "total_fees_$": 95.0,
+        "net_value_$": 79034.13,
+        "effective_cashback_pct": 3.129
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 2188938.01,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 65668.1403
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 100259.17,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 4010.3668000000002
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 236265.53,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 9450.6212
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "FIRST STATE MILITARY ACADEMY": {
+    "Z": 8941.6,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 9036.6,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 9036.6,
+        "total_fees_$": 95.0,
+        "net_value_$": 8941.6,
+        "effective_cashback_pct": 3.264
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 192196.58,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 5765.8974
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 15279.22,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 611.1688
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 66488.27,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 2659.5308
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "FREIRE CHARTER SCHOOL": {
+    "Z": 37717.18,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 37812.18,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 37812.18,
+        "total_fees_$": 95.0,
+        "net_value_$": 37717.18,
+        "effective_cashback_pct": 3.189
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 949880.96,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 28496.428799999998
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 54949.05,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 2197.962
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 177944.82,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 7117.7928
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "GATEWAY LAB SCHOOL": {
+    "Z": 11357.28,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 11452.28,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 11452.28,
+        "total_fees_$": 95.0,
+        "net_value_$": 11357.28,
+        "effective_cashback_pct": 3.072
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 333361.65,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 10000.8495
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 23792.29,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 951.6916000000001
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 12493.35,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 499.73400000000004
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "GREAT OAKS CHARTER SCHOOL": {
+    "Z": 3646.43,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 3741.43,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 3741.43,
+        "total_fees_$": 95.0,
+        "net_value_$": 3646.43,
+        "effective_cashback_pct": 3.173
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 85560.87,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 2566.8260999999998
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 14481.81,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 579.2724
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 14883.26,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 595.3304
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "INDIAN RIVER SCHOOL DISTRICT": {
+    "Z": 152316.32,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 152411.32,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 152411.32,
+        "total_fees_$": 95.0,
+        "net_value_$": 152316.32,
+        "effective_cashback_pct": 3.23
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 3622432.59,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 108672.9777
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 199784.57,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 7991.3828
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 893673.87,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 35746.9548
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "INSURANCE COMMISSIONER": {
+    "Z": 45729.38,
+    "y": "Autograph Journey",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 45824.38,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 45824.38,
+        "total_fees_$": 95.0,
+        "net_value_$": 45729.38,
+        "effective_cashback_pct": 3.613
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 480857.91000000003,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 14425.7373
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 59362.76,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 2374.5104
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 725603.23,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 29024.1292
+        }
+      ],
+      "primary_card": "Autograph Journey"
+    }
+  },
+  "JUDICIAL": {
+    "Z": 360781.71,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 360876.71,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 360876.71,
+        "total_fees_$": 95.0,
+        "net_value_$": 360781.71,
+        "effective_cashback_pct": 3.169
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 9451484.92,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 283544.5476
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 816936.53,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 32677.4612
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 1116367.51,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 44654.7004
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "KUUMBA ACADEMY CHARTER SCHOOL": {
+    "Z": 33616.53,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 33711.53,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 33711.53,
+        "total_fees_$": 95.0,
+        "net_value_$": 33616.53,
+        "effective_cashback_pct": 3.142
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 908347.76,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 27250.432800000002
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 82631.07,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 3305.2428000000004
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 78896.26,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 3155.8504
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "LAKE FOREST SCHOOL DISTRICT": {
+    "Z": 121705.47,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 121800.47,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 121800.47,
+        "total_fees_$": 95.0,
+        "net_value_$": 121705.47,
+        "effective_cashback_pct": 3.186
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 3100226.9,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 93006.807
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 244902.2,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 9796.088000000002
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 474939.28,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 18997.571200000002
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "LAS AMERICAS ASPIRA": {
+    "Z": 54038.13,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 54133.13,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 54133.13,
+        "total_fees_$": 95.0,
+        "net_value_$": 54038.13,
+        "effective_cashback_pct": 3.117
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 1520238.29,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 45607.148700000005
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 102517.75,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 4100.71
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 110631.7,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 4425.268
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "LAUREL SCHOOL DISTRICT": {
+    "Z": 26411.81,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 26506.81,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 26506.81,
+        "total_fees_$": 95.0,
+        "net_value_$": 26411.81,
+        "effective_cashback_pct": 3.192
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 659162.45,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 19774.873499999998
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 18452.9,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 738.1160000000001
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 149845.4,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 5993.816
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "LEGAL": {
+    "Z": 433302.5,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 433397.5,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 433397.5,
+        "total_fees_$": 95.0,
+        "net_value_$": 433302.5,
+        "effective_cashback_pct": 3.27
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 9671073.45,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 290132.2035
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 309851.21,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 12394.048400000001
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 3271781.13,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 130871.2452
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "LEGISLATIVE BRANCH": {
+    "Z": 61959.41,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 62054.41,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 62054.41,
+        "total_fees_$": 95.0,
+        "net_value_$": 61959.41,
+        "effective_cashback_pct": 3.149
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 1664419.42,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 49932.5826
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 193929.77,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 7757.190799999999
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 109115.96,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 4364.638400000001
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "LIEUTENANT GOVERNOR": {
+    "Z": 3793.11,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 3888.11,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 3888.11,
+        "total_fees_$": 95.0,
+        "net_value_$": 3793.11,
+        "effective_cashback_pct": 3.258
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 76831.62,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 2304.9485999999997
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 2822.39,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 112.8956
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 36756.76,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 1470.2704
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "MILFORD SCHOOL DISTRICT": {
+    "Z": 58146.36,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 58241.36,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 58241.36,
+        "total_fees_$": 95.0,
+        "net_value_$": 58146.36,
+        "effective_cashback_pct": 3.205
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 1432805.58,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 42984.167400000006
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 47047.58,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 1881.9032000000002
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 334382.35,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 13375.294
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "MOT CHARTER SCHOOL": {
+    "Z": 102377.47,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 102472.47,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 102472.47,
+        "total_fees_$": 95.0,
+        "net_value_$": 102377.47,
+        "effective_cashback_pct": 3.107
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 2934343.32,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 88030.2996
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 149034.07,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 5961.362800000001
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 212020.13999999998,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 8480.8056
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "NEW CASTLE COUNTY VO-TECH SCH": {
+    "Z": 59606.51,
+    "y": "Autograph Journey",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 59701.51,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 59701.51,
+        "total_fees_$": 95.0,
+        "net_value_$": 59606.51,
+        "effective_cashback_pct": 3.441
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 958948.43,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 28768.4529
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 58306.65,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 2332.266
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 715019.71,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 28600.788399999998
+        }
+      ],
+      "primary_card": "Autograph Journey"
+    }
+  },
+  "NEWARK CHARTER SCHOOL": {
+    "Z": 28428.1,
+    "y": "Autograph Journey",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 28523.1,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 28523.1,
+        "total_fees_$": 95.0,
+        "net_value_$": 28428.1,
+        "effective_cashback_pct": 3.475
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 420387.61,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 12611.6283
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 30559.67,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 1222.3868
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 367227.06,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 14689.0824
+        }
+      ],
+      "primary_card": "Autograph Journey"
+    }
+  },
+  "ODYSSEY CHARTER": {
+    "Z": 78520.37,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 78615.37,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 78615.37,
+        "total_fees_$": 95.0,
+        "net_value_$": 78520.37,
+        "effective_cashback_pct": 3.093
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 2294368.47,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 68831.05410000001
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 76263.15,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 3050.526
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 168344.71,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 6733.7883999999995
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "POLYTECH SCHOOL DISTRICT": {
+    "Z": 71584.2,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 71679.2,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 71679.2,
+        "total_fees_$": 95.0,
+        "net_value_$": 71584.2,
+        "effective_cashback_pct": 3.06
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 2188897.3,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 65666.919
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 18877.91,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 755.1164
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 131429.17,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 5257.166800000001
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "POSITIVE OUTCOMES CHARTER SCHL": {
+    "Z": 33335.61,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 33430.61,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 33430.61,
+        "total_fees_$": 95.0,
+        "net_value_$": 33335.61,
+        "effective_cashback_pct": 3.111
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 943780.05,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 28313.401500000004
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 91396.96,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 3655.8784000000005
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 36533.35,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 1461.334
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "PRESTIGE ACADEMY": {
+    "Z": 209.03,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited"
+    },
+    "g": 209.03,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited"
+      },
+      "summary": {
+        "gross_rewards_$": 209.03,
+        "total_fees_$": 0.0,
+        "net_value_$": 209.03,
+        "effective_cashback_pct": 3.0
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 6967.74,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 209.03220000000002
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "PROVIDENCE CREEK ACAD CHTR SCH": {
+    "Z": 32792.26,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 32887.26,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 32887.26,
+        "total_fees_$": 95.0,
+        "net_value_$": 32792.26,
+        "effective_cashback_pct": 3.042
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 1023782.91,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 30713.4873
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 11790.3,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 471.61199999999997
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 42553.94,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 1702.1576000000002
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "RED CLAY CONSOLIDATED SCH DIST": {
+    "Z": 279049.48,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 279144.48,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 279144.48,
+        "total_fees_$": 95.0,
+        "net_value_$": 279049.48,
+        "effective_cashback_pct": 3.268
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 6243936.37,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 187318.0911
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 34167.99,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 1366.7196
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 2261491.82,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 90459.6728
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "SEAFORD SCHOOL DISTRICT": {
+    "Z": 77344.11,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 77439.11,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 77439.11,
+        "total_fees_$": 95.0,
+        "net_value_$": 77344.11,
+        "effective_cashback_pct": 3.241
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 1802261.5,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 54067.845
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 72624.63,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 2904.9852
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 511656.89,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 20466.2756
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "SMYRNA SCHOOL DISTRICT": {
+    "Z": 44807.84,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 44902.84,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 44902.84,
+        "total_fees_$": 95.0,
+        "net_value_$": 44807.84,
+        "effective_cashback_pct": 3.346
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 866766.06,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 26002.9818
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 19559.26,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 782.3703999999999
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 452937.21,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 18117.488400000002
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "STATE TREASURER": {
+    "Z": 14668.22,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 14763.22,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 14763.22,
+        "total_fees_$": 95.0,
+        "net_value_$": 14668.22,
+        "effective_cashback_pct": 3.283
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 310832.78,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 9324.983400000001
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 8629.95,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 345.19800000000004
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 127326.01,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 5093.0404
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "SUSSEX ACADEMY OF ARTSSCIENCE": {
+    "Z": 48653.3,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 48748.3,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 48748.3,
+        "total_fees_$": 95.0,
+        "net_value_$": 48653.3,
+        "effective_cashback_pct": 3.073
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 1458782.45,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 43763.4735
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 8441.73,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 337.6692
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 116178.94,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 4647.1576000000005
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "SUSSEX TECHNICAL SCHL DISTRICT": {
+    "Z": 112526.75,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 112621.75,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 112621.75,
+        "total_fees_$": 95.0,
+        "net_value_$": 112526.75,
+        "effective_cashback_pct": 3.144
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 3054874.17,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 91646.2251
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 65170.93,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 2606.8372
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 459217.1,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 18368.684
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "SVS FR CHILDREN YOUTH FAMILIES": {
+    "Z": 442494.84,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 442589.84,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 442589.84,
+        "total_fees_$": 95.0,
+        "net_value_$": 442494.84,
+        "effective_cashback_pct": 3.136
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 12179959.11,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 365398.7733
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 510196.08,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 20407.8432
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 1419580.61,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 56783.22440000001
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "THE CHARTER SCHOOL OF WILMNGTN": {
+    "Z": 43309.07,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 43404.07,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 43404.07,
+        "total_fees_$": 95.0,
+        "net_value_$": 43309.07,
+        "effective_cashback_pct": 3.25
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 989948.58,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 29698.4574
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 79624.15,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 3184.966
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 263016.26,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 10520.6504
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "THOMAS A EDISON CHARTER SCHOOL": {
+    "Z": 64992.71,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 65087.71,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 65087.71,
+        "total_fees_$": 95.0,
+        "net_value_$": 64992.71,
+        "effective_cashback_pct": 3.237
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 1522171.04,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 45665.1312
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 191898.34,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 7675.9336
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 293666.22,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 11746.648799999999
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "UNIVERSITY OF DELAWARE": {
+    "Z": 35.34,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited"
+    },
+    "g": 35.34,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited"
+      },
+      "summary": {
+        "gross_rewards_$": 35.34,
+        "total_fees_$": 0.0,
+        "net_value_$": 35.34,
+        "effective_cashback_pct": 3.0
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 1178.16,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 35.344800000000006
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  },
+  "WOODBRIDGE SCHOOL DISTRICT": {
+    "Z": 51953.2,
+    "y": "Freedom Unlimited",
+    "x": {
+      "all_other": "Freedom Unlimited",
+      "dining": "Autograph Journey",
+      "travel": "Autograph Journey"
+    },
+    "g": 52048.2,
+    "details": {
+      "status": "Optimal",
+      "cards": [
+        {
+          "card": "Autograph Journey",
+          "fee": 95.0
+        },
+        {
+          "card": "Freedom Unlimited",
+          "fee": 0.0
+        }
+      ],
+      "assign": {
+        "all_other": "Freedom Unlimited",
+        "dining": "Autograph Journey",
+        "travel": "Autograph Journey"
+      },
+      "summary": {
+        "gross_rewards_$": 52048.2,
+        "total_fees_$": 95.0,
+        "net_value_$": 51953.2,
+        "effective_cashback_pct": 3.157
+      },
+      "by_category": [
+        {
+          "category": "all_other",
+          "assigned_card": "Freedom Unlimited",
+          "spend": 1378286.62,
+          "multiplier": 3.0,
+          "point_value": 0.01,
+          "gross_return_$": 41348.598600000005
+        },
+        {
+          "category": "dining",
+          "assigned_card": "Autograph Journey",
+          "spend": 40070.29,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 1602.8116
+        },
+        {
+          "category": "travel",
+          "assigned_card": "Autograph Journey",
+          "spend": 227419.82,
+          "multiplier": 4.0,
+          "point_value": 0.01,
+          "gross_return_$": 9096.792800000001
+        }
+      ],
+      "primary_card": "Freedom Unlimited"
+    }
+  }
+}
