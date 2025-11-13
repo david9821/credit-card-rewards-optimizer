@@ -115,9 +115,11 @@ def get_cards_table():
         cards[card] = {
             "program": sub["program"].iloc[0],
             "fee": float(sub["annual_fee"].iloc[0] or 0.0),
-            "point_value": float(sub["point_value"].iloc[0])
-            if pd.notnull(sub["point_value"].iloc[0])
-            else None,
+            "point_value": (
+                float(sub["point_value"].iloc[0])
+                if pd.notnull(sub["point_value"].iloc[0])
+                else None
+            ),
             "rate": rate,
         }
 
@@ -257,3 +259,47 @@ def format_card_rewards_summary(card_rows):
         for cat, mult in zip(agg["category"], agg["multiplier"])
     ]
     return " | ".join(parts)
+
+
+# helper fn to get the image file name for a given card name
+def get_card_image_file(card_name):
+    card_name_map = {
+        # American Express Cards
+        "Blue Cash Preferred": "amex_bluecashpreferred.png",
+        # Bank of America Cards
+        "Premium Rewards Elite Credit Card": "boa_premiumrewardselite.png",
+        "Unlimited Cash Rewards Credit Card": "boa_unlimitedcashrewards.png",
+        "Premium Rewards Credit Card": "boa_premiumrewards.png",
+        # Capital One Cards
+        "SavorOne (Fair Credit)": "co_savoronefaircredit.png",
+        "SavorOne": "co_savorone.png",
+        "Savor Student": "co_savorstudent.png",
+        "Savor": "co_savor.png",
+        "QuicksilverOne": "co_quicksilverone.png",
+        "VentureOne": "co_ventureone.png",
+        "Quicksilver Secured": "co_quicksilversecured.png",
+        "Quicksilver": "co_quicksilver.png",
+        "Quicksilver Student": "co_quicksilverstudent.png",
+        "Journey Student": "co_journey.png",
+        "Venture": "co_venture.png",
+        "Venture X": "co_venturex.png",
+        # Chase Cards
+        "Freedom Unlimited": "chase_freedomunlimited.png",
+        "Freedom Flex": "chase_freedomflex.png",
+        "Sapphire Preferred": "chase_sapphirepreferred.png",
+        "Sapphire Reserve": "chase_sapphirereserve.png",
+        # Citi Cards
+        "Double Cash": "citi_doublecash.png",
+        "Strata Premier": "citi_stratapremier.png",
+        "Strata": "citi_strata.png",
+        "Strata Elite": "citi_strataelite.png",
+        # Discover Cards
+        "it Chrome": "disc_itchrome.png",
+        # Wells Fargo Cards
+        "Active Cash": "wf_activecash.png",
+        "Attune": "wf_attune.png",
+        "Autograph": "wf_autograph.png",
+        "Autograph Journey": "wf_autograph_journey.png",
+        "Cash Wise Visa": "wf_cashwise.png",
+    }
+    return card_name_map.get(card_name, "generic_card.png")
