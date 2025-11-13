@@ -354,7 +354,20 @@ def register_callbacks(app):
             items = []
             for t in top_cards:
                 label = f"{t['card']}: ${t.get('gross_return_$', 0):,.2f}"
-                items.append(html.Div(label, className="card-placeholder"))
+                card_img = "assets/img/cards/" + get_card_image_file(t["card"])
+                items.append(
+                    html.Div(
+                        [
+                            html.Img(
+                                src=card_img,
+                                className="card-image",
+                                alt=t.get("card", "card image"),
+                            ),
+                            html.Div(label, className="card-label"),
+                        ],
+                        className="card-placeholder",
+                    )
+                )
             top_children = html.Div(items, className="top-cards")
 
         return (
