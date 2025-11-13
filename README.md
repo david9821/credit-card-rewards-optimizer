@@ -25,7 +25,19 @@ git clone https://github.gatech.edu/aasthana41/CreditCardOptimizer.git
 cd CreditCardOptimizer
 ```
 
-### 2. Install and Run the Application
+### 2. Data Retrieval
+
+After cloning the repository, in your web browser, navigate to the Delaware
+Credit Card Spend Dataset [here](https://data.delaware.gov/Government-and-Finance/Credit-Card-Spend-by-Merchant/8pzf-ge27).
+At the top right of the page, click on the `export` button. In the pop-up that
+appears, make sure `Download File` is selected, and the export format is `CSV`.
+To quickly download a subset of the data, you can select `Modified data` or if
+you want to see the application run using the full dataset, select `All data`.
+Click on the `Download` button. Once the data is downloaded, move it to the
+`data` directory inside of this repository and name the data file
+`delaware_sample.csv`.
+
+### 3. Install and Run the Application
 
 #### Option A: Run with uv (Recommended)
 
