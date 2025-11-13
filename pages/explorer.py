@@ -14,7 +14,12 @@ import plotly.express as px
 from dash import dcc, html
 
 from optimization_engine import run_optimization
-from utilities import create_blank_figure, load_data, prepare_bundle
+from utilities import (
+    create_blank_figure,
+    get_card_image_file,
+    load_data,
+    prepare_bundle,
+)
 
 TITLE = "Credit Card Points Optimizer"
 PAGE_TITLE = "Data Explorer"
