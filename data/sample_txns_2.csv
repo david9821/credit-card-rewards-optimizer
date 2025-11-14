@@ -215,3 +215,169 @@ DATE,MERCHANT,MERCHANDISE_AMT,CAT_DESCR
 2025-05-29,Whole Foods,48.20,Groceries
 2025-05-30,Shell,31.20,Gas
 2025-05-31,Starbucks,6.90,Dining
+2025-06-01,CVS Pharmacy,14.00,Groceries
+2025-06-02,Whole Foods,46.50,Groceries
+2025-06-03,Shell,30.00,Gas
+2025-06-04,Starbucks,7.50,Dining
+2025-06-05,CVS Pharmacy,16.00,Groceries
+2025-06-06,Whole Foods,48.50,Groceries
+2025-06-07,Shell,32.00,Gas
+2025-06-08,Starbucks,9.50,Dining
+2025-06-09,CVS Pharmacy,18.00,Groceries
+2025-06-10,Whole Foods,50.50,Groceries
+2025-06-11,Shell,29.00,Gas
+2025-06-12,Starbucks,6.50,Dining
+2025-06-13,CVS Pharmacy,15.00,Groceries
+2025-06-14,Whole Foods,47.50,Groceries
+2025-06-15,Shell,31.00,Gas
+2025-06-16,Starbucks,8.50,Dining
+2025-06-17,CVS Pharmacy,17.00,Groceries
+2025-06-18,Whole Foods,49.50,Groceries
+2025-06-19,Shell,33.00,Gas
+2025-06-20,Starbucks,10.50,Dining
+2025-06-21,CVS Pharmacy,14.00,Groceries
+2025-06-22,Whole Foods,46.50,Groceries
+2025-06-23,Shell,30.00,Gas
+2025-06-24,Starbucks,7.50,Dining
+2025-06-25,CVS Pharmacy,16.00,Groceries
+2025-06-26,Whole Foods,48.50,Groceries
+2025-06-27,Shell,32.00,Gas
+2025-06-28,Starbucks,9.50,Dining
+2025-06-29,CVS Pharmacy,18.00,Groceries
+2025-06-30,Whole Foods,50.50,Groceries
+2025-07-01,Shell,29.00,Gas
+2025-07-02,Starbucks,6.50,Dining
+2025-07-03,CVS Pharmacy,15.00,Groceries
+2025-07-04,Whole Foods,47.50,Groceries
+2025-07-05,Shell,31.00,Gas
+2025-07-06,Starbucks,8.50,Dining
+2025-07-07,CVS Pharmacy,17.00,Groceries
+2025-07-08,Whole Foods,49.50,Groceries
+2025-07-09,Shell,33.00,Gas
+2025-07-10,Starbucks,10.50,Dining
+2025-07-11,CVS Pharmacy,14.00,Groceries
+2025-07-12,Whole Foods,46.50,Groceries
+2025-07-13,Shell,30.00,Gas
+2025-07-14,Starbucks,7.50,Dining
+2025-07-15,CVS Pharmacy,16.00,Groceries
+2025-07-16,Whole Foods,48.50,Groceries
+2025-07-17,Shell,32.00,Gas
+2025-07-18,Starbucks,9.50,Dining
+2025-07-19,CVS Pharmacy,18.00,Groceries
+2025-07-20,Whole Foods,50.50,Groceries
+2025-07-21,Shell,29.00,Gas
+2025-07-22,Starbucks,6.50,Dining
+2025-07-23,CVS Pharmacy,15.00,Groceries
+2025-07-24,Whole Foods,47.50,Groceries
+2025-07-25,Shell,31.00,Gas
+2025-07-26,Starbucks,8.50,Dining
+2025-07-27,CVS Pharmacy,17.00,Groceries
+2025-07-28,Whole Foods,49.50,Groceries
+2025-07-29,Shell,33.00,Gas
+2025-07-30,Starbucks,10.50,Dining
+2025-07-31,CVS Pharmacy,14.00,Groceries
+2025-08-01,Whole Foods,46.50,Groceries
+2025-08-02,Shell,30.00,Gas
+2025-08-03,Starbucks,7.50,Dining
+2025-08-04,CVS Pharmacy,16.00,Groceries
+2025-08-05,Whole Foods,48.50,Groceries
+2025-08-06,Shell,32.00,Gas
+2025-08-07,Starbucks,9.50,Dining
+2025-08-08,CVS Pharmacy,18.00,Groceries
+2025-08-09,Whole Foods,50.50,Groceries
+2025-08-10,Shell,29.00,Gas
+2025-08-11,Starbucks,6.50,Dining
+2025-08-12,CVS Pharmacy,15.00,Groceries
+2025-08-13,Whole Foods,47.50,Groceries
+2025-08-14,Shell,31.00,Gas
+2025-08-15,Starbucks,8.50,Dining
+2025-08-16,CVS Pharmacy,17.00,Groceries
+2025-08-17,Whole Foods,49.50,Groceries
+2025-08-18,Shell,33.00,Gas
+2025-08-19,Starbucks,10.50,Dining
+2025-08-20,CVS Pharmacy,14.00,Groceries
+2025-08-21,Whole Foods,46.50,Groceries
+2025-08-22,Shell,30.00,Gas
+2025-08-23,Starbucks,7.50,Dining
+2025-08-24,CVS Pharmacy,16.00,Groceries
+2025-08-25,Whole Foods,48.50,Groceries
+2025-08-26,Shell,32.00,Gas
+2025-08-27,Starbucks,9.50,Dining
+2025-08-28,CVS Pharmacy,18.00,Groceries
+2025-08-29,Whole Foods,50.50,Groceries
+2025-08-30,Shell,29.00,Gas
+2025-08-31,Starbucks,6.50,Dining
+2025-09-01,CVS Pharmacy,15.00,Groceries
+2025-09-02,Whole Foods,47.50,Groceries
+2025-09-03,Shell,31.00,Gas
+2025-09-04,Starbucks,8.50,Dining
+2025-09-05,CVS Pharmacy,17.00,Groceries
+2025-09-06,Whole Foods,49.50,Groceries
+2025-09-07,Shell,33.00,Gas
+2025-09-08,Starbucks,10.50,Dining
+2025-09-09,CVS Pharmacy,14.00,Groceries
+2025-09-10,Whole Foods,46.50,Groceries
+2025-09-11,Shell,30.00,Gas
+2025-09-12,Starbucks,7.50,Dining
+2025-09-13,CVS Pharmacy,16.00,Groceries
+2025-09-14,Whole Foods,48.50,Groceries
+2025-09-15,Shell,32.00,Gas
+2025-09-16,Starbucks,9.50,Dining
+2025-09-17,CVS Pharmacy,18.00,Groceries
+2025-09-18,Whole Foods,50.50,Groceries
+2025-09-19,Shell,29.00,Gas
+2025-09-20,Starbucks,6.50,Dining
+2025-09-21,CVS Pharmacy,15.00,Groceries
+2025-09-22,Whole Foods,47.50,Groceries
+2025-09-23,Shell,31.00,Gas
+2025-09-24,Starbucks,8.50,Dining
+2025-09-25,CVS Pharmacy,17.00,Groceries
+2025-09-26,Whole Foods,49.50,Groceries
+2025-09-27,Shell,33.00,Gas
+2025-09-28,Starbucks,10.50,Dining
+2025-09-29,CVS Pharmacy,14.00,Groceries
+2025-09-30,Whole Foods,46.50,Groceries
+2025-10-01,Shell,30.00,Gas
+2025-10-02,Starbucks,7.50,Dining
+2025-10-03,CVS Pharmacy,16.00,Groceries
+2025-10-04,Whole Foods,48.50,Groceries
+2025-10-05,Shell,32.00,Gas
+2025-10-06,Starbucks,9.50,Dining
+2025-10-07,CVS Pharmacy,18.00,Groceries
+2025-10-08,Whole Foods,50.50,Groceries
+2025-10-09,Shell,29.00,Gas
+2025-10-10,Starbucks,6.50,Dining
+2025-10-11,CVS Pharmacy,15.00,Groceries
+2025-10-12,Whole Foods,47.50,Groceries
+2025-10-13,Shell,31.00,Gas
+2025-10-14,Starbucks,8.50,Dining
+2025-10-15,CVS Pharmacy,17.00,Groceries
+2025-10-16,Whole Foods,49.50,Groceries
+2025-10-17,Shell,33.00,Gas
+2025-10-18,Starbucks,10.50,Dining
+2025-10-19,CVS Pharmacy,14.00,Groceries
+2025-10-20,Whole Foods,46.50,Groceries
+2025-10-21,Shell,30.00,Gas
+2025-10-22,Starbucks,7.50,Dining
+2025-10-23,CVS Pharmacy,16.00,Groceries
+2025-10-24,Whole Foods,48.50,Groceries
+2025-10-25,Shell,32.00,Gas
+2025-10-26,Starbucks,9.50,Dining
+2025-10-27,CVS Pharmacy,18.00,Groceries
+2025-10-28,Whole Foods,50.50,Groceries
+2025-10-29,Shell,29.00,Gas
+2025-10-30,Starbucks,6.50,Dining
+2025-10-31,CVS Pharmacy,15.00,Groceries
+2025-11-01,Whole Foods,47.50,Groceries
+2025-11-02,Shell,31.00,Gas
+2025-11-03,Starbucks,8.50,Dining
+2025-11-04,CVS Pharmacy,17.00,Groceries
+2025-11-05,Whole Foods,49.50,Groceries
+2025-11-06,Shell,33.00,Gas
+2025-11-07,Starbucks,10.50,Dining
+2025-11-08,CVS Pharmacy,14.00,Groceries
+2025-11-09,Whole Foods,46.50,Groceries
+2025-11-10,Shell,30.00,Gas
+2025-11-11,Starbucks,7.50,Dining
+2025-11-12,CVS Pharmacy,16.00,Groceries
+2025-11-13,Whole Foods,48.50,Groceries

@@ -238,3 +238,9 @@ a:hover {
   color: var(--text-primary);
   margin-top: 6px;
 }
+
+#load-sample-btn.btn {
+  background-color: #b3a369;
+  border-color: #b3a369;
+  color: #ffffff;
+}

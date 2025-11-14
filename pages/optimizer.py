@@ -42,7 +42,8 @@ def layout():
 
     # Sample data selector
     sample_selector = html.Div(
-        [
+        id="sample-selector-container",
+        children=[
             html.Label(
                 "Or try a sample dataset:",
                 style={"fontWeight": "500", "marginBottom": "8px"},
@@ -86,6 +87,7 @@ def layout():
                                 color="secondary",
                                 outline=True,
                                 className="w-100",
+                                disabled=True,
                             )
                         ],
                         width=4,
@@ -104,11 +106,9 @@ def layout():
                     dcc.Dropdown(
                         id="line-mode",
                         options=[
-                            {"label": "Spending by year", "value": "year"},
-                            {"label": "Spending by month", "value": "month"},
-                            {"label": "Spending by quarter", "value": "quarter"},
+                            {"label": "Spending over time", "value": "month"},
                         ],
-                        value="year",
+                        value="month",
                         clearable=False,
                         style={"width": "70%"},
                     )
@@ -129,7 +129,6 @@ def layout():
                         options=[
                             {"label": "Spending by category", "value": "category"},
                             {"label": "Spending by weekday", "value": "weekday"},
-                            {"label": "Spending by quarter", "value": "quarter"},
                         ],
                         value="category",
                         clearable=False,
@@ -219,6 +218,7 @@ def layout():
         ),
         html.Hr(),
         uploader,
+        html.Div(id="upload-msg", style={"display": "none"}),
         sample_selector,
         html.Div([optimize_btn], className="optimize-container"),
         html.Hr(),
@@ -228,9 +228,9 @@ def layout():
     return page_layout
 
 
-def _prepare_agg(df, mode):
-    """Aggregate df into timeseries for line chart based on mode.
-    Robust to column naming and ensures 'period' and 'amount' columns exist.
+def _prepare_agg(df):
+    """Aggregate df into monthly timeseries for line chart.
+    Returns data grouped by month with month numbers only, and date range for title.
     """
     df = df.copy()
     # Ensure correct dtypes
@@ -240,26 +240,26 @@ def _prepare_agg(df, mode):
         df["MERCHANDISE_AMT"], errors="coerce"
     ).fillna(0.0)
 
-    if mode == "year":
-        s = (
-            df.assign(period=df["DATE"].dt.year)
-            .groupby("period", as_index=False)["MERCHANDISE_AMT"]
-            .sum()
-        )
-    elif mode == "month":
-        s = (
-            df.assign(period=df["DATE"].dt.to_period("M").astype(str))
-            .groupby("period", as_index=False)["MERCHANDISE_AMT"]
-            .sum()
-        )
-    else:
-        s = (
-            df.assign(period=df["DATE"].dt.to_period("Q").astype(str))
-            .groupby("period", as_index=False)["MERCHANDISE_AMT"]
-            .sum()
-        )
-    s = s.rename(columns={"MERCHANDISE_AMT": "amount"})
-    return s
+    # Group by year-month and create month number labels
+    df["year_month"] = df["DATE"].dt.to_period("M")
+    df["month_num"] = df["DATE"].dt.strftime("%m")  # e.g., "01", "02"
+
+    s = (
+        df.groupby(["year_month", "month_num"], as_index=False)["MERCHANDISE_AMT"]
+        .sum()
+        .sort_values("year_month")
+    )
+
+    s = s.rename(columns={"MERCHANDISE_AMT": "amount", "month_num": "period"})
+
+    # Get date range for title
+    min_date = df["DATE"].min()
+    max_date = df["DATE"].max()
+    date_range = f"{min_date.strftime('%m/%Y')} - {max_date.strftime('%m/%Y')}"
+
+    result = s[["period", "amount"]]  # Keep only the columns we need
+
+    return result, date_range
 
 
 ##### CALLBACKS #####
@@ -389,26 +389,25 @@ def register_callbacks(app):
             )
             return error_div, error_div
 
-        # Prepare line chart with fallback: if only one year present, show monthly instead
-        line_agg = _prepare_agg(df, line_mode)
-        used_mode = line_mode
-        title_note = ""
-        if line_mode == "year" and len(line_agg.index) <= 1:
-            used_mode = "month"
-            line_agg = _prepare_agg(df, used_mode)
-            title_note = " "
-
-        line_agg = line_agg.sort_values("period")
+        # Prepare line chart - monthly spending over time
+        line_agg, date_range = _prepare_agg(df)
 
         fig_line = px.line(
             line_agg,
             x="period",
             y="amount",
-            title=f"Spending over time{title_note}",
+            title=f"Spending over time ({date_range})",
             markers=True,
             color_discrete_sequence=px.colors.qualitative.Set2,
         )
-        fig_line.update_layout(height=400, template="plotly_white")
+        fig_line.update_layout(
+            height=400,
+            template="plotly_white",
+            xaxis=dict(
+                tickangle=0,  # Keep labels horizontal, not slanted
+                tickmode="linear",  # Show all ticks
+            ),
+        )
 
         # Prepare pie chart
         try:
@@ -441,16 +440,6 @@ def register_callbacks(app):
                     title="Spending by weekday",
                     color_discrete_sequence=px.colors.qualitative.Set2,
                 )
-            else:
-                df["quarter"] = pd.to_datetime(df["DATE"]).dt.to_period("Q").astype(str)
-                pie_agg = df.groupby("quarter", as_index=False)["MERCHANDISE_AMT"].sum()
-                fig_pie = px.pie(
-                    pie_agg,
-                    names="quarter",
-                    values="MERCHANDISE_AMT",
-                    title="Spending by quarter",
-                    color_discrete_sequence=px.colors.qualitative.Set2,
-                )
             fig_pie.update_layout(height=400, template="plotly_white")
         except Exception as e:
             # If pie chart fails, show error message
@@ -462,6 +451,73 @@ def register_callbacks(app):
             fig_pie.update_layout(height=400, template="plotly_white")
 
         return dcc.Graph(figure=fig_line), dcc.Graph(figure=fig_pie)
+
+    # Callback to hide uploader when data is uploaded
+    @app.callback(
+        Output("upload-data", "style"),
+        Output("upload-msg", "children"),
+        Output("upload-msg", "style"),
+        Output("sample-selector-container", "style"),
+        Input("upload-data", "contents"),
+        State("upload-data", "filename"),
+        State("upload-data", "style"),
+        prevent_initial_call=False,
+    )
+    def hide_uploader_on_upload(contents, filename, current_style):
+        style = dict(current_style) if current_style else {}
+
+        if not contents:
+            style.pop("display", None)
+            return style, "", {"display": "none"}, {"margin": "20px 10px"}
+
+        style["display"] = "none"
+
+        filename_text = filename or "your file"
+        msg = html.Div(
+            [
+                html.H5("Data Received..."),
+                html.P(f"You uploaded {filename_text}."),
+                html.P(
+                    [
+                        "and now you can click ",
+                        html.Span(
+                            "Optimize",
+                            style={"fontWeight": "bold", "fontSize": "1.2em"},
+                        ),
+                        " button to see the result",
+                    ]
+                ),
+            ],
+            style={"textAlign": "center", "padding": "12px"},
+        )
+
+        return (
+            style,
+            msg,
+            {"display": "block", "textAlign": "center", "padding": "12px"},
+            {"display": "none"},  # Hide sample selector when file is uploaded
+        )
+
+    @app.callback(
+        Output("load-sample-btn", "disabled"),
+        Output("load-sample-btn", "style"),
+        Input("sample-selector", "value"),
+        State("load-sample-btn", "style"),
+    )
+    def toggle_load_button(sample_value, current_style):
+        enabled = sample_value is not None
+        style = dict(current_style) if current_style else {}
+
+        if enabled:
+            style["backgroundColor"] = "#b3a369"
+            style["color"] = "white"
+            style["borderColor"] = "#b3a369"
+        else:
+            style["backgroundColor"] = "#d9ceb0"
+            style["color"] = "#8a7a4d"
+            style["borderColor"] = "#d9ceb0"
+
+        return (not enabled), style
 
     @app.callback(
         Output("recommendations-container", "children"),
