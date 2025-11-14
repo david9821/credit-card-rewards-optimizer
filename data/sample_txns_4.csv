@@ -1,6 +1,5 @@
 DATE,MERCHANT,MERCHANDISE_AMT,CAT_DESCR
-2025-01-01,E-ZPass,4.25,Bridge And Road Fees Tolls
-DATE,MERCHANT,MERCHANDISE_AMT,CAT_DESCR
+2025-01-01,E-ZPass,4.25,Travel
 2025-01-01,Whole Foods,120.00,Groceries
 2025-01-02,Shell,45.00,Gas
 2025-01-03,Starbucks,8.50,Dining
@@ -151,4 +150,4 @@ DATE,MERCHANT,MERCHANDISE_AMT,CAT_DESCR
 2025-05-28,Rite Aid,15.20,Pharmacy
 2025-05-29,Costco,203.50,Groceries
 2025-05-30,Chevron,59.80,Gas
-2025-05-31,Pizza Hut,20.70,Eating Places Restaurants
+2025-05-31,Pizza Hut,20.70,Dining
