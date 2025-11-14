@@ -233,9 +233,9 @@ def _prepare_agg(df):
     Returns data grouped by month with month numbers only, and date range for title.
     """
     df = df.copy()
-    # Ensure correct dtypes
+    
     df["DATE"] = pd.to_datetime(df["DATE"], errors="coerce")
-    df = df.dropna(subset=["DATE"])  # drop rows with invalid dates
+    df = df.dropna(subset=["DATE"])  
     df["MERCHANDISE_AMT"] = pd.to_numeric(
         df["MERCHANDISE_AMT"], errors="coerce"
     ).fillna(0.0)
@@ -252,12 +252,12 @@ def _prepare_agg(df):
 
     s = s.rename(columns={"MERCHANDISE_AMT": "amount", "month_num": "period"})
 
-    # Get date range for title
+    
     min_date = df["DATE"].min()
     max_date = df["DATE"].max()
     date_range = f"{min_date.strftime('%m/%Y')} - {max_date.strftime('%m/%Y')}"
 
-    result = s[["period", "amount"]]  # Keep only the columns we need
+    result = s[["period", "amount"]]  
 
     return result, date_range
 
