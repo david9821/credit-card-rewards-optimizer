@@ -224,8 +224,8 @@ a:hover {
 
 /* Card image styling for top-cards */
 .card-image {
-  max-width: 220px;
-  max-height: 90px;
+  max-width: 340px;
+  max-height: 110px;
   width: auto;
   height: auto;
   object-fit: contain;
