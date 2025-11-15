@@ -1,33 +1,34 @@
-# Credit Card Optimizer
+# Credit Card Points Optimizer
 
-This is our team project for the class CSE6242. We have built an interactive web application using dash for analyzing credit card transactions. We have created an optimizing engine using PuLP to make card selection by maximizing rewards. The app loads real transaction data made available by State of Delaware, runs our optimization engine and displays interactive charts.
+## Description
 
-## Prerequisites
+The Credit Card Points Optimizer is a web application using the dash framework,
+designed to analyze credit card transactions to find the credit card(s) that
+will best maximize the rewards able to be redeemed from those credit cards.
+
+The `Data Explorer page shows summary data from different government departments
+within the state of Delaware and the cards that could be best used to optimize
+the rewards redeemed. The`Optimizer` page allows users to upload their own
+transactions or see the transactions of some sample data and the cards that
+best maximize the rewards able to be redeemed from those transactions.
+
+## Installation
+
+### Prerequisites
 
 - **Python 3.12 or higher** (required)
-- **Git** (for cloning the repository)
 - **Docker** (optional, for containerized deployment)
 
-Check Python version:
+You can check your Python version:
 
 ```bash
 python3 --version
 ```
 
-## Installation & Setup
+### {Optional} Download Full Data
 
-### 1. Clone or Download the Repository
-
-```bash
-# Clone with Git
-git clone https://github.gatech.edu/aasthana41/CreditCardOptimizer.git
-
-cd CreditCardOptimizer
-```
-
-### 2. Data Retrieval
-
-After cloning the repository, in your web browser, navigate to the Delaware
+If you would like to download the full dataset used to train our optimization
+model, in your web browser, navigate to the Delaware
 Credit Card Spend Dataset [here](https://data.delaware.gov/Government-and-Finance/Credit-Card-Spend-by-Merchant/8pzf-ge27).
 At the top right of the page, click on the `export` button. In the pop-up that
 appears, make sure `Download File` is selected, and the export format is `CSV`.
@@ -37,9 +38,12 @@ Click on the `Download` button. Once the data is downloaded, move it to the
 `data` directory inside of this repository and name the data file
 `delaware_sample.csv`.
 
-### 3. Install and Run the Application
+### Install and Run the Application
 
-#### Option A: Run with uv (Recommended)
+We provide three options for running the application. Please use the option that
+best suits your needs.
+
+#### Using uv (Recommended)
 
 ```bash
 # Install uv if not already installed
@@ -48,11 +52,11 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 # Or with pip:
 # pip install uv
 
-# Create a virtual environment, install dependencies, and run the app
-uv run app.py
+# Create a virtual environment, and install dependencies
+uv pip install -r pyproject.toml
 ```
 
-#### Option B: Run with Python venv
+#### Using python venv
 
 ```bash
 # Create a virtual environment
@@ -66,54 +70,55 @@ source .venv/bin/activate
 
 # Install dependencies
 pip install pyproject.toml
-
-# Run the app
-python app.py
 ```
 
-#### Option E: Run with Docker
-
-The application includes a multi-stage Dockerfile for production deployment.
+#### Using Docker
 
 ```bash
 # Build the Docker image
 docker build -t creditcard-optimizer .
-
-# Run the container
-docker run -p 8050:8050 creditcard-optimizer
 ```
 
-### Accessing the Application
+## Execution
 
-Once the application is running, open your web browser and navigate to:
+Depending on what installation method you chose, use the corresponding method to
+run the application. After running one of the below commands, open your web
+browser and navigate to:
 
 **<http://localhost:8050>**
 
 The app will be accessible on port **8050** by default.
 
-## Key Files
+### Run using uv
 
-- [`app.py`](./app.py) – Main entry point; initializes the Dash app with Bootstrap theme
-- [`optimize_usr.py`](./optimize_usr.py) – Runs PuLP optimization to select top 3 credit cards
-- files in [`pages`](./pages/) - pages of the web application
-- `data/CardData.csv` – Canonical credit card dataset
-- `data/cat_map.json` – Maps transaction categories to standard spending categories
+```bash
+uv run app.py
+```
 
-## Contributing
+### Run using python venv
 
-### Adding or changing pages
+```bash
+python app.py
+```
 
-- **Add a new page**: Create `pages/page_name.py` with `layout()` function and `register_callbacks(app)` function, then import and register it in `callbacks.py`.
-- **Modify sidebar**: Edit `layout.py` and update the `NAVBAR` dictionary to add/remove links.
-- **Update styles**: Customize `assets/style.css` for visual styling.
-- **Change optimization logic**: Edit `optimize_usr.py` to modify PuLP constraints or objective function.
-- **Adjust chart limits**: Modify aggregation parameters in page modules to show more/fewer categories.
+### Run using docker
 
-## Data Requirements
+```bash
+docker run -p 8050:8050 creditcard-optimizer
+```
 
-### Transaction CSV (for Optimizer page upload)
+### Navigation
 
-Expected columns (case-insensitive, will be normalized by `utils.detect_columns()`):
+Once the app is running, you will start at the `Overview` page. You can then
+navigate to the `Credit Cards` page to view all of the credit cards that could
+be recommended. On the `Data Explorer`, click the `Explore Data` page to view
+analysis of the data used to train the optimizer. On the `Optimizer` page, you
+can select a sample dataset, then click on `Load Sample` to view summary data
+about those transactions. Then click the `Optimize` button to see the
+recommended credit cards.
+
+If you'd like to upload your own credit card transactions, you can also upload
+that file on this page. Minimally, that file needs the following columns:
 
 - `date` or `DATE` or `post_date` or `txn_date` – Transaction date
 - `merchant` or `MERCHANT` – Merchant name (optional)
@@ -123,41 +128,6 @@ Expected columns (case-insensitive, will be normalized by `utils.detect_columns(
 - `fiscal_qtr` or `quarter` – Fiscal quarter (optional)
 - `fiscal_period` or `month` – Fiscal period/month (optional)
 
-**Sample transaction CSVs** are provided in `data/sample_txns_*.csv` for testing.
+## Demo Video
 
-### Card Data CSV (CardData.csv)
-
-The canonical card dataset is provided as `data/CardData.csv` and is loaded by the application via `utils.load_carddata()`. When developing or testing you can inspect or replace this file, but avoid directly coupling pages or modules to a hard-coded file path.
-
-Expected columns:
-
-- `card_name` – Card name
-- `issuer` – Issuing bank
-- `annual_fee` – Annual fee in dollars
-- `category` – Spending category (e.g., dining, travel, groceries)
-- `multiplier` – Rewards multiplier (e.g., 3x, 5x)
-- `point_value` – Point value in dollars per point (e.g., 0.01 = 1¢ per point)
-
-### Category Mapping (cat_map.json)
-
-The `data/cat_map.json` file maps raw transaction categories to standardized spending categories used by the optimizer. Edit this file to customize category mapping for your transaction data.
-
-## Development
-
-### Running in Debug Mode
-
-The app runs in debug mode by default (see [`app.py`](./app.py)):
-
-```python
-app.run(port=8050, debug=True)
-```
-
-For production, set `debug=False`.
-
-## Production Deployment
-
-For production deployment, use docker
-
-```bash
-docker run -p 8050:8050 creditcard-optimizer
-```
+You can access our demo video here:
