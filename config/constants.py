@@ -43,6 +43,7 @@ CANONICAL_CATS = [
     "streaming",
     "transit",
     "travel",
+    "drugstores",
 ]
 
 CATEGORY_ALIAS = {
@@ -61,6 +62,10 @@ CATEGORY_ALIAS = {
     "portalhotelscars": "portal_hotels",
     "portal_hotels_cars": "portal_hotels",
     "hotelportal": "portal_hotels",
+    "drugstores": "drugstores",
+    "drugstore": "drugstores",
+    "pharmacy": "drugstores",
+    "pharmacies": "drugstores",
 }
 
 PROGRAM_BY_ISSUER = {
@@ -102,14 +107,14 @@ USER_CAT_MAP = {
     "Fast Food Restaurants": "dining",
     "Caterers": "dining",
     "Bar Lounge Disco Nightclub Tavern-Alcoholic Drinks": "dining",
-    # Groceries
+    # Groceries & drugstores
     "Grocery Stores Supermarkets": "groceries",
     "Misc Food Store-Convenience Mrkt Splty Vendng Macs": "groceries",
     "Bakeries": "groceries",
     "Candy Nut Confectionery Stores": "groceries",
     "Dairy Products Stores": "groceries",
-    "Drug Stores Pharmacies": "groceries",
-    "Drugs Drup Proprietaries And Druggists Supplies": "groceries",
+    "Drug Stores Pharmacies": "drugstores",
+    "Drugs Drup Proprietaries And Druggists Supplies": "drugstores",
     # Gas/Transit
     "Service Stations With Or Without Ancillary Service": "gas",
     "Fuel Dispenser Automated": "gas",
