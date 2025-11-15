@@ -7,17 +7,35 @@ import dash_bootstrap_components as dbc
 # logo for top of sidebar
 GATECH_LOGO = "assets/img/GeorgiaTech_RGB.png"
 
+# cards image for overview page
+cards_pic = "assets/img/cards.jpg"
+
+# colors for graphs
+gt_colors = [
+    "#003057",  # Navy
+    "#B3A369",  # Gold
+    "#EAAA00",  # Mustard
+    "#A4D233",  # Lime
+    "#3A5DAE",  # Blue
+    "#54585A",  # Grey
+    "#64CCC9",  # Light Teal
+    "#377117",  # Green
+    "#E04F39",  # Red
+    "#5F249F",  # Purple
+    "#008C96",  # Teal
+]
+
 # sidebar links / sections
 NAVBAR = {
-    "Overview": {
+    "": {
         "Overview": {"icon": "bi bi-house", "relative_path": "/"},
-        "Credit Cards": {"icon": "bi bi-credit-card-fill", "relative_path": "/creditcards"},
-    },
-    "Insights": {
-        "Data Explorer": {"icon": "bi bi-stars", "relative_path": "/explorer"},
         "Optimizer": {"icon": "bi bi-award-fill", "relative_path": "/optimizer"},
+        "Data Explorer": {"icon": "bi bi-stars", "relative_path": "/explorer"},
     },
-    "About": {
+    # "Insights": {
+    # },
+    "Info": {
+        "Credit Cards": {"icon": "bi bi-credit-card-fill", "relative_path": "/creditcards"},
         "About": {"icon": "bi bi-info-circle", "relative_path": "/about"},
     },
 }
@@ -38,11 +56,11 @@ sidebar = html.Div([
     html.Img(src=GATECH_LOGO, width=150),
     html.Hr(),
     html.P("Credit Card Points Optimizer",
-    style={'fontSize': 24, 
-        #    'font-weight': 'bold'
+    style={'fontSize': 26, 
+        #    'font-weight': 'semibold'
           }, 
            className="lead"),
-    html.P(" ", style={'fontSize': 22}),
+    # html.P(" ", style={'fontSize': 22}),
     dbc.Nav([], vertical=True, pills=True, id="sidebar-nav"),
     ],
     style=SIDEBAR_STYLE,

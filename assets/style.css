@@ -60,7 +60,7 @@ body {
   color: #b3a369;
 }
 .nav-link.active {
-  background: #b3a369 !important;
+  background: #e0d7b6 !important;
   color: white;
 }
 .sidebar-bottom {
@@ -105,7 +105,7 @@ body {
   width: 400px;
   height: 180px;
   border-radius: 12px;
-  background: linear-gradient(135deg, #e6f0ea, #f3fbf8);
+  background: linear-gradient(135deg, #dce3e8, #b2c3d1);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -118,7 +118,7 @@ body {
 
 .optimizer-result-box {
   border-radius: 12px;
-  background: linear-gradient(135deg, #e6f0ea, #f3fbf8);
+  background: linear-gradient(135deg, #dce3e8, #b2c3d1);
   display: flex;
   flex-direction: column;
   color: var(--muted);
@@ -154,7 +154,7 @@ body {
 }
 
 .btn-strong {
-  background: #b3a369;
+  background: #003057;
   color: white;
   /* vertical padding halved (20 -> 10) to reduce height by ~50%;
      horizontal padding increased by 50% (40 -> 60) to lengthen button */
@@ -250,7 +250,15 @@ a:hover {
 }
 
 #load-sample-btn.btn {
-  background-color: #b3a369;
+  background-color: #e0d7b6;
   border-color: #b3a369;
   color: #ffffff;
+}
+
+
+.center-image {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    /* width: 90%;  */
 }

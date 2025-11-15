@@ -8,6 +8,7 @@ import dash_bootstrap_components as dbc
 import pandas as pd
 import plotly.express as px
 from dash import Input, Output, State, callback_context, dcc, html
+from layout import gt_colors
 
 from optimization_engine import run_optimization
 from utilities import get_card_image_file, load_sample_txns, parse_contents
@@ -106,7 +107,7 @@ def layout():
                     dcc.Dropdown(
                         id="line-mode",
                         options=[
-                            {"label": "Spending over time", "value": "month"},
+                            {"label": "Spending Over Time", "value": "month"},
                         ],
                         value="month",
                         clearable=False,
@@ -127,8 +128,8 @@ def layout():
                     dcc.Dropdown(
                         id="pie-mode",
                         options=[
-                            {"label": "Spending by category", "value": "category"},
-                            {"label": "Spending by weekday", "value": "weekday"},
+                            {"label": "Spending by Category", "value": "category"},
+                            {"label": "Spending by Weekday", "value": "weekday"},
                         ],
                         value="category",
                         clearable=False,
@@ -167,6 +168,7 @@ def layout():
                 ]
             )
         ],
+        className="mt-4"
     )
 
     tab2 = dbc.Tab(
@@ -194,14 +196,11 @@ def layout():
             # Container where optimization results will be rendered
             html.Div(id="recommendations-container", style={"marginTop": "16px"}),
         ],
+        className="mt-4"
     )
 
     tabs = dbc.Tabs([tab1, tab2], id="main-tabs", active_tab="insights")
 
-    # tabs = dbc.Tabs(
-    #     [dbc.Tab(tab1_content, label="Insights"),
-    #     dbc.Tab(tab2_content, label="Recommendations"),
-    #     ])
 
     page_layout = [
         html.H3("Credit Card Points Optimizer"),
@@ -395,9 +394,10 @@ def register_callbacks(app):
             line_agg,
             x="period",
             y="amount",
-            title=f"Spending over time ({date_range})",
+            title=f"Spending Over Time ({date_range})",
             markers=True,
-            color_discrete_sequence=px.colors.qualitative.Set2,
+            # color_discrete_sequence=px.colors.qualitative.Set2,
+            color_discrete_sequence=gt_colors,
         )
         fig_line.update_layout(
             height=400,
@@ -426,8 +426,9 @@ def register_callbacks(app):
                         pie_agg,
                         names="CAT_DESCR",
                         values="MERCHANDISE_AMT",
-                        title="Spending by category",
-                        color_discrete_sequence=px.colors.qualitative.Set2,
+                        title="Spending by Category",
+                        # color_discrete_sequence=px.colors.qualitative.Set2,
+                        color_discrete_sequence=gt_colors,
                     )
             elif pie_mode == "weekday":
                 df["weekday"] = pd.to_datetime(df["DATE"]).dt.day_name()
@@ -436,8 +437,9 @@ def register_callbacks(app):
                     pie_agg,
                     names="weekday",
                     values="MERCHANDISE_AMT",
-                    title="Spending by weekday",
-                    color_discrete_sequence=px.colors.qualitative.Set2,
+                    title="Spending by Weekday",
+                    # color_discrete_sequence=px.colors.qualitative.Set2,
+                    color_discrete_sequence=gt_colors,
                 )
             fig_pie.update_layout(height=400, template="plotly_white")
         except Exception as e:

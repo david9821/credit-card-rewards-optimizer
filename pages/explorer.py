@@ -12,6 +12,8 @@ import dash
 import pandas as pd
 import plotly.express as px
 from dash import dcc, html
+import dash_bootstrap_components as dbc
+from layout import gt_colors
 
 from optimization_engine import run_optimization
 from utilities import (
@@ -55,7 +57,8 @@ def _figure_year_bar(rows, year="ALL"):
         x="year",
         y="amount_mil",
         color="year",
-        color_discrete_sequence=px.colors.qualitative.Set2,
+        # color_discrete_sequence=px.colors.qualitative.Set2,
+        color_discrete_sequence=gt_colors,
         title=None,
         text="amount_mil",
     )
@@ -96,7 +99,8 @@ def _figure_quarter_pie(rows, year):
         names="quarter",
         values="amount_mil",
         title=None,
-        color_discrete_sequence=px.colors.qualitative.Set2,
+        # color_discrete_sequence=px.colors.qualitative.Set2,
+        color_discrete_sequence=gt_colors,
     )
     fig.update_traces(
         textinfo="percent+value",
@@ -132,7 +136,8 @@ def _figure_div_top10(rows, year):
         x="div",
         y="amount_mil",
         color="div",
-        color_discrete_sequence=px.colors.qualitative.Set2,
+        # color_discrete_sequence=px.colors.qualitative.Set2,
+        color_discrete_sequence=gt_colors,
         title=None,
         text="amount_mil",
     )
@@ -170,7 +175,8 @@ def _figure_model_pie(rows, year):
         names="MODEL_CAT",
         values="amount_mil",
         title=None,
-        color_discrete_sequence=px.colors.qualitative.Set2,
+        # color_discrete_sequence=px.colors.qualitative.Set2,
+        color_discrete_sequence=gt_colors,
     )
     fig.update_traces(
         textinfo="percent+value",
@@ -189,17 +195,20 @@ def _figure_model_pie(rows, year):
 def layout():
     # empty initial graphs and controls; populate on Explore click
     return html.Div(
-        [
-            html.Div(
-                [
-                    html.H2("Delaware State Employee Transactions"),
-                    html.Div(
-                        "Click Explore Data to load and analyze the full dataset",
-                        className="muted",
-                    ),
-                ],
-                className="page-header",
-            ),
+            [html.H3("Credit Card Points Explorer"),
+            html.H6("Click Explore Data to load and analyze the full exploration dataset.",
+                            # className="muted"
+                            ),
+            # html.Div(
+            #     [
+            #         html.H2("Delaware State Employee Transactions"),
+            #         html.Div(
+            #             "Click Explore Data to load and analyze the full dataset",
+            #             className="muted",
+            #         ),
+            #     ],
+            #     className="page-header",
+            # ),
             html.Div(
                 [html.Button("Explore Data", id="explore-btn", className="btn-strong")],
                 style={"marginBottom": "12px"},
@@ -210,7 +219,7 @@ def layout():
                 style={"marginBottom": "18px"},
                 children=[
                     html.Div(
-                        "Top cards will appear here after running optimization",
+                        "The top credit cards for the dataset will appear here once 'Explore Data' has been clicked and the rewards optimizer runs on the dataset.",
                         className="small-note",
                     )
                 ],
