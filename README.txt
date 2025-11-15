@@ -38,6 +38,14 @@ Click on the `Download` button. Once the data is downloaded, move it to the
 `data` directory inside of this repository and name the data file
 `delaware_sample.csv`.
 
+### Sample the full data
+
+Included with this project is a script, `script/sample_csv.py`. This script
+randomly samples the full dataset and was used to generate the toy sample data
+packaged with this project. If you would like to run this sampling script,
+after downloading the full dataset, change the value of `RAW_DATA` within this
+script to point to the location of the downloaded dataset, then run the script.
+
 ### Install and Run the Application
 
 We provide three options for running the application. Please use the option that
