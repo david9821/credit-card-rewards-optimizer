@@ -10,7 +10,7 @@ import plotly.express as px
 from dash import Input, Output, State, callback_context, dcc, html
 
 from optimization_engine import run_optimization
-from utilities import load_sample_txns, parse_contents
+from utilities import get_card_image_file, load_sample_txns, parse_contents
 
 TITLE = "Credit Card Points Optimizer"
 PAGE_TITLE = "Optimizer"
@@ -233,9 +233,9 @@ def _prepare_agg(df):
     Returns data grouped by month with month numbers only, and date range for title.
     """
     df = df.copy()
-    
+
     df["DATE"] = pd.to_datetime(df["DATE"], errors="coerce")
-    df = df.dropna(subset=["DATE"])  
+    df = df.dropna(subset=["DATE"])
     df["MERCHANDISE_AMT"] = pd.to_numeric(
         df["MERCHANDISE_AMT"], errors="coerce"
     ).fillna(0.0)
@@ -252,12 +252,11 @@ def _prepare_agg(df):
 
     s = s.rename(columns={"MERCHANDISE_AMT": "amount", "month_num": "period"})
 
-    
     min_date = df["DATE"].min()
     max_date = df["DATE"].max()
     date_range = f"{min_date.strftime('%m/%Y')} - {max_date.strftime('%m/%Y')}"
 
-    result = s[["period", "amount"]]  
+    result = s[["period", "amount"]]
 
     return result, date_range
 
@@ -642,20 +641,53 @@ def register_callbacks(app):
 
             # Recommended cards section: Primary + enumerated cards
             recommended_children = []
+            primary_card_label = [
+                # html.Strong("Primary Card: "),
+                html.Span(
+                    f"{primary} (Annual Fee: ${next((c.get('fee', 0) for c in cards_list if c.get('card') == primary), 0):,.2f})"
+                ),
+            ]
+            primary_card_img = (
+                "assets/img/cards/" + get_card_image_file(primary) if primary else None
+            )
             recommended_children.append(
-                html.P([html.Strong("Primary Card:"), html.Span(f" {primary}")])
+                html.Div(
+                    [
+                        html.Img(
+                            src=primary_card_img,
+                            className="card-image",
+                            alt=primary,
+                        ),
+                        html.Div(primary_card_label, className="card-label"),
+                    ],
+                    className="card-placeholder",
+                )
             )
             # Avoid repeating the primary card in the enumerated list. Re-enumerate
             others = [c for c in cards_list if c.get("card") != primary]
             for i, card in enumerate(others):
+                card_id = html.Strong(f"Card {i + 1}: ")
+                card_label = html.Span(
+                    f"{card.get('card', 'Unknown')} (Annual Fee: ${card.get('fee', 0):,.2f})"
+                )
+                card_img = "assets/img/cards/" + get_card_image_file(card.get("card"))
                 recommended_children.append(
-                    html.P(
+                    html.Div(
                         [
-                            html.Strong(f"Card {i + 1}: "),
-                            html.Span(
-                                f"{card.get('card', 'Unknown')} (Annual Fee: ${card.get('fee', 0):,.2f})"
+                            html.Img(
+                                src=card_img,
+                                className="card-image",
+                                alt=card.get("card", "Unknown"),
                             ),
-                        ]
+                            html.Div(
+                                [
+                                    # card_id,
+                                    card_label,
+                                ],
+                                className="card-label",
+                            ),
+                        ],
+                        className="card-placeholder",
                     )
                 )
 
@@ -722,11 +754,19 @@ def register_callbacks(app):
 
             children = [
                 html.H3("Optimization Summary"),
-                # Recommended Cards heading removed per user request
-                html.Div(recommended_children, className="cards-box"),
+                html.P(
+                    "Based on your spending habits, here are the recommended credit cards and their expected rewards."
+                ),
+                html.Div(recommended_children, className="top-cards"),
                 html.H5("Rewards"),
+                html.P(
+                    "Summary of expected rewards and fees based on the recommended cards."
+                ),
                 rewards_row,
                 html.H5("Category Assignment"),
+                html.P(
+                    "How your spending categories are assigned to the recommended cards. For each category, a card is chosen to maximize rewards. The expected gross return is shown."
+                ),
                 html.Div(categories_children, className="categories-box"),
             ]
         except Exception as e:

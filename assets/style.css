@@ -102,8 +102,8 @@ body {
   align-items: center;
 }
 .card-placeholder {
-  width: 360px;
-  height: 160px;
+  width: 400px;
+  height: 180px;
   border-radius: 12px;
   background: linear-gradient(135deg, #e6f0ea, #f3fbf8);
   display: flex;
@@ -224,7 +224,7 @@ a:hover {
 
 /* Card image styling for top-cards */
 .card-image {
-  max-width: 340px;
+  max-width: 360px;
   max-height: 110px;
   width: auto;
   height: auto;
