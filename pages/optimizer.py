@@ -642,7 +642,6 @@ def register_callbacks(app):
             # Recommended cards section: Primary + enumerated cards
             recommended_children = []
             primary_card_label = [
-                # html.Strong("Primary Card: "),
                 html.Span(
                     f"{primary} (Annual Fee: ${next((c.get('fee', 0) for c in cards_list if c.get('card') == primary), 0):,.2f})"
                 ),
@@ -681,7 +680,6 @@ def register_callbacks(app):
                             ),
                             html.Div(
                                 [
-                                    # card_id,
                                     card_label,
                                 ],
                                 className="card-label",
@@ -758,16 +756,26 @@ def register_callbacks(app):
                     "Based on your spending habits, here are the recommended credit cards and their expected rewards."
                 ),
                 html.Div(recommended_children, className="top-cards"),
-                html.H5("Rewards"),
-                html.P(
-                    "Summary of expected rewards and fees based on the recommended cards."
+                html.Div(
+                    [
+                        html.H5("Rewards"),
+                        html.P(
+                            "Summary of expected rewards and fees based on the recommended cards."
+                        ),
+                        rewards_row,
+                    ],
+                    className="optimizer-result-box",
                 ),
-                rewards_row,
-                html.H5("Category Assignment"),
-                html.P(
-                    "How your spending categories are assigned to the recommended cards. For each category, a card is chosen to maximize rewards. The expected gross return is shown."
+                html.Div(
+                    [
+                        html.H5("Category Assignment"),
+                        html.P(
+                            "How your spending categories are assigned to the recommended cards. For each category, a card is chosen to maximize rewards. The expected gross return is shown."
+                        ),
+                        html.Div(categories_children),
+                    ],
+                    className="optimizer-result-box",
                 ),
-                html.Div(categories_children, className="categories-box"),
             ]
         except Exception as e:
             return (
