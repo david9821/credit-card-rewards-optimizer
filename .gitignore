@@ -10,7 +10,7 @@ wheels/
 # Virtual environments
 .venv
 #data files
-data/delaware_sample.csv
+data/State_Employee_Credit_Card_Transactions*
 CODE_REVIEW_REPORT_ORIGINAL.md
 CODE_REVIEW_REPORT.md
 analysis_insights.py
