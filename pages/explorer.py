@@ -382,7 +382,7 @@ def register_callbacks(app):
                 [
                     html.Div(items, className="top-cards"),
                     html.A(
-                        "View Full Delaware Case Study & Insights →",
+                        "View Full Delaware Dataset Insights →",
                         href="/assets/insights.html",
                         target="_blank",
                         style={
