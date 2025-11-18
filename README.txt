@@ -129,12 +129,15 @@ If you'd like to upload your own credit card transactions, you can also upload
 that file on this page. Minimally, that file needs the following columns:
 
 - `date` or `DATE` or `post_date` or `txn_date` – Transaction date
-- `merchant` or `MERCHANT` – Merchant name (optional)
+- `merchant` or `MERCHANT` – Merchant name
 - `amount` or `MERCHANDISE_AMT` or `amt` – Transaction amount
 - `category` or `CAT_DESCR` or `model_cat` – Spending category
 - `fiscal_year` or `year` – Fiscal year (optional, will be derived from date if missing)
 - `fiscal_qtr` or `quarter` – Fiscal quarter (optional)
 - `fiscal_period` or `month` – Fiscal period/month (optional)
+
+Before uploading your transactions, make sure to remove your payments on the credit
+card and to make sure that your charges are positive numbers.
 
 ## Demo Video
 
