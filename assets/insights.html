@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Insights-Delaware State Dataset</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --brand-gold: #b3a369;
+        --brand-light: #d9ceb0;
+        --brand-dark: #8b7e54;
+      }
+
+      body {
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        padding: 5px 0;
+      }
+
+      .hero-section {
+        background: linear-gradient(
+          135deg,
+          var(--brand-gold) 0%,
+          var(--brand-dark) 100%
+        );
+        color: white;
+        padding: 30px 0;
+        margin-bottom: 20px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      .hero-section h1 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+
+      .hero-section p {
+        font-size: 1.2rem;
+        opacity: 0.9;
+      }
+
+      .stat-card {
+        background: white;
+        border-radius: 20px;
+        padding: 10px;
+        margin-bottom: 10px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border-top: 4px solid var(--brand-gold);
+      }
+
+      .stat-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+      }
+
+      .stat-icon {
+        font-size: 4.5rem;
+        color: var(--brand-gold);
+        margin-bottom: 5px;
+      }
+
+      .stat-value {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: #2c3e50;
+        margin: 10px 0;
+      }
+
+      .stat-label {
+        font-size: 0.9rem;
+        color: #7f8c8d;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      .insight-box {
+        background: white;
+        border-radius: 12px;
+        padding: 25px;
+        margin-bottom: 10px;
+        border-left: 5px solid var(--brand-gold);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        height: 90%;
+      }
+
+      .insight-box h4 {
+        color: var(--brand-dark);
+        margin-bottom: 15px;
+        font-size: 1.3rem;
+      }
+
+      .insight-item {
+        padding: 12px 0;
+        border-bottom: 1px solid #ecf0f1;
+      }
+
+      .insight-item:last-child {
+        border-bottom: none;
+      }
+
+      .insight-number {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: var(--brand-gold);
+        margin-right: 10px;
+      }
+
+      .badge-custom {
+        background: var(--brand-gold);
+        color: white;
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        margin-left: 10px;
+      }
+
+      .comparison-table {
+        background: white;
+        border-radius: 12px;
+        padding: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      }
+
+      .vs-badge {
+        background: #e74c3c;
+        color: white;
+        padding: 8px 20px;
+        border-radius: 25px;
+        font-weight: 600;
+        margin: 20px 0;
+        display: inline-block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hero-section">
+      <div class="container">
+        <h1>
+          <i class="fas"></i>Case Study: Delaware State Financial Transactions
+        </h1>
+        <p>Credit card optimization analysis on 73 government departments</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- Key Metrics Grid -->
+      <div class="row">
+        <div class="col-md-3 col-sm-6">
+          <div class="stat-card text-center">
+            <div class="stat-icon"><i class="fas fa-building"></i></div>
+            <div class="stat-value">73</div>
+            <div class="stat-label">Departments</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="stat-card text-center">
+            <div class="stat-icon"><i class="fas fa-dollar-sign"></i></div>
+            <div class="stat-value">$15.5M</div>
+            <div class="stat-label">Annual Rewards</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="stat-card text-center">
+            <div class="stat-icon"><i class="fas fa-percent"></i></div>
+            <div class="stat-value">2.34%</div>
+            <div class="stat-label">Avg Cashback</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="stat-card text-center">
+            <div class="stat-icon"><i class="fas fa-chart-pie"></i></div>
+            <div class="stat-value">2,472x</div>
+            <div class="stat-label">ROI on Annual Fees</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Key Insights -->
+      <div class="row mt-2">
+        <div class="col-md-6">
+          <div class="insight-box">
+            <h4><i class="fas fa-credit-card"></i> Card Recommendations</h4>
+            <div class="insight-item">
+              <span class="insight-number">92%</span>
+              <span
+                >of departments use <strong>Double Cash</strong> as
+                primary</span
+              >
+            </div>
+            <div class="insight-item">
+              <span class="insight-number">96%</span>
+              <span>employ multi-card strategy (2+ cards)</span>
+            </div>
+            <div class="insight-item">
+              <span class="insight-number">82%</span>
+              <span>use <strong>Autograph Journey</strong> as secondary</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="insight-box">
+            <h4><i class="fas fa-trophy"></i> Top Performers</h4>
+            <div class="insight-item">
+              <strong>Highest Value:</strong> Dept of Corrections
+              <span class="badge-custom">$4.7M</span>
+            </div>
+            <div class="insight-item">
+              <strong>Best Cashback:</strong> Insurance Commissioner
+              <span class="badge-custom">3.23%</span>
+            </div>
+            <div class="insight-item">
+              <strong>Multi-Card Advantage:</strong> +0.35 percentage points
+              <span class="badge-custom">vs Single</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Comparison Section -->
+      <div class="row mt-2">
+        <div class="col-12">
+          <div class="comparison-table">
+            <h3 class="text-center mb-4">Optimization Strategy Comparison</h3>
+            <div class="text-center"></div>
+
+            <div class="row mt-2">
+              <div class="col-md-6">
+                <div
+                  style="
+                    background: #ecf0f1;
+                    border-radius: 10px;
+                    padding: 25px;
+                  "
+                >
+                  <h4 class="text-center" style="color: var(--brand-dark)">
+                    <i class="fas fa-user"></i> Overall Approach
+                  </h4>
+                  <hr />
+                  <p><strong>Net Value:</strong> $15,504,530.99</p>
+                  <p><strong>Cashback:</strong> 2.19%</p>
+                  <p><strong>Cards:</strong> 2 cards (shared pool)</p>
+                  <p><strong>Annual Fees:</strong> $95</p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div
+                  style="
+                    background: #ecf0f1;
+                    border-radius: 10px;
+                    padding: 25px;
+                  "
+                >
+                  <h4 class="text-center" style="color: var(--brand-dark)">
+                    <i class="fas fa-users"></i> Department-Level
+                  </h4>
+                  <hr />
+                  <p><strong>Net Value:</strong> $15,498,122.44</p>
+                  <p><strong>Cashback:</strong> 2.34%</p>
+                  <p><strong>Cards:</strong> 2 cards × 73 depts</p>
+                  <p><strong>Annual Fees:</strong> $6,270</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Facts -->
+      <div class="row mt-2">
+        <div class="col-12">
+          <div class="insight-box">
+            <h4><i class="fas fa-lightbulb"></i> Quick Facts</h4>
+            <div class="row">
+              <div class="col-md-6">
+                <ul style="list-style: none; padding-left: 0">
+                  <li class="insight-item">
+                    <i
+                      class="fas fa-check-circle"
+                      style="color: var(--brand-gold); margin-right: 10px"
+                    ></i>
+                    Premium travel cards pay off with $2,375+ annual category
+                    spend
+                  </li>
+                  <li class="insight-item">
+                    <i
+                      class="fas fa-check-circle"
+                      style="color: var(--brand-gold); margin-right: 10px"
+                    ></i>
+                    Top 5 departments account for 61% of total rewards
+                  </li>
+                </ul>
+              </div>
+              <div class="col-md-6">
+                <ul style="list-style: none; padding-left: 0">
+                  <li class="insight-item">
+                    <i
+                      class="fas fa-check-circle"
+                      style="color: var(--brand-gold); margin-right: 10px"
+                    ></i>
+                    Centralized management saves $6,000+ in annual fees
+                  </li>
+                  <li class="insight-item">
+                    <i
+                      class="fas fa-check-circle"
+                      style="color: var(--brand-gold); margin-right: 10px"
+                    ></i>
+                    $709M total annual spending analyzed
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

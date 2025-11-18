@@ -8,8 +8,8 @@ import dash_bootstrap_components as dbc
 import pandas as pd
 import plotly.express as px
 from dash import Input, Output, State, callback_context, dcc, html
-from layout import gt_colors
 
+from layout import gt_colors
 from optimization_engine import run_optimization
 from utilities import get_card_image_file, load_sample_txns, parse_contents
 
@@ -168,7 +168,7 @@ def layout():
                 ]
             )
         ],
-        className="mt-4"
+        className="mt-4",
     )
 
     tab2 = dbc.Tab(
@@ -196,11 +196,10 @@ def layout():
             # Container where optimization results will be rendered
             html.Div(id="recommendations-container", style={"marginTop": "16px"}),
         ],
-        className="mt-4"
+        className="mt-4",
     )
 
     tabs = dbc.Tabs([tab1, tab2], id="main-tabs", active_tab="insights")
-
 
     page_layout = [
         html.H3("Credit Card Points Optimizer"),
@@ -227,10 +226,8 @@ def layout():
     return page_layout
 
 
+# Aggreation function for line chart
 def _prepare_agg(df):
-    """Aggregate df into monthly timeseries for line chart.
-    Returns data grouped by month with month numbers only, and date range for title.
-    """
     df = df.copy()
 
     df["DATE"] = pd.to_datetime(df["DATE"], errors="coerce")
@@ -239,9 +236,8 @@ def _prepare_agg(df):
         df["MERCHANDISE_AMT"], errors="coerce"
     ).fillna(0.0)
 
-    # Group by year-month and create month number labels
     df["year_month"] = df["DATE"].dt.to_period("M")
-    df["month_num"] = df["DATE"].dt.strftime("%m")  # e.g., "01", "02"
+    df["month_num"] = df["DATE"].dt.strftime("%m")
 
     s = (
         df.groupby(["year_month", "month_num"], as_index=False)["MERCHANDISE_AMT"]
@@ -273,18 +269,14 @@ def register_callbacks(app):
         prevent_initial_call=True,
     )
     def load_sample_data(n_clicks, sample_name):
-        """Load selected sample transaction file and convert to upload format."""
         if not n_clicks or not sample_name:
             return dash.no_update, dash.no_update, dash.no_update
 
         try:
-            # Load the sample CSV
             df = load_sample_txns(sample_name)
 
-            # Clean up: remove rows that are duplicate headers
-            # (Some sample files might have header rows in the data)
             header_cols = df.columns.tolist()
-            # Filter out rows where all values match the header
+
             df = df[
                 ~df.apply(
                     lambda row: all(
@@ -300,7 +292,6 @@ def register_callbacks(app):
             # Convert DataFrame to CSV string
             csv_string = df.to_csv(index=False)
 
-            # Encode to base64 (mimicking dcc.Upload format)
             import base64
 
             encoded = base64.b64encode(csv_string.encode()).decode()
@@ -323,7 +314,7 @@ def register_callbacks(app):
         Input("pie-mode", "value"),
     )
     def update_charts(contents, filename, line_mode, pie_mode):
-        # Return placeholder if no data uploaded
+        # placeholder if no data
         if not contents:
             line_placeholder = html.Div(
                 "No data uploaded. Please upload a file to see the chart.",
@@ -336,7 +327,6 @@ def register_callbacks(app):
             return line_placeholder, pie_placeholder
 
         try:
-            # Parse uploaded file
             df = parse_contents(contents, filename)
 
             # Normalize column names: handle both lowercase and uppercase
@@ -589,7 +579,8 @@ def register_callbacks(app):
             # Run optimization with default CardData.csv
             res = run_optimization(
                 txn_df=df,
-                entity_level="ALL",  # Treat all transactions as one user
+                entity_level="ALL",
+                top_n=3,  # Treat all transactions as one user
             )
 
             # Format results nicely with the requested structure

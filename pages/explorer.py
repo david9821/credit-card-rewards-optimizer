@@ -12,9 +12,8 @@ import dash
 import pandas as pd
 import plotly.express as px
 from dash import dcc, html
-import dash_bootstrap_components as dbc
-from layout import gt_colors
 
+from layout import gt_colors
 from optimization_engine import run_optimization
 from utilities import (
     create_blank_figure,
@@ -195,10 +194,12 @@ def _figure_model_pie(rows, year):
 def layout():
     # empty initial graphs and controls; populate on Explore click
     return html.Div(
-            [html.H3("Credit Card Points Explorer"),
-            html.H6("Click Explore Data to load and analyze the full exploration dataset.",
-                            # className="muted"
-                            ),
+        [
+            html.H3("Credit Card Points Explorer"),
+            html.H6(
+                "Click Explore Data to load and analyze the full exploration dataset.",
+                # className="muted"
+            ),
             # html.Div(
             #     [
             #         html.H2("Delaware State Employee Transactions"),
@@ -377,7 +378,25 @@ def register_callbacks(app):
                         className="card-placeholder",
                     )
                 )
-            top_children = html.Div(items, className="top-cards")
+            top_children = html.Div(
+                [
+                    html.Div(items, className="top-cards"),
+                    html.A(
+                        "View Full Delaware Case Study & Insights →",
+                        href="/assets/insights.html",
+                        target="_blank",
+                        style={
+                            "display": "block",
+                            "marginTop": "15px",
+                            "color": "#b3a369",
+                            "fontWeight": "600",
+                            "textAlign": "center",
+                            "textDecoration": "none",
+                            "fontSize": "1.05rem",
+                        },
+                    ),
+                ]
+            )
 
         return (
             top_children,
