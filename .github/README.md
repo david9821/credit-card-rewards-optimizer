@@ -2,6 +2,8 @@
 
 This is our team project for the class CSE6242. We have built an interactive web application using dash for analyzing credit card transactions. We have created an optimizing engine using PuLP to make card selection by maximizing rewards. The app loads real transaction data made available by State of Delaware, runs our optimization engine and displays interactive charts.
 
+Watch the Demo video [here](https://youtu.be/t3mIhm6bn9Q).
+
 ## Prerequisites
 
 - **Python 3.12 or higher** (required)
@@ -65,7 +67,7 @@ source .venv/bin/activate
 # .venv\Scripts\activate
 
 # Install dependencies
-pip install pyproject.toml
+pip install -r requirements.txt
 
 # Run the app
 python app.py
