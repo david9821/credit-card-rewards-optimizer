@@ -1,3 +1,10 @@
+# This script to creates a random sample (10%) of the original CSV data
+# The resulting file is then in the app data folder as a smaller file so that it can be
+# uploaded to githiub and used in the app without exceeding file size limits.
+# There is no need to run this script again unless the original data file changes.
+
+# This script is not used in the main app.
+
 import csv
 import random
 

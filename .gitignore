@@ -9,3 +9,5 @@ wheels/
 .DS_Store
 # Virtual environments
 .venv
+#notebook
+.ipynb_checkpoints
