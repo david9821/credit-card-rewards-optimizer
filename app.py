@@ -1,6 +1,6 @@
 # Entry for the app
 import dash
-from dash import Dash, Input, Output, State, dcc, html
+from dash import Input, Output,  dcc, html
 import dash_bootstrap_components as dbc
 
 from callbacks import register_callbacks
@@ -23,7 +23,7 @@ app.layout = app_layout
 # # Register callbacks (this function imports page modules and registers their callbacks)
 register_callbacks(app)
 
-# links pages to sidebar
+# Create the side bar and link the pages to sidebar
 @app.callback(Output("sidebar-nav", "children"), Input("url", "pathname"))
 def update_navbar(url):
     return [

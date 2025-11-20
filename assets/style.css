@@ -1,8 +1,8 @@
-/* Local CSS for the Dash app. Light color-safe palette. */
+/* Local CSS for the app*/
 :root {
   --bg: #fafafa;
-  --sidebar-bg: #f0f4f8; /* Much lighter sidebar */
-  --accent: #3b82f6; /* blue */
+  --sidebar-bg: #f0f4f8;
+  --accent: #3b82f6;
   --muted: #64748b;
   --card-bg: #ffffff;
   --danger: #b91c1c;
@@ -17,11 +17,6 @@ body {
   color: var(--text-primary);
 }
 
-.app-container {
-  display: flex;
-  min-height: 100vh;
-}
-
 .sidebar {
   width: 250px;
   min-width: 250px;
@@ -33,17 +28,7 @@ body {
   justify-content: space-between;
   border-right: 1px solid #e2e8f0;
 }
-/* Ensure top grouping stays stacked at the top */
-.sidebar-top {
-  display: flex;
-  flex-direction: column;
-}
-.brand {
-  font-weight: 700;
-  margin-bottom: 12px;
-  font-size: 18px;
-  color: var(--accent);
-}
+
 .nav-link {
   display: block;
   padding: 10px 12px;
@@ -62,9 +47,6 @@ body {
 .nav-link.active {
   background: #e0d7b6 !important;
   color: white;
-}
-.sidebar-bottom {
-  margin-top: 12px;
 }
 
 .content {
@@ -126,38 +108,9 @@ body {
   margin: 12px 0;
 }
 
-/* Upload box */
-.upload-box {
-  border: 2px dashed #cbd5e1;
-  padding: 24px;
-  border-radius: 8px;
-  background: white;
-}
-
-/* Offcanvas right pane (pure CSS toggled by a class with Dash) */
-.offcanvas {
-  position: fixed;
-  right: 0;
-  top: 0;
-  height: 100%;
-  width: 380px;
-  background: var(--card-bg);
-  box-shadow: -8px 0 24px rgba(2, 6, 23, 0.08);
-  transform: translateX(100%);
-  transition: transform 0.28s ease;
-  z-index: 9999;
-  padding: 20px;
-  overflow: auto;
-}
-.offcanvas.open {
-  transform: translateX(0);
-}
-
 .btn-strong {
   background: #003057;
   color: white;
-  /* vertical padding halved (20 -> 10) to reduce height by ~50%;
-     horizontal padding increased by 50% (40 -> 60) to lengthen button */
   padding: 10px 60px;
   border-radius: 8px;
   border: none;
@@ -171,7 +124,6 @@ body {
   transform: scale(1.02);
 }
 
-/* Chart controls */
 .chart-controls {
   margin-bottom: 16px;
   display: flex;
@@ -179,31 +131,9 @@ body {
   gap: 8px;
 }
 .chart-controls .Select {
-  width: 100%; /* Full width dropdowns */
+  width: 100%;
 }
 
-/* Close button for offcanvas */
-.close-btn {
-  position: absolute;
-  right: 20px;
-  top: 20px;
-  background: transparent;
-  border: none;
-  cursor: pointer;
-  padding: 8px;
-  color: var(--muted);
-  font-size: 24px;
-}
-.close-btn:hover {
-  color: var(--text-primary);
-}
-
-/* Chart container */
-.charts-container {
-  display: flex;
-  gap: 24px;
-  margin-bottom: 32px;
-}
 .chart-box {
   flex: 1;
   display: flex;
@@ -211,14 +141,12 @@ body {
   gap: 12px;
 }
 
-/* Center optimize button */
 .optimize-container {
   display: flex;
   justify-content: center;
   margin-top: 32px;
 }
 
-/* small utility */
 .small-note {
   font-size: 13px;
   color: var(--muted);
@@ -255,10 +183,9 @@ a:hover {
   color: #ffffff;
 }
 
-
 .center-image {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-    /* width: 90%;  */
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  /* width: 90%;  */
 }

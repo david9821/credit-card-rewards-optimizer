@@ -45,13 +45,16 @@ Click on the `Download` button. Once the data is downloaded, move it to the
 
 ```bash
 # Install uv if not already installed
-# macOS/Linux:
 curl -LsSf https://astral.sh/uv/install.sh | sh
-# Or with pip:
-# pip install uv
 
-# Create a virtual environment, install dependencies, and run the app
-uv run app.py
+# Create virtual environment
+uv venv
+
+#Activate it
+source .venv/bin/activate
+
+#and install dependencies
+uv pip install -r requirements.txt
 ```
 
 #### Option B: Run with Python venv

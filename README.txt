@@ -56,13 +56,16 @@ best suits your needs.
 
 ```bash
 # Install uv if not already installed
-# macOS/Linux:
 curl -LsSf https://astral.sh/uv/install.sh | sh
-# Or with pip:
-# pip install uv
 
-# Create a virtual environment, and install dependencies
-uv pip install -r pyproject.toml
+# Create virtual environment
+uv venv
+
+#Activate it
+source .venv/bin/activate
+
+#and install dependencies
+uv pip install -r requirements.txt
 ```
 
 #### Using python venv
