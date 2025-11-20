@@ -11,6 +11,7 @@ within the state of Delaware and the cards that could be best used to optimize
 the rewards redeemed. The`Optimizer` page allows users to upload their own
 transactions or see the transactions of some sample data and the cards that
 best maximize the rewards able to be redeemed from those transactions.
+Watch the Demo video [here]https://youtu.be/t3mIhm6bn9Q.
 
 ## Installation
 
@@ -77,7 +78,7 @@ source .venv/bin/activate
 # .venv\Scripts\activate
 
 # Install dependencies
-pip install pyproject.toml
+pip install -r requirements.txt
 ```
 
 #### Using Docker
