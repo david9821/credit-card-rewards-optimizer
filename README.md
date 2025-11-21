@@ -76,7 +76,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-#### Option E: Run with Docker
+#### Option C: Run with Docker
 
 The application includes a multi-stage Dockerfile for production deployment.
 
@@ -98,54 +98,49 @@ The app will be accessible on port **8050** by default.
 
 ## Key Files
 
-- [`app.py`](./app.py) – Main entry point; initializes the Dash app with Bootstrap theme
-- [`optimize_usr.py`](./optimize_usr.py) – Runs PuLP optimization to select top 3 credit cards
-- files in [`pages`](./pages/) - pages of the web application
-- `data/CardData.csv` – Canonical credit card dataset
-- `data/cat_map.json` – Maps transaction categories to standard spending categories
+- `app.py` – Main entry point; initializes the Dash app
+- `layout.py` – Sidebar navigation and app layout structure
+- `callbacks.py` – Registers page callbacks
+- `utilities.py` – Data loading, parsing, and chart preparation utilities
+- `optimization_engine.py` – PuLP-based optimization to maximize credit card rewards
+- `pages/explorer.py` – Delaware dataset analysis with interactive charts
+- `pages/optimizer.py` – Upload transactions and get personalized recommendations
+- `pages/creditcards.py` – Browse credit cards catalog
+- `pages/about.py` – Project information
 
 ## Contributing
 
-### Adding or changing pages
-
-- **Add a new page**: Create `pages/page_name.py` with `layout()` function and `register_callbacks(app)` function, then import and register it in `callbacks.py`.
-- **Modify sidebar**: Edit `layout.py` and update the `NAVBAR` dictionary to add/remove links.
-- **Update styles**: Customize `assets/style.css` for visual styling.
-- **Change optimization logic**: Edit `optimize_usr.py` to modify PuLP constraints or objective function.
-- **Adjust chart limits**: Modify aggregation parameters in page modules to show more/fewer categories.
+- **New page**: Create `pages/page_name.py` with `layout()` and `register_callbacks()`, register in `callbacks.py`
+- **Navigation**: Edit `layout.py` NAVBAR
+- **Styling**: Edit `assets/style.css`
+- **Optimization**: Edit `optimization_engine.py`
+- **Data**: Update `data/CardData.csv` or add samples to `data/`
 
 ## Data Requirements
 
 ### Transaction CSV (for Optimizer page upload)
 
-Expected columns (case-insensitive, will be normalized by `utils.detect_columns()`):
+Required columns (column names are case-insensitive and will be auto-detected):
 
-- `date` or `DATE` or `post_date` or `txn_date` – Transaction date
-- `merchant` or `MERCHANT` – Merchant name (optional)
-- `amount` or `MERCHANDISE_AMT` or `amt` – Transaction amount
-- `category` or `CAT_DESCR` or `model_cat` – Spending category
-- `fiscal_year` or `year` – Fiscal year (optional, will be derived from date if missing)
-- `fiscal_qtr` or `quarter` – Fiscal quarter (optional)
-- `fiscal_period` or `month` – Fiscal period/month (optional)
+- `DATE` – Transaction date
+- `MERCHANT` – Merchant name
+- `MERCHANDISE_AMT` – Transaction amount
+- `CAT_DESCR` – Spending category (e.g., Dining, Gas, Groceries)
 
-**Sample transaction CSVs** are provided in `data/sample_txns_*.csv` for testing.
+Sample transaction files are provided in `data/sample_txns_*.csv` for testing.
 
-### Card Data CSV (CardData.csv)
+### Card Data CSV
 
-The canonical card dataset is provided as `data/CardData.csv` and is loaded by the application via `utils.load_carddata()`. When developing or testing you can inspect or replace this file, but avoid directly coupling pages or modules to a hard-coded file path.
-
-Expected columns:
+The application uses `data/CardData.csv` which contains credit card information:
 
 - `card_name` – Card name
 - `issuer` – Issuing bank
 - `annual_fee` – Annual fee in dollars
-- `category` – Spending category (e.g., dining, travel, groceries)
+- `category` – Spending category
 - `multiplier` – Rewards multiplier (e.g., 3x, 5x)
-- `point_value` – Point value in dollars per point (e.g., 0.01 = 1¢ per point)
+- `point_value` – Point value per point (e.g., 0.01 = 1¢)
 
-### Category Mapping (cat_map.json)
-
-The `data/cat_map.json` file maps raw transaction categories to standardized spending categories used by the optimizer. Edit this file to customize category mapping for your transaction data.
+You can edit this file to add new cards or update existing card data.
 
 ## Development
 

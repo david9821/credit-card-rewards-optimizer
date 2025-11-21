@@ -1,0 +1,186 @@
+
+CREDIT CARD OPTIMIZER
+
+
+This is our team project for the class CSE6242. We have built an interactive 
+web application using dash for analyzing credit card transactions. We have 
+created an optimizing engine using PuLP to make card selection by maximizing 
+rewards. The app loads real transaction data made available by State of 
+Delaware, runs our optimization engine and displays interactive charts.
+
+Watch the Demo video at: https://youtu.be/t3mIhm6bn9Q
+
+
+
+PREREQUISITES
+
+
+- Python 3.12 or higher (required)
+- Git (for cloning the repository)
+- Docker (optional, for containerized deployment)
+
+Check Python version:
+    python3 --version
+
+
+
+INSTALLATION & SETUP
+
+1. Clone or Download the Repository
+
+Clone with Git:
+    git clone https://github.gatech.edu/aasthana41/CreditCardOptimizer.git
+    cd CreditCardOptimizer
+
+
+2. Data Retrieval
+
+
+After cloning the repository, in your web browser, navigate to the Delaware
+Credit Card Spend Dataset at:
+https://data.delaware.gov/Government-and-Finance/Credit-Card-Spend-by-Merchant/8pzf-ge27
+
+At the top right of the page, click on the "export" button. In the pop-up that
+appears, make sure "Download File" is selected, and the export format is "CSV".
+To quickly download a subset of the data, you can select "Modified data" or if
+you want to see the application run using the full dataset, select "All data".
+Click on the "Download" button. Once the data is downloaded, move it to the
+"data" directory inside of this repository and name the data file
+"delaware_sample.csv".
+
+
+3. Install and Run the Application
+
+
+Option A: Run with uv (Recommended)
+
+    # Install uv if not already installed
+    curl -LsSf https://astral.sh/uv/install.sh | sh
+
+    # Create virtual environment
+    uv venv
+
+    # Activate it
+    source .venv/bin/activate
+
+    # and install dependencies
+    uv pip install -r requirements.txt
+
+
+Option B: Run with Python venv
+
+    # Create a virtual environment
+    python -m venv .venv
+
+    # Activate the virtual environment
+    # On macOS/Linux:
+    source .venv/bin/activate
+    # On Windows:
+    # .venv\Scripts\activate
+
+    # Install dependencies
+    pip install -r requirements.txt
+
+    # Run the app
+    python app.py
+
+
+Option C: Run with Docker
+
+    The application includes a multi-stage Dockerfile for production deployment.
+
+    # Build the Docker image
+    docker build -t creditcard-optimizer .
+
+    # Run the container
+    docker run -p 8050:8050 creditcard-optimizer
+
+
+Accessing the Application
+
+
+Once the application is running, open your web browser and navigate to:
+    http://localhost:8050
+
+The app will be accessible on port 8050 by default.
+
+
+KEY FILES
+
+
+- app.py – Main entry point; initializes the Dash app
+- layout.py – Sidebar navigation and app layout structure
+- callbacks.py – Registers page callbacks
+- utilities.py – Data loading, parsing, and chart preparation utilities
+- optimization_engine.py – PuLP-based optimization to maximize credit card rewards
+- pages/explorer.py – Delaware dataset analysis with interactive charts
+- pages/optimizer.py – Upload transactions and get personalized recommendations
+- pages/creditcards.py – Browse credit cards catalog
+
+
+
+
+CONTRIBUTING
+
+
+- New page: Create pages/page_name.py with layout() and register_callbacks(), 
+  register in callbacks.py
+
+- Navigation: Edit layout.py NAVBAR
+
+- Styling: Edit assets/style.css
+
+- Optimization: Edit optimization_engine.py
+
+- Data: Update data/CardData.csv or add samples to data/
+
+
+
+DATA REQUIREMENTS
+
+
+Transaction CSV (for Optimizer page upload)
+
+Required columns (column names are case-insensitive and will be auto-detected):
+
+- DATE – Transaction date
+- MERCHANT – Merchant name
+- MERCHANDISE_AMT – Transaction amount
+- CAT_DESCR – Spending category (e.g., Dining, Gas, Groceries)
+
+Sample transaction files are provided in data/sample_txns_*.csv for testing.
+
+
+Card Data CSV
+
+The application uses data/CardData.csv which contains credit card information:
+
+- card_name – Card name
+- issuer – Issuing bank
+- annual_fee – Annual fee in dollars
+- category – Spending category
+- multiplier – Rewards multiplier (e.g., 3x, 5x)
+- point_value – Point value per point (e.g., 0.01 = 1¢)
+
+You can edit this file to add new cards or update existing card data.
+
+
+
+DEVELOPMENT
+
+Running in Debug Mode
+
+The app runs in debug mode by default (see app.py):
+
+    app.run(port=8050, debug=True)
+
+For production, set debug=False.
+
+
+
+PRODUCTION DEPLOYMENT
+
+
+For production deployment, use docker:
+
+    docker run -p 8050:8050 creditcard-optimizer
