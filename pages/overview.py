@@ -1,5 +1,6 @@
 import dash
 from dash import dcc, html
+
 from layout import cards_pic
 
 TITLE = "Credit Card Points Optimizer"
@@ -41,10 +42,8 @@ layout = [
         ]
     ),
     html.Br(),
-    html.Img(src=cards_pic, width = 800, 
-            #  className='center-image'
-             className="w-100",
-             title = "source: CNN Underscored"
-             ),
-    html.P("  source: CNN Underscored", style={'fontSize': '8px'})
+    html.Img(
+        src=cards_pic, width=800, className="w-100", title="source: CNN Underscored"
+    ),
+    html.P("  source: CNN Underscored", style={"fontSize": "8px"}),
 ]

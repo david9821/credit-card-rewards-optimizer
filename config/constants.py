@@ -16,8 +16,6 @@ DEFAULT_FEE_CAP_PER_CARD = None
 DEFAULT_FEE_CAP_TOTAL = None
 DEFAULT_MIN_CASHBACK_THRESHOLD = 0.0
 
-
-# Required CSV columns
 REQUIRED_CARD_COLS = {
     "card_name",
     "issuer",
@@ -27,7 +25,7 @@ REQUIRED_CARD_COLS = {
     "point_value",
 }
 
-# Canonical categories
+
 CANONICAL_CATS = [
     "all_other",
     "dining",

@@ -1,7 +1,7 @@
 # Page 2: Credit Card Optimizer
 #
 # Upload transactions and display line + pie charts with dropdowns. An Optimize
-# button runs the dummy optimizer and shows results in an offcanvas.
+# button runs the dummy optimizer and shows results recommendations tab.
 
 import dash
 import dash_bootstrap_components as dbc
@@ -37,11 +37,11 @@ def layout():
             "textAlign": "center",
             "margin": "10px",
         },
-        # Do not allow multiple files to be uploaded
+        # not allow multiple file uploaded
         multiple=False,
     )
 
-    # Sample data selector
+    # sample txns selector
     sample_selector = html.Div(
         id="sample-selector-container",
         children=[
@@ -99,8 +99,8 @@ def layout():
         style={"margin": "20px 10px"},
     )
 
-    # Two chart sections, each with its own dropdown
-    line_section = html.Div(
+    # Section for two charts that will be displayed when user uploads or selects transactions.
+    line_chart_section = html.Div(
         [
             html.Div(
                 [
@@ -121,7 +121,7 @@ def layout():
         className="chart-box",
     )
 
-    pie_section = html.Div(
+    pie_chart_section = html.Div(
         [
             html.Div(
                 [
@@ -145,6 +145,7 @@ def layout():
 
     optimize_btn = html.Button("Optimize", id="optimize-btn", className="btn-strong")
 
+    # Layout for two tabs ie insights and recommmendations
     tab1 = dbc.Tab(
         label="Insights",
         tab_id="insights",
@@ -152,19 +153,13 @@ def layout():
             dbc.Row(
                 [
                     dbc.Col(
-                        [
-                            # Content for the first column
-                            pie_section
-                        ],
+                        [pie_chart_section],
                         width=6,
-                    ),  # This column takes up 6 out of 12 columns
+                    ),
                     dbc.Col(
-                        [
-                            # Content for the second column
-                            line_section
-                        ],
+                        [line_chart_section],
                         width=6,
-                    ),  # This column takes up 6 out of 12 columns
+                    ),
                 ]
             )
         ],
@@ -175,26 +170,7 @@ def layout():
         label="Recommendations",
         tab_id="recommendations",
         children=[
-            dbc.Row(
-                [
-                    dbc.Col(
-                        [
-                            # Content for the first column
-                            # pie_section
-                        ],
-                        width=6,
-                    ),  # This column takes up 6 out of 12 columns
-                    dbc.Col(
-                        [
-                            # Content for the second column
-                            # line_section
-                        ],
-                        width=6,
-                    ),  # This column takes up 6 out of 12 columns
-                ]
-            ),
-            # Container where optimization results will be rendered
-            html.Div(id="recommendations-container", style={"marginTop": "16px"}),
+            html.Div(id="recommendations-container", style={"marginTop": "16px"})
         ],
         className="mt-4",
     )
@@ -203,14 +179,14 @@ def layout():
 
     page_layout = [
         html.H3("Credit Card Points Optimizer"),
-        html.H4("Instructions:"),
+        html.H5("Instructions:"),
         html.Ol(
             [
                 html.Li(
                     "Upload your credit card transactions file to see a summary of your spending."
                 ),
                 html.Li(
-                    "Click the 'Optimize' buttom to view credit card recommendations tailored to your spending habits."
+                    "Click the 'Optimize' button to view credit card recommendations tailored to your spending habits."
                 ),
             ]
         ),
@@ -227,7 +203,7 @@ def layout():
 
 
 # Aggreation function for line chart
-def _prepare_agg(df):
+def aggregate_line(df):
     df = df.copy()
 
     df["DATE"] = pd.to_datetime(df["DATE"], errors="coerce")
@@ -256,8 +232,7 @@ def _prepare_agg(df):
     return result, date_range
 
 
-##### CALLBACKS #####
-
+#Callbacks
 
 def register_callbacks(app):
     @app.callback(
@@ -286,20 +261,20 @@ def register_callbacks(app):
                 )
             ]
 
-            # Reset index after filtering
+            
             df = df.reset_index(drop=True)
 
-            # Convert DataFrame to CSV string
+            
             csv_string = df.to_csv(index=False)
 
             import base64
 
             encoded = base64.b64encode(csv_string.encode()).decode()
 
-            # Create the data URL format that dcc.Upload expects
+            
             contents = f"data:text/csv;base64,{encoded}"
 
-            # Return contents, filename, and switch to insights tab
+            
             return contents, sample_name, "insights"
         except Exception as e:
             print(f"Error loading sample: {e}")
@@ -314,7 +289,7 @@ def register_callbacks(app):
         Input("pie-mode", "value"),
     )
     def update_charts(contents, filename, line_mode, pie_mode):
-        # placeholder if no data
+        
         if not contents:
             line_placeholder = html.Div(
                 "No data uploaded. Please upload a file to see the chart.",
@@ -328,9 +303,7 @@ def register_callbacks(app):
 
         try:
             df = parse_contents(contents, filename)
-
-            # Normalize column names: handle both lowercase and uppercase
-            # Create a case-insensitive mapping
+            #Normalize col names
             col_mapping = {}
             for col in df.columns:
                 lower_col = col.lower()
@@ -345,8 +318,8 @@ def register_callbacks(app):
 
             df = df.rename(columns=col_mapping)
 
-            # Validate required columns for charts
-            required_cols = ["DATE", "MERCHANDISE_AMT"]  # Only need these for charts
+            # Validate for required cols 
+            required_cols = ["DATE", "MERCHANDISE_AMT"] 
             missing = [col for col in required_cols if col not in df.columns]
             if missing:
                 error_msg = f"Missing required columns: {', '.join(missing)}"
@@ -377,8 +350,8 @@ def register_callbacks(app):
             )
             return error_div, error_div
 
-        # Prepare line chart - monthly spending over time
-        line_agg, date_range = _prepare_agg(df)
+        # Prepare line chart
+        line_agg, date_range = aggregate_line(df)
 
         fig_line = px.line(
             line_agg,
@@ -386,22 +359,22 @@ def register_callbacks(app):
             y="amount",
             title=f"Spending Over Time ({date_range})",
             markers=True,
-            # color_discrete_sequence=px.colors.qualitative.Set2,
+            
             color_discrete_sequence=gt_colors,
         )
         fig_line.update_layout(
             height=400,
             template="plotly_white",
             xaxis=dict(
-                tickangle=0,  # Keep labels horizontal, not slanted
-                tickmode="linear",  # Show all ticks
+                tickangle=0,  
+                tickmode="linear", 
             ),
         )
 
         # Prepare pie chart
         try:
             if pie_mode == "category":
-                # Check if CAT_DESCR column exists
+                
                 if "CAT_DESCR" not in df.columns:
                     fig_pie = px.pie(
                         values=[1],
@@ -417,7 +390,7 @@ def register_callbacks(app):
                         names="CAT_DESCR",
                         values="MERCHANDISE_AMT",
                         title="Spending by Category",
-                        # color_discrete_sequence=px.colors.qualitative.Set2,
+                        
                         color_discrete_sequence=gt_colors,
                     )
             elif pie_mode == "weekday":
@@ -428,12 +401,12 @@ def register_callbacks(app):
                     names="weekday",
                     values="MERCHANDISE_AMT",
                     title="Spending by Weekday",
-                    # color_discrete_sequence=px.colors.qualitative.Set2,
+                    
                     color_discrete_sequence=gt_colors,
                 )
             fig_pie.update_layout(height=400, template="plotly_white")
         except Exception as e:
-            # If pie chart fails, show error message
+            
             fig_pie = px.pie(
                 values=[1],
                 names=[f"Error: {str(e)}"],
@@ -486,7 +459,7 @@ def register_callbacks(app):
             style,
             msg,
             {"display": "block", "textAlign": "center", "padding": "12px"},
-            {"display": "none"},  # Hide sample selector when file is uploaded
+            {"display": "none"},  
         )
 
     @app.callback(
@@ -519,7 +492,7 @@ def register_callbacks(app):
     )
     def handle_optimization(n_clicks, contents, filename):
         ctx = callback_context
-        # If not triggered or no clicks yet, return placeholder and don't change tab
+        
         if not ctx.triggered or not n_clicks:
             placeholder = html.Div(
                 "Upload data and click Optimize to see recommendations.",
@@ -527,7 +500,7 @@ def register_callbacks(app):
             )
             return placeholder, dash.no_update
 
-        # If no uploaded contents, show message in recommendations tab
+        
         if not contents:
             return (
                 html.Div(html.P("Please upload data first", className="muted")),
@@ -535,11 +508,11 @@ def register_callbacks(app):
             )
 
         try:
-            # Parse uploaded file
+            
             df = parse_contents(contents, filename)
 
-            # Normalize column names: handle both lowercase and uppercase
-            # Create a case-insensitive mapping
+            # Normalize column names
+            
             col_mapping = {}
             for col in df.columns:
                 lower_col = col.lower()
@@ -554,7 +527,7 @@ def register_callbacks(app):
 
             df = df.rename(columns=col_mapping)
 
-            # Validate required columns
+            
             required_cols = ["DATE", "MERCHANT", "MERCHANDISE_AMT", "CAT_DESCR"]
             missing = [col for col in required_cols if col not in df.columns]
             if missing:
@@ -576,51 +549,17 @@ def register_callbacks(app):
             )
 
         try:
-            # Run optimization with default CardData.csv
+            #  optimization 
             res = run_optimization(
                 txn_df=df,
                 entity_level="ALL",
-                top_n=3,  # Treat all transactions as one user
+                top_n=3,  
             )
 
             # Format results nicely with the requested structure
             details = res.get("details", {})
             summary = details.get("summary", {})
 
-            # Single-line summary with spaced columns (approx. 3 tabs via margin)
-            summary_row = html.P(
-                [
-                    html.Span(
-                        [
-                            html.Strong("Net Value: "),
-                            f"${summary.get('net_value_$', 0):,.2f}",
-                        ],
-                        style={"display": "inline-block", "marginRight": "3rem"},
-                    ),
-                    html.Span(
-                        [
-                            html.Strong("Gross Rewards: "),
-                            f"${summary.get('gross_rewards_$', 0):,.2f}",
-                        ],
-                        style={"display": "inline-block", "marginRight": "3rem"},
-                    ),
-                    html.Span(
-                        [
-                            html.Strong("Annual Fees: "),
-                            f"${summary.get('total_fees_$', 0):,.2f}",
-                        ],
-                        style={"display": "inline-block", "marginRight": "3rem"},
-                    ),
-                    html.Span(
-                        [
-                            html.Strong("Effective Cashback: "),
-                            f"{summary.get('effective_cashback_pct', 0):.2f}%",
-                        ],
-                        style={"display": "inline-block"},
-                    ),
-                ],
-                className="summary-box",
-            )
 
             # Build formatted children to match requested output exactly
             # Determine primary card (fallbacks if different naming present)
@@ -658,7 +597,7 @@ def register_callbacks(app):
             # Avoid repeating the primary card in the enumerated list. Re-enumerate
             others = [c for c in cards_list if c.get("card") != primary]
             for i, card in enumerate(others):
-                card_id = html.Strong(f"Card {i + 1}: ")
+                
                 card_label = html.Span(
                     f"{card.get('card', 'Unknown')} (Annual Fee: ${card.get('fee', 0):,.2f})"
                 )

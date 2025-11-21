@@ -1,3 +1,5 @@
+# Page 4: Credit card details page to show card details and allow for comparison
+
 import dash
 import pandas as pd
 from dash import dash_table, dcc, html
@@ -21,7 +23,7 @@ dash.register_page(
 
 
 # Function to read and normalize card data from CSV
-def read_cards():
+def read_cards_for_table():
     raw = load_data(const.CARD_DATA_CSV)
     raw.columns = [c.strip() for c in raw.columns]
     rows = []
@@ -43,7 +45,7 @@ def read_cards():
 
 
 def layout():
-    df = read_cards()
+    df = read_cards_for_table()
     # Filters
     issuers = sorted(df["issuer"].dropna().unique())
     layout_filters = html.Div(
@@ -131,7 +133,7 @@ def layout():
             "maxWidth": "220px",
             "whiteSpace": "normal",
             "fontFamily": "Inter, Arial, sans-serif",
-            "fontSize": "14px",  # Adjust size: 12px, 14px, 16px, etc.
+            "fontSize": "14px",
         },
         style_data={
             "backgroundColor": "white",
@@ -181,16 +183,16 @@ def register_callbacks(app):
         Input("sort-desc", "value"),
     )
     def update_table(issuer_vals, fee_radio, sort_by, sort_desc):
-        df = read_cards()
-        # Filter by issuer
+        df = read_cards_for_table()
+
         if issuer_vals:
             df = df[df["issuer"].isin(issuer_vals)]
-        # Filter by annual fee radio
+
         if fee_radio == "zero":
             df = df[df["fee"] == 0]
         elif fee_radio == "nonzero":
             df = df[df["fee"] > 0]
-        # Sort
+
         ascending = not (sort_desc and "desc" in sort_desc)
         if sort_by:
             df = df.sort_values(by=sort_by, ascending=ascending)

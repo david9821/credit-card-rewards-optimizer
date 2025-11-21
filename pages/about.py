@@ -1,3 +1,5 @@
+# Page 5: About page detialing team members
+
 import dash
 from dash import html
 
@@ -14,7 +16,7 @@ layout = [
     html.H3("About"),
     html.P(
         [
-            "This application was created for the Data and Visual Analytics course, part of Georgia Tech's Online Master of Science in Analytics program.",
+            "This application was created for the Data and Visual Analytics course: CSE 6242, part of Georgia Tech's Online Master of Science in Analytics program.",
         ]
     ),
     html.H5("Authors"),

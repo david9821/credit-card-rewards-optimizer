@@ -1,6 +1,6 @@
-# Page 1: Delaware State Employee Transactions
+# Page 3: Delaware State Employee Transactions
 
-# This page reads the full delaware dataset on demand and shows.
+# This page reads the full delaware dataset and shows-
 
 # Top 3 cards from the optimizer.
 # Chart 1: Bar — spending by category (year dropdown)
@@ -33,7 +33,7 @@ dash.register_page(
 )
 
 
-def _figure_year_bar(rows, year="ALL"):
+def year_bar_chart(rows, year="ALL"):
     df = pd.DataFrame(rows)
     if df.empty:
         fig = px.bar(title=None)
@@ -56,7 +56,6 @@ def _figure_year_bar(rows, year="ALL"):
         x="year",
         y="amount_mil",
         color="year",
-        # color_discrete_sequence=px.colors.qualitative.Set2,
         color_discrete_sequence=gt_colors,
         title=None,
         text="amount_mil",
@@ -80,7 +79,7 @@ def _figure_year_bar(rows, year="ALL"):
     return fig
 
 
-def _figure_quarter_pie(rows, year):
+def pie_chart_by_quarter(rows, year):
     df = pd.DataFrame(rows)
     if df.empty:
         fig = px.pie(title=None)
@@ -98,7 +97,6 @@ def _figure_quarter_pie(rows, year):
         names="quarter",
         values="amount_mil",
         title=None,
-        # color_discrete_sequence=px.colors.qualitative.Set2,
         color_discrete_sequence=gt_colors,
     )
     fig.update_traces(
@@ -115,7 +113,7 @@ def _figure_quarter_pie(rows, year):
     return fig
 
 
-def _figure_div_top10(rows, year):
+def bar_chart_top10div(rows, year):
     df = pd.DataFrame(rows)
     if df.empty:
         fig = px.bar(title=None)
@@ -135,7 +133,6 @@ def _figure_div_top10(rows, year):
         x="div",
         y="amount_mil",
         color="div",
-        # color_discrete_sequence=px.colors.qualitative.Set2,
         color_discrete_sequence=gt_colors,
         title=None,
         text="amount_mil",
@@ -156,7 +153,7 @@ def _figure_div_top10(rows, year):
     return fig
 
 
-def _figure_model_pie(rows, year):
+def pie_chart_category(rows, year):
     df = pd.DataFrame(rows)
     if df.empty:
         fig = px.pie(title=None)
@@ -174,7 +171,6 @@ def _figure_model_pie(rows, year):
         names="MODEL_CAT",
         values="amount_mil",
         title=None,
-        # color_discrete_sequence=px.colors.qualitative.Set2,
         color_discrete_sequence=gt_colors,
     )
     fig.update_traces(
@@ -192,12 +188,12 @@ def _figure_model_pie(rows, year):
 
 
 def layout():
-    # empty initial graphs and controls; populate on Explore click
+    #  initial graphs and controls to be shown empty
     return html.Div(
         [
             html.H3("Credit Card Points Explorer"),
             html.H6(
-                "Click Explore Data to load and analyze the full exploration dataset.",
+                "Click Explore Data to load and analyze the full delware dataset.",
                 # className="muted"
             ),
             # html.Div(
@@ -220,7 +216,7 @@ def layout():
                 style={"marginBottom": "18px"},
                 children=[
                     html.Div(
-                        "The top credit cards for the dataset will appear here once 'Explore Data' has been clicked and the rewards optimizer runs on the dataset.",
+                        "The top credit cards for the dataset will appear here once 'Explore Data' has been clicked and the optimizer engine runs on the delaware dataset.",
                         className="small-note",
                     )
                 ],
@@ -333,8 +329,7 @@ def register_callbacks(app):
         Input("explore-btn", "n_clicks"),
         prevent_initial_call=True,
     )
-    def on_explore(n):
-        # Build aggregates and run optimizer (overall)
+    def click_explore(n):
         df = load_data("delaware_sample.csv")
         df = df.astype(str)
         bundle = prepare_bundle(df)
@@ -343,13 +338,13 @@ def register_callbacks(app):
             {"label": str(int(y)), "value": int(y)} for y in years if pd.notna(y)
         ]
         year_opts_allonly = [{"label": "All Years", "value": "ALL"}]
-        # figures for ALL by default
-        fig1 = _figure_year_bar(bundle["by_year"], "ALL")
-        fig2 = _figure_quarter_pie(bundle["by_quarter"], "ALL")
-        fig3 = _figure_div_top10(bundle["by_div"], "ALL")
-        fig4 = _figure_model_pie(bundle["by_model"], "ALL")
 
-        # Run optimization to compute top-N cards for the full dataset
+        fig1 = year_bar_chart(bundle["by_year"], "ALL")
+        fig2 = pie_chart_by_quarter(bundle["by_quarter"], "ALL")
+        fig3 = bar_chart_top10div(bundle["by_div"], "ALL")
+        fig4 = pie_chart_category(bundle["by_model"], "ALL")
+
+        # optimization
         res = run_optimization(
             txn_df="delaware_sample.csv",
             entity_level="ALL",
@@ -420,37 +415,37 @@ def register_callbacks(app):
         Input("year-1", "value"),
         State("agg-store", "data"),
     )
-    def update_chart1(year, data):
+    def update_bar_chart1(year, data):
         if not data:
             return create_blank_figure()
-        return _figure_year_bar(data.get("by_year", []), year or "ALL")
+        return year_bar_chart(data.get("by_year", []), year or "ALL")
 
     @app.callback(
         Output("graph-2", "figure"),
         Input("year-2", "value"),
         State("agg-store", "data"),
     )
-    def update_chart2(year, data):
+    def update_pie_chart2(year, data):
         if not data:
             return create_blank_figure()
-        return _figure_quarter_pie(data.get("by_quarter", []), year or "ALL")
+        return pie_chart_by_quarter(data.get("by_quarter", []), year or "ALL")
 
     @app.callback(
         Output("graph-3", "figure"),
         Input("year-3", "value"),
         State("agg-store", "data"),
     )
-    def update_chart3(year, data):
+    def update_bar_chart3(year, data):
         if not data:
             return create_blank_figure()
-        return _figure_div_top10(data.get("by_div", []), year or "ALL")
+        return bar_chart_top10div(data.get("by_div", []), year or "ALL")
 
     @app.callback(
         Output("graph-4", "figure"),
         Input("year-4", "value"),
         State("agg-store", "data"),
     )
-    def update_chart4(year, data):
+    def update_pie_chart4(year, data):
         if not data:
             return create_blank_figure()
-        return _figure_model_pie(data.get("by_model", []), year or "ALL")
+        return pie_chart_category(data.get("by_model", []), year or "ALL")
