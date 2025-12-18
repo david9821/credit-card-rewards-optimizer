@@ -4,6 +4,15 @@ This is our team project for the class CSE6242. We have built an interactive web
 
 Watch the Demo video [here](https://youtu.be/t3mIhm6bn9Q).
 
+## My Role & Contributions
+
+I was responsible for the design and implementation of the core optimization engine that powers this project. This includes modeling reward structures and constraints, incorporating annual fees as fixed costs, building the data ingestion and category normalization pipeline, and producing the end-to-end workflow that outputs an optimal credit-card portfolio based on spending behavior.
+
+While this project originated in a shared academic repository, the optimization logic, data modeling, and system design reflected here are my work. The commit history may not fully represent individual contributions due to centralized pushes under a different account during development. For clarity, the project description and recommendations on my LinkedIn profile accurately reflect my role in building the optimization engine and overall system.
+
+This repository represents the maintained and portfolio-ready version of the project, focused on clarity, correctness, and real-world applicability.
+
+
 ## Prerequisites
 
 - **Python 3.12 or higher** (required)
