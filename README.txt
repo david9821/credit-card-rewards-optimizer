@@ -2,11 +2,13 @@
 CREDIT CARD OPTIMIZER
 
 
-This is our team project for the class CSE6242. We have built an interactive 
-web application using dash for analyzing credit card transactions. We have 
-created an optimizing engine using PuLP to make card selection by maximizing 
-rewards. The app loads real transaction data made available by State of 
-Delaware, runs our optimization engine and displays interactive charts.
+# Credit Card Optimizer
+
+This project originated as a graduate-level team project for Georgia Tech’s CSE 6242 (Data & Visual Analytics) and has since been repurposed and maintained as a personal portfolio project.
+
+It is an interactive web application built with Dash that analyzes credit card transaction data and recommends optimal credit card selections by maximizing rewards. The core engine is a mixed-integer linear program (MILP) implemented in Python using PuLP.
+
+The application operates on a large, real, publicly available dataset of approximately 1.7 million credit card transactions from the State of Delaware, and is also designed to consume user-uploaded transaction data to generate personalized recommendations. Results are presented through interactive charts and dashboards.
 
 Watch the Demo video at: https://youtu.be/t3mIhm6bn9Q
 
